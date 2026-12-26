@@ -8,6 +8,6 @@ The analysis, charts, illustrations and text by [Taza](https://taza.ae/) are ava
 
 Suggested credit
 
-> Taza (https://taza.ae), The price of a 50-litre refill in the UAE, v1.0.0. Source data: UAE Fuel Price Committee · monthly price announcements.
+> Taza (https://taza.ae), The UAE petrol bill that depends on when you drive, v1.1.0. Source data: UAE Fuel Price Committee · monthly price announcements.
 
-The input URLs and checksums are in [sources.json](sources.json). The transformations are described in the [method](README.md#method) and implemented in [build.py](build.py).
+The input URLs and checksums are in [sources.json](sources.json). The transformations are described in the [method](METHOD.md) and implemented in [build.py](build.py).

@@ -1,26 +1,26 @@
 {
   "id": "uae-fuel-tank-cost",
-  "title": "The price of a 50-litre refill in the UAE",
-  "edition": "1.0.0",
+  "title": "The UAE petrol bill that depends on when you drive",
+  "edition": "1.1.0",
   "coverage": "Aug 2015 – Dec 2026",
   "author": "Taza",
   "author_url": "https://taza.ae/",
   "source_url": "https://github.com/taza-ae/uae-fuel-tank-cost",
-  "credit": "Taza (https://taza.ae), The price of a 50-litre refill in the UAE, v1.0.0. Source data: UAE Fuel Price Committee · monthly price announcements.",
+  "credit": "Taza (https://taza.ae), The UAE petrol bill that depends on when you drive. Source data: UAE Fuel Price Committee · monthly price announcements. https://doi.org/10.5281/zenodo.25669078",
   "provider": "UAE Fuel Price Committee · monthly price announcements",
   "license": "CC BY 4.0",
-  "terms": "https://github.com/taza-ae/uae-fuel-tank-cost/blob/v1.0.0/NOTICE.md",
+  "terms": "https://github.com/taza-ae/uae-fuel-tank-cost/blob/main/NOTICE.md",
   "summary": "A 50-litre Special 95 refill cost AED 158 in December 2026. It was AED 44 cheaper than in November, yet AED 29 more than a year earlier.",
   "context": "Across 137 monthly prices, the same volume of Special 95 ranged from AED 68 in March 2016 to AED 226 in July 2022. At 8 litres per 100 km, December 2026 fuel for 1,500 km came to AED 379.20.",
   "limitations": "All values use nominal advertised pump prices in the given month. The distance examples assume constant consumption. Vehicle choice, traffic, parking and tolls change a driver’s actual budget.",
   "method": "Multiply each published price by 50 for a standard refill, by 8 for 100 km and by 120 for 1,500 km. Calculate the refill difference for the same fuel against the preceding month and the same calendar month a year earlier, using decimal arithmetic. The first month and first year have blank comparisons where no earlier value exists. Each grade is a separate scenario.",
   "summary_ar": "بلغت تكلفة تعبئة ٥٠ لتراً من بنزين خصوصي ٩٥ في ديسمبر ٢٠٢٦ نحو ١٥٨ درهماً، بانخفاض ٤٤ درهماً عن نوفمبر.",
   "rows": 548,
-  "csv": "https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/v1.0.0/data.csv",
-  "json": "https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/v1.0.0/records.json",
-  "schema": "https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/v1.0.0/datapackage.json",
-  "chart": "https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/v1.0.0/chart.png",
-  "svg": "https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/v1.0.0/chart.svg",
+  "csv": "https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/main/data.csv",
+  "json": "https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/main/records.json",
+  "schema": "https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/main/datapackage.json",
+  "chart": "https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/main/chart.png",
+  "svg": "https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/main/chart.svg",
   "embed": "https://taza-ae-dubai-data-desk.static.hf.space/uae-fuel-tank-cost/embed.html",
   "html": "<iframe src=\"https://taza-ae-dubai-data-desk.static.hf.space/uae-fuel-tank-cost/embed.html\" title=\"The price of a 50-litre refill in the UAE\" width=\"100%\" height=\"680\" style=\"border:0\" loading=\"lazy\"></iframe>",
   "inputs": [
@@ -31,5 +31,94 @@
       "url": "https://raw.githubusercontent.com/taza-ae/uae-fuel-prices/af8f19fbb9633ca66266c7383105ecb3e48f6ec8/data/prices.csv",
       "sha256": "4f8c3f380ec9e2bd184ef5d7d43f6cd8828716099eef832223ae5f741a8b4b9f"
     }
-  ]
+  ],
+  "headline": "At a steady 1,500 km per month, 2022 cost AED 104.40 more than 2026 on Special 95. Moving 600 km from July to October in both years reversed the result.",
+  "doi": "https://doi.org/10.5281/zenodo.25669078",
+  "interactive": "https://taza-ae-dubai-data-desk.static.hf.space/uae-fuel-tank-cost/explore.html",
+  "notebook": "https://github.com/taza-ae/uae-fuel-tank-cost/blob/main/study.ipynb",
+  "supplementary_tables": [
+    {
+      "name": "july-october",
+      "path": "analysis/july-october.csv",
+      "rows": 40,
+      "columns": [
+        "fuel",
+        "km_moved",
+        "july_km",
+        "october_km",
+        "cost_2022_aed",
+        "cost_2026_aed",
+        "gap_aed"
+      ],
+      "sha256": "0c59b389da341f581709242c476d1562446e26f56a93a636a9d2f8bf602db713",
+      "url": "https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/main/analysis/july-october.csv"
+    },
+    {
+      "name": "mileage",
+      "path": "analysis/mileage.csv",
+      "rows": 48,
+      "columns": [
+        "fuel",
+        "km_per_month",
+        "litres_per_100km",
+        "litres_per_year",
+        "cost_2022_aed",
+        "cost_2025_aed",
+        "cost_2026_aed"
+      ],
+      "sha256": "10da598e92fc82c274cf2b3a262333d09b3bf33fae673380909896cb89d7b0ef",
+      "url": "https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/main/analysis/mileage.csv"
+    },
+    {
+      "name": "rolling",
+      "path": "analysis/rolling.csv",
+      "rows": 504,
+      "columns": [
+        "fuel",
+        "start",
+        "end",
+        "fuel_aed",
+        "rank_by_cost"
+      ],
+      "sha256": "b1548b35612bb6f8f37eafd4d45bbf0db5e0a894b5718c3d21ea9eb398d3ae4d",
+      "url": "https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/main/analysis/rolling.csv"
+    },
+    {
+      "name": "timing",
+      "path": "analysis/timing.csv",
+      "rows": 528,
+      "columns": [
+        "fuel",
+        "from_month",
+        "to_month",
+        "base_gap_aed",
+        "gap_change_aed_per_km",
+        "first_km_to_reverse"
+      ],
+      "sha256": "32ad3298f61daad3a5dad6ef898b08ed4a35ce39863829650abc4f7edc06c97c",
+      "url": "https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/main/analysis/timing.csv"
+    },
+    {
+      "name": "years",
+      "path": "analysis/years.csv",
+      "rows": 44,
+      "columns": [
+        "fuel",
+        "year",
+        "fuel_aed",
+        "q1_aed",
+        "q2_aed",
+        "q3_aed",
+        "q4_aed",
+        "min_refill_aed",
+        "max_refill_aed",
+        "january_rate_aed",
+        "difference_aed",
+        "rank_by_cost"
+      ],
+      "sha256": "2162deb2b89ac08942ecef6d5ff83af29dd573da29980a3b62eebb6cde510964",
+      "url": "https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/main/analysis/years.csv"
+    }
+  ],
+  "huggingface": "https://huggingface.co/datasets/taza-ae/uae-fuel-tank-cost"
 }

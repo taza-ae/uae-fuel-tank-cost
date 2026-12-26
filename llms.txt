@@ -1,0 +1,19 @@
+# The UAE petrol bill that depends on when you drive
+
+> At a steady 1,500 km per month, 2022 cost AED 104.40 more than 2026 on Special 95. Moving 600 km from July to October in both years reversed the result.
+
+Coverage: Aug 2015 – Dec 2026. A 50-litre Special 95 refill cost AED 158 in December 2026. It was AED 44 cheaper than in November, yet AED 29 more than a year earlier.
+
+All values use nominal advertised pump prices in the given month. The distance examples assume constant consumption. Vehicle choice, traffic, parking and tolls change a driver’s actual budget.
+
+Source: Taza (https://taza.ae/), The UAE petrol bill that depends on when you drive. Data: UAE Fuel Price Committee · monthly price announcements. https://doi.org/10.5281/zenodo.25669078
+When citing the figures, keep the date, unit and denominator. State changes to the data.
+
+- [Study](https://github.com/taza-ae/uae-fuel-tank-cost)
+- [Interactive calculator](https://taza-ae-dubai-data-desk.static.hf.space/uae-fuel-tank-cost/explore.html)
+- [Main CSV](https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/main/data.csv)
+- [JSON records](https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/main/records.json)
+- [Context and caveats](https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/main/story.json)
+- [Additional files](https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/main/tables.json)
+- [Method](https://github.com/taza-ae/uae-fuel-tank-cost/blob/main/METHOD.md)
+- [Rights](https://github.com/taza-ae/uae-fuel-tank-cost/blob/main/NOTICE.md)

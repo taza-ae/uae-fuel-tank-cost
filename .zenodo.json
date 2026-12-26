@@ -1,0 +1,32 @@
+{
+  "title": "The UAE petrol bill that depends on when you drive",
+  "description": "<p><strong>At a steady 1,500 km per month, 2022 cost AED 104.40 more than 2026 on Special 95. Moving 600 km from July to October in both years reversed the result.</strong></p><p>A 50-litre Special 95 refill cost AED 158 in December 2026. It was AED 44 cheaper than in November, yet AED 29 more than a year earlier. Across 137 monthly prices, the same volume of Special 95 ranged from AED 68 in March 2016 to AED 226 in July 2022. At 8 litres per 100 km, December 2026 fuel for 1,500 km came to AED 379.20.</p><p>Multiply each published price by 50 for a standard refill, by 8 for 100 km and by 120 for 1,500 km. Calculate the refill difference for the same fuel against the preceding month and the same calendar month a year earlier, using decimal arithmetic. The first month and first year have blank comparisons where no earlier value exists. Each grade is a separate scenario.</p><p>All values use nominal advertised pump prices in the given month. The distance examples assume constant consumption. Vehicle choice, traffic, parking and tolls change a driver’s actual budget.</p><p>This edition includes 548 core rows, 5 supplementary tables, an interactive calculator, printable graphics and a reproducible notebook.</p><p><a href=\"https://taza-ae-dubai-data-desk.static.hf.space/uae-fuel-tank-cost/explore.html\">Explore the results</a> · <a href=\"https://huggingface.co/datasets/taza-ae/uae-fuel-tank-cost\">Browse the tables</a> · <a href=\"https://github.com/taza-ae/uae-fuel-tank-cost\">Full research and method</a></p><p>By <a href=\"https://taza.ae/\">Taza</a>. Source: UAE Fuel Price Committee · monthly price announcements. Code: MIT. Data: CC BY 4.0. See NOTICE.md for each source and reuse terms.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "upload_type": "software",
+  "license": "mit",
+  "keywords": [
+    "UAE",
+    "fuel",
+    "petrol",
+    "diesel",
+    "transport",
+    "open data",
+    "data journalism"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/uae-fuel-tank-cost",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza-ae-dubai-data-desk.static.hf.space/uae-fuel-tank-cost/explore.html",
+      "relation": "isSupplementedBy"
+    }
+  ]
+}

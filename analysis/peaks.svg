@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="640" viewBox="0 0 1040 640" role="img" aria-labelledby="title description">
+<title id="title">Two expensive years, two different peaks</title><desc id="description">A 50-litre Special 95 refill reached AED 226 in July 2022 and AED 214 in October 2026. Prices were higher in 2026 from September through November.</desc>
+<rect width="100%" height="100%" fill="#fcfaf5"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="46" y="45" fill="#006d68" font-size="17" font-weight="700" text-anchor="start">UAE     /     SPECIAL 95</text>
+<text x="46" y="94" fill="#132f3a" font-size="32" font-weight="700" text-anchor="start">The most expensive month moved from July to October</text>
+<text x="46" y="132" fill="#465e68" font-size="20" font-weight="400" text-anchor="start">AED per 50 litres at monthly pump prices</text>
+<rect x="747.00" y="121.00" width="32.00" height="5.00" fill="#bb461e"/>
+<text x="791" y="130" fill="#bb461e" font-size="19" font-weight="700" text-anchor="start">2022</text>
+<rect x="884.00" y="121.00" width="32.00" height="5.00" fill="#006d68"/>
+<text x="928" y="130" fill="#006d68" font-size="19" font-weight="700" text-anchor="start">2026</text>
+<rect x="92.00" y="470.00" width="892.00" height="1.00" fill="#d7dede"/>
+<text x="76" y="476" fill="#465e68" font-size="17" font-weight="400" text-anchor="end">100</text>
+<rect x="92.00" y="420.00" width="892.00" height="1.00" fill="#d7dede"/>
+<text x="76" y="426" fill="#465e68" font-size="17" font-weight="400" text-anchor="end">125</text>
+<rect x="92.00" y="370.00" width="892.00" height="1.00" fill="#d7dede"/>
+<text x="76" y="376" fill="#465e68" font-size="17" font-weight="400" text-anchor="end">150</text>
+<rect x="92.00" y="320.00" width="892.00" height="1.00" fill="#d7dede"/>
+<text x="76" y="326" fill="#465e68" font-size="17" font-weight="400" text-anchor="end">175</text>
+<rect x="92.00" y="270.00" width="892.00" height="1.00" fill="#d7dede"/>
+<text x="76" y="276" fill="#465e68" font-size="17" font-weight="400" text-anchor="end">200</text>
+<rect x="92.00" y="220.00" width="892.00" height="1.00" fill="#d7dede"/>
+<text x="76" y="226" fill="#465e68" font-size="17" font-weight="400" text-anchor="end">225</text>
+<text x="100" y="507" fill="#132f3a" font-size="18" font-weight="700" text-anchor="middle">Jan</text>
+<text x="180" y="507" fill="#132f3a" font-size="18" font-weight="700" text-anchor="middle">Feb</text>
+<text x="260" y="507" fill="#132f3a" font-size="18" font-weight="700" text-anchor="middle">Mar</text>
+<text x="340" y="507" fill="#132f3a" font-size="18" font-weight="700" text-anchor="middle">Apr</text>
+<text x="420" y="507" fill="#132f3a" font-size="18" font-weight="700" text-anchor="middle">May</text>
+<text x="500" y="507" fill="#132f3a" font-size="18" font-weight="700" text-anchor="middle">Jun</text>
+<text x="580" y="507" fill="#132f3a" font-size="18" font-weight="700" text-anchor="middle">Jul</text>
+<text x="660" y="507" fill="#132f3a" font-size="18" font-weight="700" text-anchor="middle">Aug</text>
+<text x="740" y="507" fill="#132f3a" font-size="18" font-weight="700" text-anchor="middle">Sep</text>
+<text x="820" y="507" fill="#132f3a" font-size="18" font-weight="700" text-anchor="middle">Oct</text>
+<text x="900" y="507" fill="#132f3a" font-size="18" font-weight="700" text-anchor="middle">Nov</text>
+<text x="980" y="507" fill="#132f3a" font-size="18" font-weight="700" text-anchor="middle">Dec</text>
+<polyline points="100,417.0 180,388.0 260,358.0 340,308.0 420,315.0 500,267.0 580,218.0 660,278.0 740,340.0 820,378.0 900,350.0 980,352.0" stroke="#bb461e" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<rect x="94.00" y="411.00" width="12.00" height="12.00" fill="#bb461e"/>
+<rect x="174.00" y="382.00" width="12.00" height="12.00" fill="#bb461e"/>
+<rect x="254.00" y="352.00" width="12.00" height="12.00" fill="#bb461e"/>
+<rect x="334.00" y="302.00" width="12.00" height="12.00" fill="#bb461e"/>
+<rect x="414.00" y="309.00" width="12.00" height="12.00" fill="#bb461e"/>
+<rect x="494.00" y="261.00" width="12.00" height="12.00" fill="#bb461e"/>
+<rect x="574.00" y="212.00" width="12.00" height="12.00" fill="#bb461e"/>
+<text x="580" y="200.0" fill="#bb461e" font-size="20" font-weight="700" text-anchor="middle">AED 226</text>
+<rect x="654.00" y="272.00" width="12.00" height="12.00" fill="#bb461e"/>
+<rect x="734.00" y="334.00" width="12.00" height="12.00" fill="#bb461e"/>
+<rect x="814.00" y="372.00" width="12.00" height="12.00" fill="#bb461e"/>
+<rect x="894.00" y="344.00" width="12.00" height="12.00" fill="#bb461e"/>
+<rect x="974.00" y="346.00" width="12.00" height="12.00" fill="#bb461e"/>
+<polyline points="100,428.0 180,437.0 260,422.0 340,342.0 420,315.0 500,287.0 580,341.0 660,321.0 740,301.0 820,242.0 900,266.0 980,354.0" stroke="#006d68" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<circle cx="100" cy="428.0" r="6" fill="#006d68"/>
+<circle cx="180" cy="437.0" r="6" fill="#006d68"/>
+<circle cx="260" cy="422.0" r="6" fill="#006d68"/>
+<circle cx="340" cy="342.0" r="6" fill="#006d68"/>
+<circle cx="420" cy="315.0" r="6" fill="#006d68"/>
+<circle cx="500" cy="287.0" r="6" fill="#006d68"/>
+<circle cx="580" cy="341.0" r="6" fill="#006d68"/>
+<circle cx="660" cy="321.0" r="6" fill="#006d68"/>
+<circle cx="740" cy="301.0" r="6" fill="#006d68"/>
+<circle cx="820" cy="242.0" r="6" fill="#006d68"/>
+<text x="820" y="224.0" fill="#006d68" font-size="20" font-weight="700" text-anchor="middle">AED 214</text>
+<circle cx="900" cy="266.0" r="6" fill="#006d68"/>
+<circle cx="980" cy="354.0" r="6" fill="#006d68"/>
+<rect x="46.00" y="537.00" width="948.00" height="1.00" fill="#d7dede"/>
+<text x="46" y="577" fill="#132f3a" font-size="21" font-weight="700" text-anchor="start">The same 1,500 km each month at 8 L/100 km cost AED 104.40 more in 2022.</text>
+<text x="46" y="612" fill="#465e68" font-size="17" font-weight="400" text-anchor="start">UAE Fuel Price Committee announcements compiled by Taza  /  Nominal AED</text>
+</g></svg>

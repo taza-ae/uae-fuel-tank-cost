@@ -1,0 +1,84 @@
+[
+  {
+    "name": "july-october",
+    "path": "analysis/july-october.csv",
+    "rows": 40,
+    "columns": [
+      "fuel",
+      "km_moved",
+      "july_km",
+      "october_km",
+      "cost_2022_aed",
+      "cost_2026_aed",
+      "gap_aed"
+    ],
+    "sha256": "0c59b389da341f581709242c476d1562446e26f56a93a636a9d2f8bf602db713",
+    "url": "https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/main/analysis/july-october.csv"
+  },
+  {
+    "name": "mileage",
+    "path": "analysis/mileage.csv",
+    "rows": 48,
+    "columns": [
+      "fuel",
+      "km_per_month",
+      "litres_per_100km",
+      "litres_per_year",
+      "cost_2022_aed",
+      "cost_2025_aed",
+      "cost_2026_aed"
+    ],
+    "sha256": "10da598e92fc82c274cf2b3a262333d09b3bf33fae673380909896cb89d7b0ef",
+    "url": "https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/main/analysis/mileage.csv"
+  },
+  {
+    "name": "rolling",
+    "path": "analysis/rolling.csv",
+    "rows": 504,
+    "columns": [
+      "fuel",
+      "start",
+      "end",
+      "fuel_aed",
+      "rank_by_cost"
+    ],
+    "sha256": "b1548b35612bb6f8f37eafd4d45bbf0db5e0a894b5718c3d21ea9eb398d3ae4d",
+    "url": "https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/main/analysis/rolling.csv"
+  },
+  {
+    "name": "timing",
+    "path": "analysis/timing.csv",
+    "rows": 528,
+    "columns": [
+      "fuel",
+      "from_month",
+      "to_month",
+      "base_gap_aed",
+      "gap_change_aed_per_km",
+      "first_km_to_reverse"
+    ],
+    "sha256": "32ad3298f61daad3a5dad6ef898b08ed4a35ce39863829650abc4f7edc06c97c",
+    "url": "https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/main/analysis/timing.csv"
+  },
+  {
+    "name": "years",
+    "path": "analysis/years.csv",
+    "rows": 44,
+    "columns": [
+      "fuel",
+      "year",
+      "fuel_aed",
+      "q1_aed",
+      "q2_aed",
+      "q3_aed",
+      "q4_aed",
+      "min_refill_aed",
+      "max_refill_aed",
+      "january_rate_aed",
+      "difference_aed",
+      "rank_by_cost"
+    ],
+    "sha256": "2162deb2b89ac08942ecef6d5ff83af29dd573da29980a3b62eebb6cde510964",
+    "url": "https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/main/analysis/years.csv"
+  }
+]

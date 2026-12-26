@@ -1,8 +1,8 @@
 {
   "name": "uae-fuel-tank-cost",
-  "title": "The price of a 50-litre refill in the UAE",
-  "description": "A 50-litre Special 95 refill cost AED 158 in December 2026. It was AED 44 cheaper than in November, yet AED 29 more than a year earlier.",
-  "version": "1.0.0",
+  "title": "The UAE petrol bill that depends on when you drive",
+  "description": "At a steady 1,500 km per month, 2022 cost AED 104.40 more than 2026 on Special 95. Moving 600 km from July to October in both years reversed the result.",
+  "version": "1.1.0",
   "homepage": "https://github.com/taza-ae/uae-fuel-tank-cost",
   "keywords": [
     "UAE",
