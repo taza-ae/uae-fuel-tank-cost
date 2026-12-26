@@ -1,0 +1,113 @@
+{
+  "name": "uae-fuel-tank-cost",
+  "title": "The price of a 50-litre refill in the UAE",
+  "description": "A 50-litre Special 95 refill cost AED 158 in December 2026. It was AED 44 cheaper than in November, yet AED 29 more than a year earlier.",
+  "version": "1.0.0",
+  "homepage": "https://github.com/taza-ae/uae-fuel-tank-cost",
+  "keywords": [
+    "UAE",
+    "fuel",
+    "petrol",
+    "diesel",
+    "transport"
+  ],
+  "contributors": [
+    {
+      "title": "Taza",
+      "path": "https://taza.ae/",
+      "role": "author"
+    }
+  ],
+  "sources": [
+    {
+      "title": "uae-fuel-prices",
+      "path": "https://raw.githubusercontent.com/taza-ae/uae-fuel-prices/af8f19fbb9633ca66266c7383105ecb3e48f6ec8/data/prices.csv"
+    }
+  ],
+  "resources": [
+    {
+      "name": "uae-fuel-tank-cost",
+      "path": "data.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "licenses": [
+        {
+          "title": "CC BY 4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "hash": "sha256:b70856e4dd7ce364cced7b37d7abd7cc6d15249ad257596150bac9760d504fba",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "string",
+            "description": "Effective month",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "fuel",
+            "type": "string",
+            "description": "Fuel grade",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "aed_litre",
+            "type": "number",
+            "description": "AED per litre",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "fill_50l_aed",
+            "type": "number",
+            "description": "AED for 50 litres",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "monthly_change_aed",
+            "type": "number",
+            "description": "Difference from previous month for 50 litres, AED",
+            "constraints": {
+              "required": false
+            }
+          },
+          {
+            "name": "annual_change_aed",
+            "type": "number",
+            "description": "Difference from same month last year for 50 litres, AED",
+            "constraints": {
+              "required": false
+            }
+          },
+          {
+            "name": "per_100km_at_8l_aed",
+            "type": "number",
+            "description": "AED at 8 L per 100 km for 100 km",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "per_1500km_at_8l_aed",
+            "type": "number",
+            "description": "AED at 8 L per 100 km for 1,500 km",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}

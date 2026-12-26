@@ -1,0 +1,5482 @@
+[
+  {
+    "month": "2015-08",
+    "fuel": "special95",
+    "aed_litre": 2.14,
+    "fill_50l_aed": 107.0,
+    "monthly_change_aed": null,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 17.12,
+    "per_1500km_at_8l_aed": 256.8
+  },
+  {
+    "month": "2015-08",
+    "fuel": "super98",
+    "aed_litre": 2.25,
+    "fill_50l_aed": 112.5,
+    "monthly_change_aed": null,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 18.0,
+    "per_1500km_at_8l_aed": 270.0
+  },
+  {
+    "month": "2015-08",
+    "fuel": "eplus91",
+    "aed_litre": 2.07,
+    "fill_50l_aed": 103.5,
+    "monthly_change_aed": null,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 16.56,
+    "per_1500km_at_8l_aed": 248.4
+  },
+  {
+    "month": "2015-08",
+    "fuel": "diesel",
+    "aed_litre": 2.05,
+    "fill_50l_aed": 102.5,
+    "monthly_change_aed": null,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 16.4,
+    "per_1500km_at_8l_aed": 246.0
+  },
+  {
+    "month": "2015-09",
+    "fuel": "special95",
+    "aed_litre": 1.96,
+    "fill_50l_aed": 98.0,
+    "monthly_change_aed": -9.0,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 15.68,
+    "per_1500km_at_8l_aed": 235.2
+  },
+  {
+    "month": "2015-09",
+    "fuel": "super98",
+    "aed_litre": 2.07,
+    "fill_50l_aed": 103.5,
+    "monthly_change_aed": -9.0,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 16.56,
+    "per_1500km_at_8l_aed": 248.4
+  },
+  {
+    "month": "2015-09",
+    "fuel": "eplus91",
+    "aed_litre": 1.89,
+    "fill_50l_aed": 94.5,
+    "monthly_change_aed": -9.0,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 15.12,
+    "per_1500km_at_8l_aed": 226.8
+  },
+  {
+    "month": "2015-09",
+    "fuel": "diesel",
+    "aed_litre": 1.86,
+    "fill_50l_aed": 93.0,
+    "monthly_change_aed": -9.5,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 14.88,
+    "per_1500km_at_8l_aed": 223.2
+  },
+  {
+    "month": "2015-10",
+    "fuel": "special95",
+    "aed_litre": 1.79,
+    "fill_50l_aed": 89.5,
+    "monthly_change_aed": -8.5,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 14.32,
+    "per_1500km_at_8l_aed": 214.8
+  },
+  {
+    "month": "2015-10",
+    "fuel": "super98",
+    "aed_litre": 1.9,
+    "fill_50l_aed": 95.0,
+    "monthly_change_aed": -8.5,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 15.2,
+    "per_1500km_at_8l_aed": 228.0
+  },
+  {
+    "month": "2015-10",
+    "fuel": "eplus91",
+    "aed_litre": 1.72,
+    "fill_50l_aed": 86.0,
+    "monthly_change_aed": -8.5,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 13.76,
+    "per_1500km_at_8l_aed": 206.4
+  },
+  {
+    "month": "2015-10",
+    "fuel": "diesel",
+    "aed_litre": 1.89,
+    "fill_50l_aed": 94.5,
+    "monthly_change_aed": 1.5,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 15.12,
+    "per_1500km_at_8l_aed": 226.8
+  },
+  {
+    "month": "2015-11",
+    "fuel": "special95",
+    "aed_litre": 1.7,
+    "fill_50l_aed": 85.0,
+    "monthly_change_aed": -4.5,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 13.6,
+    "per_1500km_at_8l_aed": 204.0
+  },
+  {
+    "month": "2015-11",
+    "fuel": "super98",
+    "aed_litre": 1.81,
+    "fill_50l_aed": 90.5,
+    "monthly_change_aed": -4.5,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 14.48,
+    "per_1500km_at_8l_aed": 217.2
+  },
+  {
+    "month": "2015-11",
+    "fuel": "eplus91",
+    "aed_litre": 1.63,
+    "fill_50l_aed": 81.5,
+    "monthly_change_aed": -4.5,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 13.04,
+    "per_1500km_at_8l_aed": 195.6
+  },
+  {
+    "month": "2015-11",
+    "fuel": "diesel",
+    "aed_litre": 1.87,
+    "fill_50l_aed": 93.5,
+    "monthly_change_aed": -1.0,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 14.96,
+    "per_1500km_at_8l_aed": 224.4
+  },
+  {
+    "month": "2015-12",
+    "fuel": "special95",
+    "aed_litre": 1.68,
+    "fill_50l_aed": 84.0,
+    "monthly_change_aed": -1.0,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 13.44,
+    "per_1500km_at_8l_aed": 201.6
+  },
+  {
+    "month": "2015-12",
+    "fuel": "super98",
+    "aed_litre": 1.79,
+    "fill_50l_aed": 89.5,
+    "monthly_change_aed": -1.0,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 14.32,
+    "per_1500km_at_8l_aed": 214.8
+  },
+  {
+    "month": "2015-12",
+    "fuel": "eplus91",
+    "aed_litre": 1.61,
+    "fill_50l_aed": 80.5,
+    "monthly_change_aed": -1.0,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 12.88,
+    "per_1500km_at_8l_aed": 193.2
+  },
+  {
+    "month": "2015-12",
+    "fuel": "diesel",
+    "aed_litre": 1.83,
+    "fill_50l_aed": 91.5,
+    "monthly_change_aed": -2.0,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 14.64,
+    "per_1500km_at_8l_aed": 219.6
+  },
+  {
+    "month": "2016-01",
+    "fuel": "special95",
+    "aed_litre": 1.58,
+    "fill_50l_aed": 79.0,
+    "monthly_change_aed": -5.0,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 12.64,
+    "per_1500km_at_8l_aed": 189.6
+  },
+  {
+    "month": "2016-01",
+    "fuel": "super98",
+    "aed_litre": 1.69,
+    "fill_50l_aed": 84.5,
+    "monthly_change_aed": -5.0,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 13.52,
+    "per_1500km_at_8l_aed": 202.8
+  },
+  {
+    "month": "2016-01",
+    "fuel": "eplus91",
+    "aed_litre": 1.51,
+    "fill_50l_aed": 75.5,
+    "monthly_change_aed": -5.0,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 12.08,
+    "per_1500km_at_8l_aed": 181.2
+  },
+  {
+    "month": "2016-01",
+    "fuel": "diesel",
+    "aed_litre": 1.61,
+    "fill_50l_aed": 80.5,
+    "monthly_change_aed": -11.0,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 12.88,
+    "per_1500km_at_8l_aed": 193.2
+  },
+  {
+    "month": "2016-02",
+    "fuel": "special95",
+    "aed_litre": 1.47,
+    "fill_50l_aed": 73.5,
+    "monthly_change_aed": -5.5,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 11.76,
+    "per_1500km_at_8l_aed": 176.4
+  },
+  {
+    "month": "2016-02",
+    "fuel": "super98",
+    "aed_litre": 1.58,
+    "fill_50l_aed": 79.0,
+    "monthly_change_aed": -5.5,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 12.64,
+    "per_1500km_at_8l_aed": 189.6
+  },
+  {
+    "month": "2016-02",
+    "fuel": "eplus91",
+    "aed_litre": 1.4,
+    "fill_50l_aed": 70.0,
+    "monthly_change_aed": -5.5,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 11.2,
+    "per_1500km_at_8l_aed": 168.0
+  },
+  {
+    "month": "2016-02",
+    "fuel": "diesel",
+    "aed_litre": 1.37,
+    "fill_50l_aed": 68.5,
+    "monthly_change_aed": -12.0,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 10.96,
+    "per_1500km_at_8l_aed": 164.4
+  },
+  {
+    "month": "2016-03",
+    "fuel": "special95",
+    "aed_litre": 1.36,
+    "fill_50l_aed": 68.0,
+    "monthly_change_aed": -5.5,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 10.88,
+    "per_1500km_at_8l_aed": 163.2
+  },
+  {
+    "month": "2016-03",
+    "fuel": "super98",
+    "aed_litre": 1.47,
+    "fill_50l_aed": 73.5,
+    "monthly_change_aed": -5.5,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 11.76,
+    "per_1500km_at_8l_aed": 176.4
+  },
+  {
+    "month": "2016-03",
+    "fuel": "eplus91",
+    "aed_litre": 1.29,
+    "fill_50l_aed": 64.5,
+    "monthly_change_aed": -5.5,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 10.32,
+    "per_1500km_at_8l_aed": 154.8
+  },
+  {
+    "month": "2016-03",
+    "fuel": "diesel",
+    "aed_litre": 1.4,
+    "fill_50l_aed": 70.0,
+    "monthly_change_aed": 1.5,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 11.2,
+    "per_1500km_at_8l_aed": 168.0
+  },
+  {
+    "month": "2016-04",
+    "fuel": "special95",
+    "aed_litre": 1.51,
+    "fill_50l_aed": 75.5,
+    "monthly_change_aed": 7.5,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 12.08,
+    "per_1500km_at_8l_aed": 181.2
+  },
+  {
+    "month": "2016-04",
+    "fuel": "super98",
+    "aed_litre": 1.62,
+    "fill_50l_aed": 81.0,
+    "monthly_change_aed": 7.5,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 12.96,
+    "per_1500km_at_8l_aed": 194.4
+  },
+  {
+    "month": "2016-04",
+    "fuel": "eplus91",
+    "aed_litre": 1.44,
+    "fill_50l_aed": 72.0,
+    "monthly_change_aed": 7.5,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 11.52,
+    "per_1500km_at_8l_aed": 172.8
+  },
+  {
+    "month": "2016-04",
+    "fuel": "diesel",
+    "aed_litre": 1.56,
+    "fill_50l_aed": 78.0,
+    "monthly_change_aed": 8.0,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 12.48,
+    "per_1500km_at_8l_aed": 187.2
+  },
+  {
+    "month": "2016-05",
+    "fuel": "special95",
+    "aed_litre": 1.67,
+    "fill_50l_aed": 83.5,
+    "monthly_change_aed": 8.0,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 13.36,
+    "per_1500km_at_8l_aed": 200.4
+  },
+  {
+    "month": "2016-05",
+    "fuel": "super98",
+    "aed_litre": 1.78,
+    "fill_50l_aed": 89.0,
+    "monthly_change_aed": 8.0,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 14.24,
+    "per_1500km_at_8l_aed": 213.6
+  },
+  {
+    "month": "2016-05",
+    "fuel": "eplus91",
+    "aed_litre": 1.6,
+    "fill_50l_aed": 80.0,
+    "monthly_change_aed": 8.0,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 12.8,
+    "per_1500km_at_8l_aed": 192.0
+  },
+  {
+    "month": "2016-05",
+    "fuel": "diesel",
+    "aed_litre": 1.6,
+    "fill_50l_aed": 80.0,
+    "monthly_change_aed": 2.0,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 12.8,
+    "per_1500km_at_8l_aed": 192.0
+  },
+  {
+    "month": "2016-06",
+    "fuel": "special95",
+    "aed_litre": 1.75,
+    "fill_50l_aed": 87.5,
+    "monthly_change_aed": 4.0,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 14.0,
+    "per_1500km_at_8l_aed": 210.0
+  },
+  {
+    "month": "2016-06",
+    "fuel": "super98",
+    "aed_litre": 1.86,
+    "fill_50l_aed": 93.0,
+    "monthly_change_aed": 4.0,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 14.88,
+    "per_1500km_at_8l_aed": 223.2
+  },
+  {
+    "month": "2016-06",
+    "fuel": "eplus91",
+    "aed_litre": 1.68,
+    "fill_50l_aed": 84.0,
+    "monthly_change_aed": 4.0,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 13.44,
+    "per_1500km_at_8l_aed": 201.6
+  },
+  {
+    "month": "2016-06",
+    "fuel": "diesel",
+    "aed_litre": 1.77,
+    "fill_50l_aed": 88.5,
+    "monthly_change_aed": 8.5,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 14.16,
+    "per_1500km_at_8l_aed": 212.4
+  },
+  {
+    "month": "2016-07",
+    "fuel": "special95",
+    "aed_litre": 1.77,
+    "fill_50l_aed": 88.5,
+    "monthly_change_aed": 1.0,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 14.16,
+    "per_1500km_at_8l_aed": 212.4
+  },
+  {
+    "month": "2016-07",
+    "fuel": "super98",
+    "aed_litre": 1.88,
+    "fill_50l_aed": 94.0,
+    "monthly_change_aed": 1.0,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 15.04,
+    "per_1500km_at_8l_aed": 225.6
+  },
+  {
+    "month": "2016-07",
+    "fuel": "eplus91",
+    "aed_litre": 1.7,
+    "fill_50l_aed": 85.0,
+    "monthly_change_aed": 1.0,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 13.6,
+    "per_1500km_at_8l_aed": 204.0
+  },
+  {
+    "month": "2016-07",
+    "fuel": "diesel",
+    "aed_litre": 1.85,
+    "fill_50l_aed": 92.5,
+    "monthly_change_aed": 4.0,
+    "annual_change_aed": null,
+    "per_100km_at_8l_aed": 14.8,
+    "per_1500km_at_8l_aed": 222.0
+  },
+  {
+    "month": "2016-08",
+    "fuel": "special95",
+    "aed_litre": 1.62,
+    "fill_50l_aed": 81.0,
+    "monthly_change_aed": -7.5,
+    "annual_change_aed": -26.0,
+    "per_100km_at_8l_aed": 12.96,
+    "per_1500km_at_8l_aed": 194.4
+  },
+  {
+    "month": "2016-08",
+    "fuel": "super98",
+    "aed_litre": 1.73,
+    "fill_50l_aed": 86.5,
+    "monthly_change_aed": -7.5,
+    "annual_change_aed": -26.0,
+    "per_100km_at_8l_aed": 13.84,
+    "per_1500km_at_8l_aed": 207.6
+  },
+  {
+    "month": "2016-08",
+    "fuel": "eplus91",
+    "aed_litre": 1.55,
+    "fill_50l_aed": 77.5,
+    "monthly_change_aed": -7.5,
+    "annual_change_aed": -26.0,
+    "per_100km_at_8l_aed": 12.4,
+    "per_1500km_at_8l_aed": 186.0
+  },
+  {
+    "month": "2016-08",
+    "fuel": "diesel",
+    "aed_litre": 1.76,
+    "fill_50l_aed": 88.0,
+    "monthly_change_aed": -4.5,
+    "annual_change_aed": -14.5,
+    "per_100km_at_8l_aed": 14.08,
+    "per_1500km_at_8l_aed": 211.2
+  },
+  {
+    "month": "2016-09",
+    "fuel": "special95",
+    "aed_litre": 1.64,
+    "fill_50l_aed": 82.0,
+    "monthly_change_aed": 1.0,
+    "annual_change_aed": -16.0,
+    "per_100km_at_8l_aed": 13.12,
+    "per_1500km_at_8l_aed": 196.8
+  },
+  {
+    "month": "2016-09",
+    "fuel": "super98",
+    "aed_litre": 1.75,
+    "fill_50l_aed": 87.5,
+    "monthly_change_aed": 1.0,
+    "annual_change_aed": -16.0,
+    "per_100km_at_8l_aed": 14.0,
+    "per_1500km_at_8l_aed": 210.0
+  },
+  {
+    "month": "2016-09",
+    "fuel": "eplus91",
+    "aed_litre": 1.57,
+    "fill_50l_aed": 78.5,
+    "monthly_change_aed": 1.0,
+    "annual_change_aed": -16.0,
+    "per_100km_at_8l_aed": 12.56,
+    "per_1500km_at_8l_aed": 188.4
+  },
+  {
+    "month": "2016-09",
+    "fuel": "diesel",
+    "aed_litre": 1.72,
+    "fill_50l_aed": 86.0,
+    "monthly_change_aed": -2.0,
+    "annual_change_aed": -7.0,
+    "per_100km_at_8l_aed": 13.76,
+    "per_1500km_at_8l_aed": 206.4
+  },
+  {
+    "month": "2016-10",
+    "fuel": "special95",
+    "aed_litre": 1.7,
+    "fill_50l_aed": 85.0,
+    "monthly_change_aed": 3.0,
+    "annual_change_aed": -4.5,
+    "per_100km_at_8l_aed": 13.6,
+    "per_1500km_at_8l_aed": 204.0
+  },
+  {
+    "month": "2016-10",
+    "fuel": "super98",
+    "aed_litre": 1.81,
+    "fill_50l_aed": 90.5,
+    "monthly_change_aed": 3.0,
+    "annual_change_aed": -4.5,
+    "per_100km_at_8l_aed": 14.48,
+    "per_1500km_at_8l_aed": 217.2
+  },
+  {
+    "month": "2016-10",
+    "fuel": "eplus91",
+    "aed_litre": 1.63,
+    "fill_50l_aed": 81.5,
+    "monthly_change_aed": 3.0,
+    "annual_change_aed": -4.5,
+    "per_100km_at_8l_aed": 13.04,
+    "per_1500km_at_8l_aed": 195.6
+  },
+  {
+    "month": "2016-10",
+    "fuel": "diesel",
+    "aed_litre": 1.76,
+    "fill_50l_aed": 88.0,
+    "monthly_change_aed": 2.0,
+    "annual_change_aed": -6.5,
+    "per_100km_at_8l_aed": 14.08,
+    "per_1500km_at_8l_aed": 211.2
+  },
+  {
+    "month": "2016-11",
+    "fuel": "special95",
+    "aed_litre": 1.79,
+    "fill_50l_aed": 89.5,
+    "monthly_change_aed": 4.5,
+    "annual_change_aed": 4.5,
+    "per_100km_at_8l_aed": 14.32,
+    "per_1500km_at_8l_aed": 214.8
+  },
+  {
+    "month": "2016-11",
+    "fuel": "super98",
+    "aed_litre": 1.9,
+    "fill_50l_aed": 95.0,
+    "monthly_change_aed": 4.5,
+    "annual_change_aed": 4.5,
+    "per_100km_at_8l_aed": 15.2,
+    "per_1500km_at_8l_aed": 228.0
+  },
+  {
+    "month": "2016-11",
+    "fuel": "eplus91",
+    "aed_litre": 1.72,
+    "fill_50l_aed": 86.0,
+    "monthly_change_aed": 4.5,
+    "annual_change_aed": 4.5,
+    "per_100km_at_8l_aed": 13.76,
+    "per_1500km_at_8l_aed": 206.4
+  },
+  {
+    "month": "2016-11",
+    "fuel": "diesel",
+    "aed_litre": 1.91,
+    "fill_50l_aed": 95.5,
+    "monthly_change_aed": 7.5,
+    "annual_change_aed": 2.0,
+    "per_100km_at_8l_aed": 15.28,
+    "per_1500km_at_8l_aed": 229.2
+  },
+  {
+    "month": "2016-12",
+    "fuel": "special95",
+    "aed_litre": 1.69,
+    "fill_50l_aed": 84.5,
+    "monthly_change_aed": -5.0,
+    "annual_change_aed": 0.5,
+    "per_100km_at_8l_aed": 13.52,
+    "per_1500km_at_8l_aed": 202.8
+  },
+  {
+    "month": "2016-12",
+    "fuel": "super98",
+    "aed_litre": 1.8,
+    "fill_50l_aed": 90.0,
+    "monthly_change_aed": -5.0,
+    "annual_change_aed": 0.5,
+    "per_100km_at_8l_aed": 14.4,
+    "per_1500km_at_8l_aed": 216.0
+  },
+  {
+    "month": "2016-12",
+    "fuel": "eplus91",
+    "aed_litre": 1.62,
+    "fill_50l_aed": 81.0,
+    "monthly_change_aed": -5.0,
+    "annual_change_aed": 0.5,
+    "per_100km_at_8l_aed": 12.96,
+    "per_1500km_at_8l_aed": 194.4
+  },
+  {
+    "month": "2016-12",
+    "fuel": "diesel",
+    "aed_litre": 1.81,
+    "fill_50l_aed": 90.5,
+    "monthly_change_aed": -5.0,
+    "annual_change_aed": -1.0,
+    "per_100km_at_8l_aed": 14.48,
+    "per_1500km_at_8l_aed": 217.2
+  },
+  {
+    "month": "2017-01",
+    "fuel": "special95",
+    "aed_litre": 1.8,
+    "fill_50l_aed": 90.0,
+    "monthly_change_aed": 5.5,
+    "annual_change_aed": 11.0,
+    "per_100km_at_8l_aed": 14.4,
+    "per_1500km_at_8l_aed": 216.0
+  },
+  {
+    "month": "2017-01",
+    "fuel": "super98",
+    "aed_litre": 1.91,
+    "fill_50l_aed": 95.5,
+    "monthly_change_aed": 5.5,
+    "annual_change_aed": 11.0,
+    "per_100km_at_8l_aed": 15.28,
+    "per_1500km_at_8l_aed": 229.2
+  },
+  {
+    "month": "2017-01",
+    "fuel": "eplus91",
+    "aed_litre": 1.73,
+    "fill_50l_aed": 86.5,
+    "monthly_change_aed": 5.5,
+    "annual_change_aed": 11.0,
+    "per_100km_at_8l_aed": 13.84,
+    "per_1500km_at_8l_aed": 207.6
+  },
+  {
+    "month": "2017-01",
+    "fuel": "diesel",
+    "aed_litre": 1.94,
+    "fill_50l_aed": 97.0,
+    "monthly_change_aed": 6.5,
+    "annual_change_aed": 16.5,
+    "per_100km_at_8l_aed": 15.52,
+    "per_1500km_at_8l_aed": 232.8
+  },
+  {
+    "month": "2017-02",
+    "fuel": "special95",
+    "aed_litre": 1.89,
+    "fill_50l_aed": 94.5,
+    "monthly_change_aed": 4.5,
+    "annual_change_aed": 21.0,
+    "per_100km_at_8l_aed": 15.12,
+    "per_1500km_at_8l_aed": 226.8
+  },
+  {
+    "month": "2017-02",
+    "fuel": "super98",
+    "aed_litre": 2.0,
+    "fill_50l_aed": 100.0,
+    "monthly_change_aed": 4.5,
+    "annual_change_aed": 21.0,
+    "per_100km_at_8l_aed": 16.0,
+    "per_1500km_at_8l_aed": 240.0
+  },
+  {
+    "month": "2017-02",
+    "fuel": "eplus91",
+    "aed_litre": 1.82,
+    "fill_50l_aed": 91.0,
+    "monthly_change_aed": 4.5,
+    "annual_change_aed": 21.0,
+    "per_100km_at_8l_aed": 14.56,
+    "per_1500km_at_8l_aed": 218.4
+  },
+  {
+    "month": "2017-02",
+    "fuel": "diesel",
+    "aed_litre": 2.0,
+    "fill_50l_aed": 100.0,
+    "monthly_change_aed": 3.0,
+    "annual_change_aed": 31.5,
+    "per_100km_at_8l_aed": 16.0,
+    "per_1500km_at_8l_aed": 240.0
+  },
+  {
+    "month": "2017-03",
+    "fuel": "special95",
+    "aed_litre": 1.92,
+    "fill_50l_aed": 96.0,
+    "monthly_change_aed": 1.5,
+    "annual_change_aed": 28.0,
+    "per_100km_at_8l_aed": 15.36,
+    "per_1500km_at_8l_aed": 230.4
+  },
+  {
+    "month": "2017-03",
+    "fuel": "super98",
+    "aed_litre": 2.03,
+    "fill_50l_aed": 101.5,
+    "monthly_change_aed": 1.5,
+    "annual_change_aed": 28.0,
+    "per_100km_at_8l_aed": 16.24,
+    "per_1500km_at_8l_aed": 243.6
+  },
+  {
+    "month": "2017-03",
+    "fuel": "eplus91",
+    "aed_litre": 1.85,
+    "fill_50l_aed": 92.5,
+    "monthly_change_aed": 1.5,
+    "annual_change_aed": 28.0,
+    "per_100km_at_8l_aed": 14.8,
+    "per_1500km_at_8l_aed": 222.0
+  },
+  {
+    "month": "2017-03",
+    "fuel": "diesel",
+    "aed_litre": 2.02,
+    "fill_50l_aed": 101.0,
+    "monthly_change_aed": 1.0,
+    "annual_change_aed": 31.0,
+    "per_100km_at_8l_aed": 16.16,
+    "per_1500km_at_8l_aed": 242.4
+  },
+  {
+    "month": "2017-04",
+    "fuel": "special95",
+    "aed_litre": 1.84,
+    "fill_50l_aed": 92.0,
+    "monthly_change_aed": -4.0,
+    "annual_change_aed": 16.5,
+    "per_100km_at_8l_aed": 14.72,
+    "per_1500km_at_8l_aed": 220.8
+  },
+  {
+    "month": "2017-04",
+    "fuel": "super98",
+    "aed_litre": 1.95,
+    "fill_50l_aed": 97.5,
+    "monthly_change_aed": -4.0,
+    "annual_change_aed": 16.5,
+    "per_100km_at_8l_aed": 15.6,
+    "per_1500km_at_8l_aed": 234.0
+  },
+  {
+    "month": "2017-04",
+    "fuel": "eplus91",
+    "aed_litre": 1.77,
+    "fill_50l_aed": 88.5,
+    "monthly_change_aed": -4.0,
+    "annual_change_aed": 16.5,
+    "per_100km_at_8l_aed": 14.16,
+    "per_1500km_at_8l_aed": 212.4
+  },
+  {
+    "month": "2017-04",
+    "fuel": "diesel",
+    "aed_litre": 1.95,
+    "fill_50l_aed": 97.5,
+    "monthly_change_aed": -3.5,
+    "annual_change_aed": 19.5,
+    "per_100km_at_8l_aed": 15.6,
+    "per_1500km_at_8l_aed": 234.0
+  },
+  {
+    "month": "2017-05",
+    "fuel": "special95",
+    "aed_litre": 1.9,
+    "fill_50l_aed": 95.0,
+    "monthly_change_aed": 3.0,
+    "annual_change_aed": 11.5,
+    "per_100km_at_8l_aed": 15.2,
+    "per_1500km_at_8l_aed": 228.0
+  },
+  {
+    "month": "2017-05",
+    "fuel": "super98",
+    "aed_litre": 2.01,
+    "fill_50l_aed": 100.5,
+    "monthly_change_aed": 3.0,
+    "annual_change_aed": 11.5,
+    "per_100km_at_8l_aed": 16.08,
+    "per_1500km_at_8l_aed": 241.2
+  },
+  {
+    "month": "2017-05",
+    "fuel": "eplus91",
+    "aed_litre": 1.83,
+    "fill_50l_aed": 91.5,
+    "monthly_change_aed": 3.0,
+    "annual_change_aed": 11.5,
+    "per_100km_at_8l_aed": 14.64,
+    "per_1500km_at_8l_aed": 219.6
+  },
+  {
+    "month": "2017-05",
+    "fuel": "diesel",
+    "aed_litre": 1.97,
+    "fill_50l_aed": 98.5,
+    "monthly_change_aed": 1.0,
+    "annual_change_aed": 18.5,
+    "per_100km_at_8l_aed": 15.76,
+    "per_1500km_at_8l_aed": 236.4
+  },
+  {
+    "month": "2017-06",
+    "fuel": "special95",
+    "aed_litre": 1.85,
+    "fill_50l_aed": 92.5,
+    "monthly_change_aed": -2.5,
+    "annual_change_aed": 5.0,
+    "per_100km_at_8l_aed": 14.8,
+    "per_1500km_at_8l_aed": 222.0
+  },
+  {
+    "month": "2017-06",
+    "fuel": "super98",
+    "aed_litre": 1.96,
+    "fill_50l_aed": 98.0,
+    "monthly_change_aed": -2.5,
+    "annual_change_aed": 5.0,
+    "per_100km_at_8l_aed": 15.68,
+    "per_1500km_at_8l_aed": 235.2
+  },
+  {
+    "month": "2017-06",
+    "fuel": "eplus91",
+    "aed_litre": 1.78,
+    "fill_50l_aed": 89.0,
+    "monthly_change_aed": -2.5,
+    "annual_change_aed": 5.0,
+    "per_100km_at_8l_aed": 14.24,
+    "per_1500km_at_8l_aed": 213.6
+  },
+  {
+    "month": "2017-06",
+    "fuel": "diesel",
+    "aed_litre": 1.9,
+    "fill_50l_aed": 95.0,
+    "monthly_change_aed": -3.5,
+    "annual_change_aed": 6.5,
+    "per_100km_at_8l_aed": 15.2,
+    "per_1500km_at_8l_aed": 228.0
+  },
+  {
+    "month": "2017-07",
+    "fuel": "special95",
+    "aed_litre": 1.75,
+    "fill_50l_aed": 87.5,
+    "monthly_change_aed": -5.0,
+    "annual_change_aed": -1.0,
+    "per_100km_at_8l_aed": 14.0,
+    "per_1500km_at_8l_aed": 210.0
+  },
+  {
+    "month": "2017-07",
+    "fuel": "super98",
+    "aed_litre": 1.86,
+    "fill_50l_aed": 93.0,
+    "monthly_change_aed": -5.0,
+    "annual_change_aed": -1.0,
+    "per_100km_at_8l_aed": 14.88,
+    "per_1500km_at_8l_aed": 223.2
+  },
+  {
+    "month": "2017-07",
+    "fuel": "eplus91",
+    "aed_litre": 1.68,
+    "fill_50l_aed": 84.0,
+    "monthly_change_aed": -5.0,
+    "annual_change_aed": -1.0,
+    "per_100km_at_8l_aed": 13.44,
+    "per_1500km_at_8l_aed": 201.6
+  },
+  {
+    "month": "2017-07",
+    "fuel": "diesel",
+    "aed_litre": 1.84,
+    "fill_50l_aed": 92.0,
+    "monthly_change_aed": -3.0,
+    "annual_change_aed": -0.5,
+    "per_100km_at_8l_aed": 14.72,
+    "per_1500km_at_8l_aed": 220.8
+  },
+  {
+    "month": "2017-08",
+    "fuel": "special95",
+    "aed_litre": 1.78,
+    "fill_50l_aed": 89.0,
+    "monthly_change_aed": 1.5,
+    "annual_change_aed": 8.0,
+    "per_100km_at_8l_aed": 14.24,
+    "per_1500km_at_8l_aed": 213.6
+  },
+  {
+    "month": "2017-08",
+    "fuel": "super98",
+    "aed_litre": 1.89,
+    "fill_50l_aed": 94.5,
+    "monthly_change_aed": 1.5,
+    "annual_change_aed": 8.0,
+    "per_100km_at_8l_aed": 15.12,
+    "per_1500km_at_8l_aed": 226.8
+  },
+  {
+    "month": "2017-08",
+    "fuel": "eplus91",
+    "aed_litre": 1.71,
+    "fill_50l_aed": 85.5,
+    "monthly_change_aed": 1.5,
+    "annual_change_aed": 8.0,
+    "per_100km_at_8l_aed": 13.68,
+    "per_1500km_at_8l_aed": 205.2
+  },
+  {
+    "month": "2017-08",
+    "fuel": "diesel",
+    "aed_litre": 1.88,
+    "fill_50l_aed": 94.0,
+    "monthly_change_aed": 2.0,
+    "annual_change_aed": 6.0,
+    "per_100km_at_8l_aed": 15.04,
+    "per_1500km_at_8l_aed": 225.6
+  },
+  {
+    "month": "2017-09",
+    "fuel": "special95",
+    "aed_litre": 1.9,
+    "fill_50l_aed": 95.0,
+    "monthly_change_aed": 6.0,
+    "annual_change_aed": 13.0,
+    "per_100km_at_8l_aed": 15.2,
+    "per_1500km_at_8l_aed": 228.0
+  },
+  {
+    "month": "2017-09",
+    "fuel": "super98",
+    "aed_litre": 2.01,
+    "fill_50l_aed": 100.5,
+    "monthly_change_aed": 6.0,
+    "annual_change_aed": 13.0,
+    "per_100km_at_8l_aed": 16.08,
+    "per_1500km_at_8l_aed": 241.2
+  },
+  {
+    "month": "2017-09",
+    "fuel": "eplus91",
+    "aed_litre": 1.83,
+    "fill_50l_aed": 91.5,
+    "monthly_change_aed": 6.0,
+    "annual_change_aed": 13.0,
+    "per_100km_at_8l_aed": 14.64,
+    "per_1500km_at_8l_aed": 219.6
+  },
+  {
+    "month": "2017-09",
+    "fuel": "diesel",
+    "aed_litre": 2.0,
+    "fill_50l_aed": 100.0,
+    "monthly_change_aed": 6.0,
+    "annual_change_aed": 14.0,
+    "per_100km_at_8l_aed": 16.0,
+    "per_1500km_at_8l_aed": 240.0
+  },
+  {
+    "month": "2017-10",
+    "fuel": "special95",
+    "aed_litre": 2.01,
+    "fill_50l_aed": 100.5,
+    "monthly_change_aed": 5.5,
+    "annual_change_aed": 15.5,
+    "per_100km_at_8l_aed": 16.08,
+    "per_1500km_at_8l_aed": 241.2
+  },
+  {
+    "month": "2017-10",
+    "fuel": "super98",
+    "aed_litre": 2.12,
+    "fill_50l_aed": 106.0,
+    "monthly_change_aed": 5.5,
+    "annual_change_aed": 15.5,
+    "per_100km_at_8l_aed": 16.96,
+    "per_1500km_at_8l_aed": 254.4
+  },
+  {
+    "month": "2017-10",
+    "fuel": "eplus91",
+    "aed_litre": 1.94,
+    "fill_50l_aed": 97.0,
+    "monthly_change_aed": 5.5,
+    "annual_change_aed": 15.5,
+    "per_100km_at_8l_aed": 15.52,
+    "per_1500km_at_8l_aed": 232.8
+  },
+  {
+    "month": "2017-10",
+    "fuel": "diesel",
+    "aed_litre": 2.1,
+    "fill_50l_aed": 105.0,
+    "monthly_change_aed": 5.0,
+    "annual_change_aed": 17.0,
+    "per_100km_at_8l_aed": 16.8,
+    "per_1500km_at_8l_aed": 252.0
+  },
+  {
+    "month": "2017-11",
+    "fuel": "special95",
+    "aed_litre": 1.92,
+    "fill_50l_aed": 96.0,
+    "monthly_change_aed": -4.5,
+    "annual_change_aed": 6.5,
+    "per_100km_at_8l_aed": 15.36,
+    "per_1500km_at_8l_aed": 230.4
+  },
+  {
+    "month": "2017-11",
+    "fuel": "super98",
+    "aed_litre": 2.03,
+    "fill_50l_aed": 101.5,
+    "monthly_change_aed": -4.5,
+    "annual_change_aed": 6.5,
+    "per_100km_at_8l_aed": 16.24,
+    "per_1500km_at_8l_aed": 243.6
+  },
+  {
+    "month": "2017-11",
+    "fuel": "eplus91",
+    "aed_litre": 1.85,
+    "fill_50l_aed": 92.5,
+    "monthly_change_aed": -4.5,
+    "annual_change_aed": 6.5,
+    "per_100km_at_8l_aed": 14.8,
+    "per_1500km_at_8l_aed": 222.0
+  },
+  {
+    "month": "2017-11",
+    "fuel": "diesel",
+    "aed_litre": 2.11,
+    "fill_50l_aed": 105.5,
+    "monthly_change_aed": 0.5,
+    "annual_change_aed": 10.0,
+    "per_100km_at_8l_aed": 16.88,
+    "per_1500km_at_8l_aed": 253.2
+  },
+  {
+    "month": "2017-12",
+    "fuel": "special95",
+    "aed_litre": 2.04,
+    "fill_50l_aed": 102.0,
+    "monthly_change_aed": 6.0,
+    "annual_change_aed": 17.5,
+    "per_100km_at_8l_aed": 16.32,
+    "per_1500km_at_8l_aed": 244.8
+  },
+  {
+    "month": "2017-12",
+    "fuel": "super98",
+    "aed_litre": 2.15,
+    "fill_50l_aed": 107.5,
+    "monthly_change_aed": 6.0,
+    "annual_change_aed": 17.5,
+    "per_100km_at_8l_aed": 17.2,
+    "per_1500km_at_8l_aed": 258.0
+  },
+  {
+    "month": "2017-12",
+    "fuel": "eplus91",
+    "aed_litre": 1.97,
+    "fill_50l_aed": 98.5,
+    "monthly_change_aed": 6.0,
+    "annual_change_aed": 17.5,
+    "per_100km_at_8l_aed": 15.76,
+    "per_1500km_at_8l_aed": 236.4
+  },
+  {
+    "month": "2017-12",
+    "fuel": "diesel",
+    "aed_litre": 2.2,
+    "fill_50l_aed": 110.0,
+    "monthly_change_aed": 4.5,
+    "annual_change_aed": 19.5,
+    "per_100km_at_8l_aed": 17.6,
+    "per_1500km_at_8l_aed": 264.0
+  },
+  {
+    "month": "2018-01",
+    "fuel": "special95",
+    "aed_litre": 2.12,
+    "fill_50l_aed": 106.0,
+    "monthly_change_aed": 4.0,
+    "annual_change_aed": 16.0,
+    "per_100km_at_8l_aed": 16.96,
+    "per_1500km_at_8l_aed": 254.4
+  },
+  {
+    "month": "2018-01",
+    "fuel": "super98",
+    "aed_litre": 2.24,
+    "fill_50l_aed": 112.0,
+    "monthly_change_aed": 4.5,
+    "annual_change_aed": 16.5,
+    "per_100km_at_8l_aed": 17.92,
+    "per_1500km_at_8l_aed": 268.8
+  },
+  {
+    "month": "2018-01",
+    "fuel": "eplus91",
+    "aed_litre": 2.05,
+    "fill_50l_aed": 102.5,
+    "monthly_change_aed": 4.0,
+    "annual_change_aed": 16.0,
+    "per_100km_at_8l_aed": 16.4,
+    "per_1500km_at_8l_aed": 246.0
+  },
+  {
+    "month": "2018-01",
+    "fuel": "diesel",
+    "aed_litre": 2.33,
+    "fill_50l_aed": 116.5,
+    "monthly_change_aed": 6.5,
+    "annual_change_aed": 19.5,
+    "per_100km_at_8l_aed": 18.64,
+    "per_1500km_at_8l_aed": 279.6
+  },
+  {
+    "month": "2018-02",
+    "fuel": "special95",
+    "aed_litre": 2.25,
+    "fill_50l_aed": 112.5,
+    "monthly_change_aed": 6.5,
+    "annual_change_aed": 18.0,
+    "per_100km_at_8l_aed": 18.0,
+    "per_1500km_at_8l_aed": 270.0
+  },
+  {
+    "month": "2018-02",
+    "fuel": "super98",
+    "aed_litre": 2.36,
+    "fill_50l_aed": 118.0,
+    "monthly_change_aed": 6.0,
+    "annual_change_aed": 18.0,
+    "per_100km_at_8l_aed": 18.88,
+    "per_1500km_at_8l_aed": 283.2
+  },
+  {
+    "month": "2018-02",
+    "fuel": "eplus91",
+    "aed_litre": 2.17,
+    "fill_50l_aed": 108.5,
+    "monthly_change_aed": 6.0,
+    "annual_change_aed": 17.5,
+    "per_100km_at_8l_aed": 17.36,
+    "per_1500km_at_8l_aed": 260.4
+  },
+  {
+    "month": "2018-02",
+    "fuel": "diesel",
+    "aed_litre": 2.49,
+    "fill_50l_aed": 124.5,
+    "monthly_change_aed": 8.0,
+    "annual_change_aed": 24.5,
+    "per_100km_at_8l_aed": 19.92,
+    "per_1500km_at_8l_aed": 298.8
+  },
+  {
+    "month": "2018-03",
+    "fuel": "special95",
+    "aed_litre": 2.22,
+    "fill_50l_aed": 111.0,
+    "monthly_change_aed": -1.5,
+    "annual_change_aed": 15.0,
+    "per_100km_at_8l_aed": 17.76,
+    "per_1500km_at_8l_aed": 266.4
+  },
+  {
+    "month": "2018-03",
+    "fuel": "super98",
+    "aed_litre": 2.33,
+    "fill_50l_aed": 116.5,
+    "monthly_change_aed": -1.5,
+    "annual_change_aed": 15.0,
+    "per_100km_at_8l_aed": 18.64,
+    "per_1500km_at_8l_aed": 279.6
+  },
+  {
+    "month": "2018-03",
+    "fuel": "eplus91",
+    "aed_litre": 2.14,
+    "fill_50l_aed": 107.0,
+    "monthly_change_aed": -1.5,
+    "annual_change_aed": 14.5,
+    "per_100km_at_8l_aed": 17.12,
+    "per_1500km_at_8l_aed": 256.8
+  },
+  {
+    "month": "2018-03",
+    "fuel": "diesel",
+    "aed_litre": 2.43,
+    "fill_50l_aed": 121.5,
+    "monthly_change_aed": -3.0,
+    "annual_change_aed": 20.5,
+    "per_100km_at_8l_aed": 19.44,
+    "per_1500km_at_8l_aed": 291.6
+  },
+  {
+    "month": "2018-04",
+    "fuel": "special95",
+    "aed_litre": 2.22,
+    "fill_50l_aed": 111.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": 19.0,
+    "per_100km_at_8l_aed": 17.76,
+    "per_1500km_at_8l_aed": 266.4
+  },
+  {
+    "month": "2018-04",
+    "fuel": "super98",
+    "aed_litre": 2.33,
+    "fill_50l_aed": 116.5,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": 19.0,
+    "per_100km_at_8l_aed": 18.64,
+    "per_1500km_at_8l_aed": 279.6
+  },
+  {
+    "month": "2018-04",
+    "fuel": "eplus91",
+    "aed_litre": 2.14,
+    "fill_50l_aed": 107.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": 18.5,
+    "per_100km_at_8l_aed": 17.12,
+    "per_1500km_at_8l_aed": 256.8
+  },
+  {
+    "month": "2018-04",
+    "fuel": "diesel",
+    "aed_litre": 2.4,
+    "fill_50l_aed": 120.0,
+    "monthly_change_aed": -1.5,
+    "annual_change_aed": 22.5,
+    "per_100km_at_8l_aed": 19.2,
+    "per_1500km_at_8l_aed": 288.0
+  },
+  {
+    "month": "2018-05",
+    "fuel": "special95",
+    "aed_litre": 2.37,
+    "fill_50l_aed": 118.5,
+    "monthly_change_aed": 7.5,
+    "annual_change_aed": 23.5,
+    "per_100km_at_8l_aed": 18.96,
+    "per_1500km_at_8l_aed": 284.4
+  },
+  {
+    "month": "2018-05",
+    "fuel": "super98",
+    "aed_litre": 2.49,
+    "fill_50l_aed": 124.5,
+    "monthly_change_aed": 8.0,
+    "annual_change_aed": 24.0,
+    "per_100km_at_8l_aed": 19.92,
+    "per_1500km_at_8l_aed": 298.8
+  },
+  {
+    "month": "2018-05",
+    "fuel": "eplus91",
+    "aed_litre": 2.3,
+    "fill_50l_aed": 115.0,
+    "monthly_change_aed": 8.0,
+    "annual_change_aed": 23.5,
+    "per_100km_at_8l_aed": 18.4,
+    "per_1500km_at_8l_aed": 276.0
+  },
+  {
+    "month": "2018-05",
+    "fuel": "diesel",
+    "aed_litre": 2.56,
+    "fill_50l_aed": 128.0,
+    "monthly_change_aed": 8.0,
+    "annual_change_aed": 29.5,
+    "per_100km_at_8l_aed": 20.48,
+    "per_1500km_at_8l_aed": 307.2
+  },
+  {
+    "month": "2018-06",
+    "fuel": "special95",
+    "aed_litre": 2.51,
+    "fill_50l_aed": 125.5,
+    "monthly_change_aed": 7.0,
+    "annual_change_aed": 33.0,
+    "per_100km_at_8l_aed": 20.08,
+    "per_1500km_at_8l_aed": 301.2
+  },
+  {
+    "month": "2018-06",
+    "fuel": "super98",
+    "aed_litre": 2.63,
+    "fill_50l_aed": 131.5,
+    "monthly_change_aed": 7.0,
+    "annual_change_aed": 33.5,
+    "per_100km_at_8l_aed": 21.04,
+    "per_1500km_at_8l_aed": 315.6
+  },
+  {
+    "month": "2018-06",
+    "fuel": "eplus91",
+    "aed_litre": 2.44,
+    "fill_50l_aed": 122.0,
+    "monthly_change_aed": 7.0,
+    "annual_change_aed": 33.0,
+    "per_100km_at_8l_aed": 19.52,
+    "per_1500km_at_8l_aed": 292.8
+  },
+  {
+    "month": "2018-06",
+    "fuel": "diesel",
+    "aed_litre": 2.71,
+    "fill_50l_aed": 135.5,
+    "monthly_change_aed": 7.5,
+    "annual_change_aed": 40.5,
+    "per_100km_at_8l_aed": 21.68,
+    "per_1500km_at_8l_aed": 325.2
+  },
+  {
+    "month": "2018-07",
+    "fuel": "special95",
+    "aed_litre": 2.45,
+    "fill_50l_aed": 122.5,
+    "monthly_change_aed": -3.0,
+    "annual_change_aed": 35.0,
+    "per_100km_at_8l_aed": 19.6,
+    "per_1500km_at_8l_aed": 294.0
+  },
+  {
+    "month": "2018-07",
+    "fuel": "super98",
+    "aed_litre": 2.56,
+    "fill_50l_aed": 128.0,
+    "monthly_change_aed": -3.5,
+    "annual_change_aed": 35.0,
+    "per_100km_at_8l_aed": 20.48,
+    "per_1500km_at_8l_aed": 307.2
+  },
+  {
+    "month": "2018-07",
+    "fuel": "eplus91",
+    "aed_litre": 2.37,
+    "fill_50l_aed": 118.5,
+    "monthly_change_aed": -3.5,
+    "annual_change_aed": 34.5,
+    "per_100km_at_8l_aed": 18.96,
+    "per_1500km_at_8l_aed": 284.4
+  },
+  {
+    "month": "2018-07",
+    "fuel": "diesel",
+    "aed_litre": 2.66,
+    "fill_50l_aed": 133.0,
+    "monthly_change_aed": -2.5,
+    "annual_change_aed": 41.0,
+    "per_100km_at_8l_aed": 21.28,
+    "per_1500km_at_8l_aed": 319.2
+  },
+  {
+    "month": "2018-08",
+    "fuel": "special95",
+    "aed_litre": 2.46,
+    "fill_50l_aed": 123.0,
+    "monthly_change_aed": 0.5,
+    "annual_change_aed": 34.0,
+    "per_100km_at_8l_aed": 19.68,
+    "per_1500km_at_8l_aed": 295.2
+  },
+  {
+    "month": "2018-08",
+    "fuel": "super98",
+    "aed_litre": 2.57,
+    "fill_50l_aed": 128.5,
+    "monthly_change_aed": 0.5,
+    "annual_change_aed": 34.0,
+    "per_100km_at_8l_aed": 20.56,
+    "per_1500km_at_8l_aed": 308.4
+  },
+  {
+    "month": "2018-08",
+    "fuel": "eplus91",
+    "aed_litre": 2.38,
+    "fill_50l_aed": 119.0,
+    "monthly_change_aed": 0.5,
+    "annual_change_aed": 33.5,
+    "per_100km_at_8l_aed": 19.04,
+    "per_1500km_at_8l_aed": 285.6
+  },
+  {
+    "month": "2018-08",
+    "fuel": "diesel",
+    "aed_litre": 2.63,
+    "fill_50l_aed": 131.5,
+    "monthly_change_aed": -1.5,
+    "annual_change_aed": 37.5,
+    "per_100km_at_8l_aed": 21.04,
+    "per_1500km_at_8l_aed": 315.6
+  },
+  {
+    "month": "2018-09",
+    "fuel": "special95",
+    "aed_litre": 2.48,
+    "fill_50l_aed": 124.0,
+    "monthly_change_aed": 1.0,
+    "annual_change_aed": 29.0,
+    "per_100km_at_8l_aed": 19.84,
+    "per_1500km_at_8l_aed": 297.6
+  },
+  {
+    "month": "2018-09",
+    "fuel": "super98",
+    "aed_litre": 2.59,
+    "fill_50l_aed": 129.5,
+    "monthly_change_aed": 1.0,
+    "annual_change_aed": 29.0,
+    "per_100km_at_8l_aed": 20.72,
+    "per_1500km_at_8l_aed": 310.8
+  },
+  {
+    "month": "2018-09",
+    "fuel": "eplus91",
+    "aed_litre": 2.4,
+    "fill_50l_aed": 120.0,
+    "monthly_change_aed": 1.0,
+    "annual_change_aed": 28.5,
+    "per_100km_at_8l_aed": 19.2,
+    "per_1500km_at_8l_aed": 288.0
+  },
+  {
+    "month": "2018-09",
+    "fuel": "diesel",
+    "aed_litre": 2.64,
+    "fill_50l_aed": 132.0,
+    "monthly_change_aed": 0.5,
+    "annual_change_aed": 32.0,
+    "per_100km_at_8l_aed": 21.12,
+    "per_1500km_at_8l_aed": 316.8
+  },
+  {
+    "month": "2018-10",
+    "fuel": "special95",
+    "aed_litre": 2.5,
+    "fill_50l_aed": 125.0,
+    "monthly_change_aed": 1.0,
+    "annual_change_aed": 24.5,
+    "per_100km_at_8l_aed": 20.0,
+    "per_1500km_at_8l_aed": 300.0
+  },
+  {
+    "month": "2018-10",
+    "fuel": "super98",
+    "aed_litre": 2.61,
+    "fill_50l_aed": 130.5,
+    "monthly_change_aed": 1.0,
+    "annual_change_aed": 24.5,
+    "per_100km_at_8l_aed": 20.88,
+    "per_1500km_at_8l_aed": 313.2
+  },
+  {
+    "month": "2018-10",
+    "fuel": "eplus91",
+    "aed_litre": 2.4,
+    "fill_50l_aed": 120.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": 23.0,
+    "per_100km_at_8l_aed": 19.2,
+    "per_1500km_at_8l_aed": 288.0
+  },
+  {
+    "month": "2018-10",
+    "fuel": "diesel",
+    "aed_litre": 2.76,
+    "fill_50l_aed": 138.0,
+    "monthly_change_aed": 6.0,
+    "annual_change_aed": 33.0,
+    "per_100km_at_8l_aed": 22.08,
+    "per_1500km_at_8l_aed": 331.2
+  },
+  {
+    "month": "2018-11",
+    "fuel": "special95",
+    "aed_litre": 2.46,
+    "fill_50l_aed": 123.0,
+    "monthly_change_aed": -2.0,
+    "annual_change_aed": 27.0,
+    "per_100km_at_8l_aed": 19.68,
+    "per_1500km_at_8l_aed": 295.2
+  },
+  {
+    "month": "2018-11",
+    "fuel": "super98",
+    "aed_litre": 2.57,
+    "fill_50l_aed": 128.5,
+    "monthly_change_aed": -2.0,
+    "annual_change_aed": 27.0,
+    "per_100km_at_8l_aed": 20.56,
+    "per_1500km_at_8l_aed": 308.4
+  },
+  {
+    "month": "2018-11",
+    "fuel": "eplus91",
+    "aed_litre": 2.38,
+    "fill_50l_aed": 119.0,
+    "monthly_change_aed": -1.0,
+    "annual_change_aed": 26.5,
+    "per_100km_at_8l_aed": 19.04,
+    "per_1500km_at_8l_aed": 285.6
+  },
+  {
+    "month": "2018-11",
+    "fuel": "diesel",
+    "aed_litre": 2.87,
+    "fill_50l_aed": 143.5,
+    "monthly_change_aed": 5.5,
+    "annual_change_aed": 38.0,
+    "per_100km_at_8l_aed": 22.96,
+    "per_1500km_at_8l_aed": 344.4
+  },
+  {
+    "month": "2018-12",
+    "fuel": "special95",
+    "aed_litre": 2.15,
+    "fill_50l_aed": 107.5,
+    "monthly_change_aed": -15.5,
+    "annual_change_aed": 5.5,
+    "per_100km_at_8l_aed": 17.2,
+    "per_1500km_at_8l_aed": 258.0
+  },
+  {
+    "month": "2018-12",
+    "fuel": "super98",
+    "aed_litre": 2.25,
+    "fill_50l_aed": 112.5,
+    "monthly_change_aed": -16.0,
+    "annual_change_aed": 5.0,
+    "per_100km_at_8l_aed": 18.0,
+    "per_1500km_at_8l_aed": 270.0
+  },
+  {
+    "month": "2018-12",
+    "fuel": "eplus91",
+    "aed_litre": 2.05,
+    "fill_50l_aed": 102.5,
+    "monthly_change_aed": -16.5,
+    "annual_change_aed": 4.0,
+    "per_100km_at_8l_aed": 16.4,
+    "per_1500km_at_8l_aed": 246.0
+  },
+  {
+    "month": "2018-12",
+    "fuel": "diesel",
+    "aed_litre": 2.61,
+    "fill_50l_aed": 130.5,
+    "monthly_change_aed": -13.0,
+    "annual_change_aed": 20.5,
+    "per_100km_at_8l_aed": 20.88,
+    "per_1500km_at_8l_aed": 313.2
+  },
+  {
+    "month": "2019-01",
+    "fuel": "special95",
+    "aed_litre": 1.89,
+    "fill_50l_aed": 94.5,
+    "monthly_change_aed": -13.0,
+    "annual_change_aed": -11.5,
+    "per_100km_at_8l_aed": 15.12,
+    "per_1500km_at_8l_aed": 226.8
+  },
+  {
+    "month": "2019-01",
+    "fuel": "super98",
+    "aed_litre": 2.0,
+    "fill_50l_aed": 100.0,
+    "monthly_change_aed": -12.5,
+    "annual_change_aed": -12.0,
+    "per_100km_at_8l_aed": 16.0,
+    "per_1500km_at_8l_aed": 240.0
+  },
+  {
+    "month": "2019-01",
+    "fuel": "eplus91",
+    "aed_litre": 1.81,
+    "fill_50l_aed": 90.5,
+    "monthly_change_aed": -12.0,
+    "annual_change_aed": -12.0,
+    "per_100km_at_8l_aed": 14.48,
+    "per_1500km_at_8l_aed": 217.2
+  },
+  {
+    "month": "2019-01",
+    "fuel": "diesel",
+    "aed_litre": 2.3,
+    "fill_50l_aed": 115.0,
+    "monthly_change_aed": -15.5,
+    "annual_change_aed": -1.5,
+    "per_100km_at_8l_aed": 18.4,
+    "per_1500km_at_8l_aed": 276.0
+  },
+  {
+    "month": "2019-02",
+    "fuel": "special95",
+    "aed_litre": 1.84,
+    "fill_50l_aed": 92.0,
+    "monthly_change_aed": -2.5,
+    "annual_change_aed": -20.5,
+    "per_100km_at_8l_aed": 14.72,
+    "per_1500km_at_8l_aed": 220.8
+  },
+  {
+    "month": "2019-02",
+    "fuel": "super98",
+    "aed_litre": 1.95,
+    "fill_50l_aed": 97.5,
+    "monthly_change_aed": -2.5,
+    "annual_change_aed": -20.5,
+    "per_100km_at_8l_aed": 15.6,
+    "per_1500km_at_8l_aed": 234.0
+  },
+  {
+    "month": "2019-02",
+    "fuel": "eplus91",
+    "aed_litre": 1.76,
+    "fill_50l_aed": 88.0,
+    "monthly_change_aed": -2.5,
+    "annual_change_aed": -20.5,
+    "per_100km_at_8l_aed": 14.08,
+    "per_1500km_at_8l_aed": 211.2
+  },
+  {
+    "month": "2019-02",
+    "fuel": "diesel",
+    "aed_litre": 2.28,
+    "fill_50l_aed": 114.0,
+    "monthly_change_aed": -1.0,
+    "annual_change_aed": -10.5,
+    "per_100km_at_8l_aed": 18.24,
+    "per_1500km_at_8l_aed": 273.6
+  },
+  {
+    "month": "2019-03",
+    "fuel": "special95",
+    "aed_litre": 1.92,
+    "fill_50l_aed": 96.0,
+    "monthly_change_aed": 4.0,
+    "annual_change_aed": -15.0,
+    "per_100km_at_8l_aed": 15.36,
+    "per_1500km_at_8l_aed": 230.4
+  },
+  {
+    "month": "2019-03",
+    "fuel": "super98",
+    "aed_litre": 2.04,
+    "fill_50l_aed": 102.0,
+    "monthly_change_aed": 4.5,
+    "annual_change_aed": -14.5,
+    "per_100km_at_8l_aed": 16.32,
+    "per_1500km_at_8l_aed": 244.8
+  },
+  {
+    "month": "2019-03",
+    "fuel": "eplus91",
+    "aed_litre": 1.83,
+    "fill_50l_aed": 91.5,
+    "monthly_change_aed": 3.5,
+    "annual_change_aed": -15.5,
+    "per_100km_at_8l_aed": 14.64,
+    "per_1500km_at_8l_aed": 219.6
+  },
+  {
+    "month": "2019-03",
+    "fuel": "diesel",
+    "aed_litre": 2.41,
+    "fill_50l_aed": 120.5,
+    "monthly_change_aed": 6.5,
+    "annual_change_aed": -1.0,
+    "per_100km_at_8l_aed": 19.28,
+    "per_1500km_at_8l_aed": 289.2
+  },
+  {
+    "month": "2019-04",
+    "fuel": "special95",
+    "aed_litre": 2.11,
+    "fill_50l_aed": 105.5,
+    "monthly_change_aed": 9.5,
+    "annual_change_aed": -5.5,
+    "per_100km_at_8l_aed": 16.88,
+    "per_1500km_at_8l_aed": 253.2
+  },
+  {
+    "month": "2019-04",
+    "fuel": "super98",
+    "aed_litre": 2.23,
+    "fill_50l_aed": 111.5,
+    "monthly_change_aed": 9.5,
+    "annual_change_aed": -5.0,
+    "per_100km_at_8l_aed": 17.84,
+    "per_1500km_at_8l_aed": 267.6
+  },
+  {
+    "month": "2019-04",
+    "fuel": "eplus91",
+    "aed_litre": 2.04,
+    "fill_50l_aed": 102.0,
+    "monthly_change_aed": 10.5,
+    "annual_change_aed": -5.0,
+    "per_100km_at_8l_aed": 16.32,
+    "per_1500km_at_8l_aed": 244.8
+  },
+  {
+    "month": "2019-04",
+    "fuel": "diesel",
+    "aed_litre": 2.49,
+    "fill_50l_aed": 124.5,
+    "monthly_change_aed": 4.0,
+    "annual_change_aed": 4.5,
+    "per_100km_at_8l_aed": 19.92,
+    "per_1500km_at_8l_aed": 298.8
+  },
+  {
+    "month": "2019-05",
+    "fuel": "special95",
+    "aed_litre": 2.34,
+    "fill_50l_aed": 117.0,
+    "monthly_change_aed": 11.5,
+    "annual_change_aed": -1.5,
+    "per_100km_at_8l_aed": 18.72,
+    "per_1500km_at_8l_aed": 280.8
+  },
+  {
+    "month": "2019-05",
+    "fuel": "super98",
+    "aed_litre": 2.48,
+    "fill_50l_aed": 124.0,
+    "monthly_change_aed": 12.5,
+    "annual_change_aed": -0.5,
+    "per_100km_at_8l_aed": 19.84,
+    "per_1500km_at_8l_aed": 297.6
+  },
+  {
+    "month": "2019-05",
+    "fuel": "eplus91",
+    "aed_litre": 2.25,
+    "fill_50l_aed": 112.5,
+    "monthly_change_aed": 10.5,
+    "annual_change_aed": -2.5,
+    "per_100km_at_8l_aed": 18.0,
+    "per_1500km_at_8l_aed": 270.0
+  },
+  {
+    "month": "2019-05",
+    "fuel": "diesel",
+    "aed_litre": 2.53,
+    "fill_50l_aed": 126.5,
+    "monthly_change_aed": 2.0,
+    "annual_change_aed": -1.5,
+    "per_100km_at_8l_aed": 20.24,
+    "per_1500km_at_8l_aed": 303.6
+  },
+  {
+    "month": "2019-06",
+    "fuel": "special95",
+    "aed_litre": 2.42,
+    "fill_50l_aed": 121.0,
+    "monthly_change_aed": 4.0,
+    "annual_change_aed": -4.5,
+    "per_100km_at_8l_aed": 19.36,
+    "per_1500km_at_8l_aed": 290.4
+  },
+  {
+    "month": "2019-06",
+    "fuel": "super98",
+    "aed_litre": 2.53,
+    "fill_50l_aed": 126.5,
+    "monthly_change_aed": 2.5,
+    "annual_change_aed": -5.0,
+    "per_100km_at_8l_aed": 20.24,
+    "per_1500km_at_8l_aed": 303.6
+  },
+  {
+    "month": "2019-06",
+    "fuel": "eplus91",
+    "aed_litre": 2.34,
+    "fill_50l_aed": 117.0,
+    "monthly_change_aed": 4.5,
+    "annual_change_aed": -5.0,
+    "per_100km_at_8l_aed": 18.72,
+    "per_1500km_at_8l_aed": 280.8
+  },
+  {
+    "month": "2019-06",
+    "fuel": "diesel",
+    "aed_litre": 2.56,
+    "fill_50l_aed": 128.0,
+    "monthly_change_aed": 1.5,
+    "annual_change_aed": -7.5,
+    "per_100km_at_8l_aed": 20.48,
+    "per_1500km_at_8l_aed": 307.2
+  },
+  {
+    "month": "2019-07",
+    "fuel": "special95",
+    "aed_litre": 2.18,
+    "fill_50l_aed": 109.0,
+    "monthly_change_aed": -12.0,
+    "annual_change_aed": -13.5,
+    "per_100km_at_8l_aed": 17.44,
+    "per_1500km_at_8l_aed": 261.6
+  },
+  {
+    "month": "2019-07",
+    "fuel": "super98",
+    "aed_litre": 2.3,
+    "fill_50l_aed": 115.0,
+    "monthly_change_aed": -11.5,
+    "annual_change_aed": -13.0,
+    "per_100km_at_8l_aed": 18.4,
+    "per_1500km_at_8l_aed": 276.0
+  },
+  {
+    "month": "2019-07",
+    "fuel": "eplus91",
+    "aed_litre": 2.11,
+    "fill_50l_aed": 105.5,
+    "monthly_change_aed": -11.5,
+    "annual_change_aed": -13.0,
+    "per_100km_at_8l_aed": 16.88,
+    "per_1500km_at_8l_aed": 253.2
+  },
+  {
+    "month": "2019-07",
+    "fuel": "diesel",
+    "aed_litre": 2.35,
+    "fill_50l_aed": 117.5,
+    "monthly_change_aed": -10.5,
+    "annual_change_aed": -15.5,
+    "per_100km_at_8l_aed": 18.8,
+    "per_1500km_at_8l_aed": 282.0
+  },
+  {
+    "month": "2019-08",
+    "fuel": "special95",
+    "aed_litre": 2.26,
+    "fill_50l_aed": 113.0,
+    "monthly_change_aed": 4.0,
+    "annual_change_aed": -10.0,
+    "per_100km_at_8l_aed": 18.08,
+    "per_1500km_at_8l_aed": 271.2
+  },
+  {
+    "month": "2019-08",
+    "fuel": "super98",
+    "aed_litre": 2.37,
+    "fill_50l_aed": 118.5,
+    "monthly_change_aed": 3.5,
+    "annual_change_aed": -10.0,
+    "per_100km_at_8l_aed": 18.96,
+    "per_1500km_at_8l_aed": 284.4
+  },
+  {
+    "month": "2019-08",
+    "fuel": "eplus91",
+    "aed_litre": 2.18,
+    "fill_50l_aed": 109.0,
+    "monthly_change_aed": 3.5,
+    "annual_change_aed": -10.0,
+    "per_100km_at_8l_aed": 17.44,
+    "per_1500km_at_8l_aed": 261.6
+  },
+  {
+    "month": "2019-08",
+    "fuel": "diesel",
+    "aed_litre": 2.42,
+    "fill_50l_aed": 121.0,
+    "monthly_change_aed": 3.5,
+    "annual_change_aed": -10.5,
+    "per_100km_at_8l_aed": 19.36,
+    "per_1500km_at_8l_aed": 290.4
+  },
+  {
+    "month": "2019-09",
+    "fuel": "special95",
+    "aed_litre": 2.16,
+    "fill_50l_aed": 108.0,
+    "monthly_change_aed": -5.0,
+    "annual_change_aed": -16.0,
+    "per_100km_at_8l_aed": 17.28,
+    "per_1500km_at_8l_aed": 259.2
+  },
+  {
+    "month": "2019-09",
+    "fuel": "super98",
+    "aed_litre": 2.28,
+    "fill_50l_aed": 114.0,
+    "monthly_change_aed": -4.5,
+    "annual_change_aed": -15.5,
+    "per_100km_at_8l_aed": 18.24,
+    "per_1500km_at_8l_aed": 273.6
+  },
+  {
+    "month": "2019-09",
+    "fuel": "eplus91",
+    "aed_litre": 2.08,
+    "fill_50l_aed": 104.0,
+    "monthly_change_aed": -5.0,
+    "annual_change_aed": -16.0,
+    "per_100km_at_8l_aed": 16.64,
+    "per_1500km_at_8l_aed": 249.6
+  },
+  {
+    "month": "2019-09",
+    "fuel": "diesel",
+    "aed_litre": 2.38,
+    "fill_50l_aed": 119.0,
+    "monthly_change_aed": -2.0,
+    "annual_change_aed": -13.0,
+    "per_100km_at_8l_aed": 19.04,
+    "per_1500km_at_8l_aed": 285.6
+  },
+  {
+    "month": "2019-10",
+    "fuel": "special95",
+    "aed_litre": 2.12,
+    "fill_50l_aed": 106.0,
+    "monthly_change_aed": -2.0,
+    "annual_change_aed": -19.0,
+    "per_100km_at_8l_aed": 16.96,
+    "per_1500km_at_8l_aed": 254.4
+  },
+  {
+    "month": "2019-10",
+    "fuel": "super98",
+    "aed_litre": 2.24,
+    "fill_50l_aed": 112.0,
+    "monthly_change_aed": -2.0,
+    "annual_change_aed": -18.5,
+    "per_100km_at_8l_aed": 17.92,
+    "per_1500km_at_8l_aed": 268.8
+  },
+  {
+    "month": "2019-10",
+    "fuel": "eplus91",
+    "aed_litre": 2.04,
+    "fill_50l_aed": 102.0,
+    "monthly_change_aed": -2.0,
+    "annual_change_aed": -18.0,
+    "per_100km_at_8l_aed": 16.32,
+    "per_1500km_at_8l_aed": 244.8
+  },
+  {
+    "month": "2019-10",
+    "fuel": "diesel",
+    "aed_litre": 2.41,
+    "fill_50l_aed": 120.5,
+    "monthly_change_aed": 1.5,
+    "annual_change_aed": -17.5,
+    "per_100km_at_8l_aed": 19.28,
+    "per_1500km_at_8l_aed": 289.2
+  },
+  {
+    "month": "2019-11",
+    "fuel": "special95",
+    "aed_litre": 2.09,
+    "fill_50l_aed": 104.5,
+    "monthly_change_aed": -1.5,
+    "annual_change_aed": -18.5,
+    "per_100km_at_8l_aed": 16.72,
+    "per_1500km_at_8l_aed": 250.8
+  },
+  {
+    "month": "2019-11",
+    "fuel": "super98",
+    "aed_litre": 2.2,
+    "fill_50l_aed": 110.0,
+    "monthly_change_aed": -2.0,
+    "annual_change_aed": -18.5,
+    "per_100km_at_8l_aed": 17.6,
+    "per_1500km_at_8l_aed": 264.0
+  },
+  {
+    "month": "2019-11",
+    "fuel": "eplus91",
+    "aed_litre": 2.02,
+    "fill_50l_aed": 101.0,
+    "monthly_change_aed": -1.0,
+    "annual_change_aed": -18.0,
+    "per_100km_at_8l_aed": 16.16,
+    "per_1500km_at_8l_aed": 242.4
+  },
+  {
+    "month": "2019-11",
+    "fuel": "diesel",
+    "aed_litre": 2.38,
+    "fill_50l_aed": 119.0,
+    "monthly_change_aed": -1.5,
+    "annual_change_aed": -24.5,
+    "per_100km_at_8l_aed": 19.04,
+    "per_1500km_at_8l_aed": 285.6
+  },
+  {
+    "month": "2019-12",
+    "fuel": "special95",
+    "aed_litre": 2.12,
+    "fill_50l_aed": 106.0,
+    "monthly_change_aed": 1.5,
+    "annual_change_aed": -1.5,
+    "per_100km_at_8l_aed": 16.96,
+    "per_1500km_at_8l_aed": 254.4
+  },
+  {
+    "month": "2019-12",
+    "fuel": "super98",
+    "aed_litre": 2.24,
+    "fill_50l_aed": 112.0,
+    "monthly_change_aed": 2.0,
+    "annual_change_aed": -0.5,
+    "per_100km_at_8l_aed": 17.92,
+    "per_1500km_at_8l_aed": 268.8
+  },
+  {
+    "month": "2019-12",
+    "fuel": "eplus91",
+    "aed_litre": 2.05,
+    "fill_50l_aed": 102.5,
+    "monthly_change_aed": 1.5,
+    "annual_change_aed": 0.0,
+    "per_100km_at_8l_aed": 16.4,
+    "per_1500km_at_8l_aed": 246.0
+  },
+  {
+    "month": "2019-12",
+    "fuel": "diesel",
+    "aed_litre": 2.38,
+    "fill_50l_aed": 119.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -11.5,
+    "per_100km_at_8l_aed": 19.04,
+    "per_1500km_at_8l_aed": 285.6
+  },
+  {
+    "month": "2020-01",
+    "fuel": "special95",
+    "aed_litre": 2.12,
+    "fill_50l_aed": 106.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": 11.5,
+    "per_100km_at_8l_aed": 16.96,
+    "per_1500km_at_8l_aed": 254.4
+  },
+  {
+    "month": "2020-01",
+    "fuel": "super98",
+    "aed_litre": 2.24,
+    "fill_50l_aed": 112.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": 12.0,
+    "per_100km_at_8l_aed": 17.92,
+    "per_1500km_at_8l_aed": 268.8
+  },
+  {
+    "month": "2020-01",
+    "fuel": "eplus91",
+    "aed_litre": 2.05,
+    "fill_50l_aed": 102.5,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": 12.0,
+    "per_100km_at_8l_aed": 16.4,
+    "per_1500km_at_8l_aed": 246.0
+  },
+  {
+    "month": "2020-01",
+    "fuel": "diesel",
+    "aed_litre": 2.38,
+    "fill_50l_aed": 119.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": 4.0,
+    "per_100km_at_8l_aed": 19.04,
+    "per_1500km_at_8l_aed": 285.6
+  },
+  {
+    "month": "2020-02",
+    "fuel": "special95",
+    "aed_litre": 2.12,
+    "fill_50l_aed": 106.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": 14.0,
+    "per_100km_at_8l_aed": 16.96,
+    "per_1500km_at_8l_aed": 254.4
+  },
+  {
+    "month": "2020-02",
+    "fuel": "super98",
+    "aed_litre": 2.24,
+    "fill_50l_aed": 112.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": 14.5,
+    "per_100km_at_8l_aed": 17.92,
+    "per_1500km_at_8l_aed": 268.8
+  },
+  {
+    "month": "2020-02",
+    "fuel": "eplus91",
+    "aed_litre": 2.05,
+    "fill_50l_aed": 102.5,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": 14.5,
+    "per_100km_at_8l_aed": 16.4,
+    "per_1500km_at_8l_aed": 246.0
+  },
+  {
+    "month": "2020-02",
+    "fuel": "diesel",
+    "aed_litre": 2.4,
+    "fill_50l_aed": 120.0,
+    "monthly_change_aed": 1.0,
+    "annual_change_aed": 6.0,
+    "per_100km_at_8l_aed": 19.2,
+    "per_1500km_at_8l_aed": 288.0
+  },
+  {
+    "month": "2020-03",
+    "fuel": "special95",
+    "aed_litre": 2.04,
+    "fill_50l_aed": 102.0,
+    "monthly_change_aed": -4.0,
+    "annual_change_aed": 6.0,
+    "per_100km_at_8l_aed": 16.32,
+    "per_1500km_at_8l_aed": 244.8
+  },
+  {
+    "month": "2020-03",
+    "fuel": "super98",
+    "aed_litre": 2.16,
+    "fill_50l_aed": 108.0,
+    "monthly_change_aed": -4.0,
+    "annual_change_aed": 6.0,
+    "per_100km_at_8l_aed": 17.28,
+    "per_1500km_at_8l_aed": 259.2
+  },
+  {
+    "month": "2020-03",
+    "fuel": "eplus91",
+    "aed_litre": 1.97,
+    "fill_50l_aed": 98.5,
+    "monthly_change_aed": -4.0,
+    "annual_change_aed": 7.0,
+    "per_100km_at_8l_aed": 15.76,
+    "per_1500km_at_8l_aed": 236.4
+  },
+  {
+    "month": "2020-03",
+    "fuel": "diesel",
+    "aed_litre": 2.25,
+    "fill_50l_aed": 112.5,
+    "monthly_change_aed": -7.5,
+    "annual_change_aed": -8.0,
+    "per_100km_at_8l_aed": 18.0,
+    "per_1500km_at_8l_aed": 270.0
+  },
+  {
+    "month": "2020-04",
+    "fuel": "special95",
+    "aed_litre": 1.8,
+    "fill_50l_aed": 90.0,
+    "monthly_change_aed": -12.0,
+    "annual_change_aed": -15.5,
+    "per_100km_at_8l_aed": 14.4,
+    "per_1500km_at_8l_aed": 216.0
+  },
+  {
+    "month": "2020-04",
+    "fuel": "super98",
+    "aed_litre": 1.91,
+    "fill_50l_aed": 95.5,
+    "monthly_change_aed": -12.5,
+    "annual_change_aed": -16.0,
+    "per_100km_at_8l_aed": 15.28,
+    "per_1500km_at_8l_aed": 229.2
+  },
+  {
+    "month": "2020-04",
+    "fuel": "eplus91",
+    "aed_litre": 1.72,
+    "fill_50l_aed": 86.0,
+    "monthly_change_aed": -12.5,
+    "annual_change_aed": -16.0,
+    "per_100km_at_8l_aed": 13.76,
+    "per_1500km_at_8l_aed": 206.4
+  },
+  {
+    "month": "2020-04",
+    "fuel": "diesel",
+    "aed_litre": 2.06,
+    "fill_50l_aed": 103.0,
+    "monthly_change_aed": -9.5,
+    "annual_change_aed": -21.5,
+    "per_100km_at_8l_aed": 16.48,
+    "per_1500km_at_8l_aed": 247.2
+  },
+  {
+    "month": "2020-05",
+    "fuel": "special95",
+    "aed_litre": 1.8,
+    "fill_50l_aed": 90.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -27.0,
+    "per_100km_at_8l_aed": 14.4,
+    "per_1500km_at_8l_aed": 216.0
+  },
+  {
+    "month": "2020-05",
+    "fuel": "super98",
+    "aed_litre": 1.91,
+    "fill_50l_aed": 95.5,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -28.5,
+    "per_100km_at_8l_aed": 15.28,
+    "per_1500km_at_8l_aed": 229.2
+  },
+  {
+    "month": "2020-05",
+    "fuel": "eplus91",
+    "aed_litre": 1.72,
+    "fill_50l_aed": 86.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -26.5,
+    "per_100km_at_8l_aed": 13.76,
+    "per_1500km_at_8l_aed": 206.4
+  },
+  {
+    "month": "2020-05",
+    "fuel": "diesel",
+    "aed_litre": 2.06,
+    "fill_50l_aed": 103.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -23.5,
+    "per_100km_at_8l_aed": 16.48,
+    "per_1500km_at_8l_aed": 247.2
+  },
+  {
+    "month": "2020-06",
+    "fuel": "special95",
+    "aed_litre": 1.8,
+    "fill_50l_aed": 90.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -31.0,
+    "per_100km_at_8l_aed": 14.4,
+    "per_1500km_at_8l_aed": 216.0
+  },
+  {
+    "month": "2020-06",
+    "fuel": "super98",
+    "aed_litre": 1.91,
+    "fill_50l_aed": 95.5,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -31.0,
+    "per_100km_at_8l_aed": 15.28,
+    "per_1500km_at_8l_aed": 229.2
+  },
+  {
+    "month": "2020-06",
+    "fuel": "eplus91",
+    "aed_litre": 1.72,
+    "fill_50l_aed": 86.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -31.0,
+    "per_100km_at_8l_aed": 13.76,
+    "per_1500km_at_8l_aed": 206.4
+  },
+  {
+    "month": "2020-06",
+    "fuel": "diesel",
+    "aed_litre": 2.06,
+    "fill_50l_aed": 103.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -25.0,
+    "per_100km_at_8l_aed": 16.48,
+    "per_1500km_at_8l_aed": 247.2
+  },
+  {
+    "month": "2020-07",
+    "fuel": "special95",
+    "aed_litre": 1.8,
+    "fill_50l_aed": 90.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -19.0,
+    "per_100km_at_8l_aed": 14.4,
+    "per_1500km_at_8l_aed": 216.0
+  },
+  {
+    "month": "2020-07",
+    "fuel": "super98",
+    "aed_litre": 1.91,
+    "fill_50l_aed": 95.5,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -19.5,
+    "per_100km_at_8l_aed": 15.28,
+    "per_1500km_at_8l_aed": 229.2
+  },
+  {
+    "month": "2020-07",
+    "fuel": "eplus91",
+    "aed_litre": 1.72,
+    "fill_50l_aed": 86.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -19.5,
+    "per_100km_at_8l_aed": 13.76,
+    "per_1500km_at_8l_aed": 206.4
+  },
+  {
+    "month": "2020-07",
+    "fuel": "diesel",
+    "aed_litre": 2.06,
+    "fill_50l_aed": 103.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -14.5,
+    "per_100km_at_8l_aed": 16.48,
+    "per_1500km_at_8l_aed": 247.2
+  },
+  {
+    "month": "2020-08",
+    "fuel": "special95",
+    "aed_litre": 1.8,
+    "fill_50l_aed": 90.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -23.0,
+    "per_100km_at_8l_aed": 14.4,
+    "per_1500km_at_8l_aed": 216.0
+  },
+  {
+    "month": "2020-08",
+    "fuel": "super98",
+    "aed_litre": 1.91,
+    "fill_50l_aed": 95.5,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -23.0,
+    "per_100km_at_8l_aed": 15.28,
+    "per_1500km_at_8l_aed": 229.2
+  },
+  {
+    "month": "2020-08",
+    "fuel": "eplus91",
+    "aed_litre": 1.72,
+    "fill_50l_aed": 86.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -23.0,
+    "per_100km_at_8l_aed": 13.76,
+    "per_1500km_at_8l_aed": 206.4
+  },
+  {
+    "month": "2020-08",
+    "fuel": "diesel",
+    "aed_litre": 2.06,
+    "fill_50l_aed": 103.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -18.0,
+    "per_100km_at_8l_aed": 16.48,
+    "per_1500km_at_8l_aed": 247.2
+  },
+  {
+    "month": "2020-09",
+    "fuel": "special95",
+    "aed_litre": 1.8,
+    "fill_50l_aed": 90.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -18.0,
+    "per_100km_at_8l_aed": 14.4,
+    "per_1500km_at_8l_aed": 216.0
+  },
+  {
+    "month": "2020-09",
+    "fuel": "super98",
+    "aed_litre": 1.91,
+    "fill_50l_aed": 95.5,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -18.5,
+    "per_100km_at_8l_aed": 15.28,
+    "per_1500km_at_8l_aed": 229.2
+  },
+  {
+    "month": "2020-09",
+    "fuel": "eplus91",
+    "aed_litre": 1.72,
+    "fill_50l_aed": 86.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -18.0,
+    "per_100km_at_8l_aed": 13.76,
+    "per_1500km_at_8l_aed": 206.4
+  },
+  {
+    "month": "2020-09",
+    "fuel": "diesel",
+    "aed_litre": 2.06,
+    "fill_50l_aed": 103.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -16.0,
+    "per_100km_at_8l_aed": 16.48,
+    "per_1500km_at_8l_aed": 247.2
+  },
+  {
+    "month": "2020-10",
+    "fuel": "special95",
+    "aed_litre": 1.8,
+    "fill_50l_aed": 90.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -16.0,
+    "per_100km_at_8l_aed": 14.4,
+    "per_1500km_at_8l_aed": 216.0
+  },
+  {
+    "month": "2020-10",
+    "fuel": "super98",
+    "aed_litre": 1.91,
+    "fill_50l_aed": 95.5,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -16.5,
+    "per_100km_at_8l_aed": 15.28,
+    "per_1500km_at_8l_aed": 229.2
+  },
+  {
+    "month": "2020-10",
+    "fuel": "eplus91",
+    "aed_litre": 1.72,
+    "fill_50l_aed": 86.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -16.0,
+    "per_100km_at_8l_aed": 13.76,
+    "per_1500km_at_8l_aed": 206.4
+  },
+  {
+    "month": "2020-10",
+    "fuel": "diesel",
+    "aed_litre": 2.06,
+    "fill_50l_aed": 103.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -17.5,
+    "per_100km_at_8l_aed": 16.48,
+    "per_1500km_at_8l_aed": 247.2
+  },
+  {
+    "month": "2020-11",
+    "fuel": "special95",
+    "aed_litre": 1.8,
+    "fill_50l_aed": 90.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -14.5,
+    "per_100km_at_8l_aed": 14.4,
+    "per_1500km_at_8l_aed": 216.0
+  },
+  {
+    "month": "2020-11",
+    "fuel": "super98",
+    "aed_litre": 1.91,
+    "fill_50l_aed": 95.5,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -14.5,
+    "per_100km_at_8l_aed": 15.28,
+    "per_1500km_at_8l_aed": 229.2
+  },
+  {
+    "month": "2020-11",
+    "fuel": "eplus91",
+    "aed_litre": 1.72,
+    "fill_50l_aed": 86.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -15.0,
+    "per_100km_at_8l_aed": 13.76,
+    "per_1500km_at_8l_aed": 206.4
+  },
+  {
+    "month": "2020-11",
+    "fuel": "diesel",
+    "aed_litre": 2.06,
+    "fill_50l_aed": 103.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -16.0,
+    "per_100km_at_8l_aed": 16.48,
+    "per_1500km_at_8l_aed": 247.2
+  },
+  {
+    "month": "2020-12",
+    "fuel": "special95",
+    "aed_litre": 1.8,
+    "fill_50l_aed": 90.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -16.0,
+    "per_100km_at_8l_aed": 14.4,
+    "per_1500km_at_8l_aed": 216.0
+  },
+  {
+    "month": "2020-12",
+    "fuel": "super98",
+    "aed_litre": 1.91,
+    "fill_50l_aed": 95.5,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -16.5,
+    "per_100km_at_8l_aed": 15.28,
+    "per_1500km_at_8l_aed": 229.2
+  },
+  {
+    "month": "2020-12",
+    "fuel": "eplus91",
+    "aed_litre": 1.72,
+    "fill_50l_aed": 86.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -16.5,
+    "per_100km_at_8l_aed": 13.76,
+    "per_1500km_at_8l_aed": 206.4
+  },
+  {
+    "month": "2020-12",
+    "fuel": "diesel",
+    "aed_litre": 2.06,
+    "fill_50l_aed": 103.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -16.0,
+    "per_100km_at_8l_aed": 16.48,
+    "per_1500km_at_8l_aed": 247.2
+  },
+  {
+    "month": "2021-01",
+    "fuel": "special95",
+    "aed_litre": 1.8,
+    "fill_50l_aed": 90.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -16.0,
+    "per_100km_at_8l_aed": 14.4,
+    "per_1500km_at_8l_aed": 216.0
+  },
+  {
+    "month": "2021-01",
+    "fuel": "super98",
+    "aed_litre": 1.91,
+    "fill_50l_aed": 95.5,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -16.5,
+    "per_100km_at_8l_aed": 15.28,
+    "per_1500km_at_8l_aed": 229.2
+  },
+  {
+    "month": "2021-01",
+    "fuel": "eplus91",
+    "aed_litre": 1.72,
+    "fill_50l_aed": 86.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -16.5,
+    "per_100km_at_8l_aed": 13.76,
+    "per_1500km_at_8l_aed": 206.4
+  },
+  {
+    "month": "2021-01",
+    "fuel": "diesel",
+    "aed_litre": 2.06,
+    "fill_50l_aed": 103.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -16.0,
+    "per_100km_at_8l_aed": 16.48,
+    "per_1500km_at_8l_aed": 247.2
+  },
+  {
+    "month": "2021-02",
+    "fuel": "special95",
+    "aed_litre": 1.8,
+    "fill_50l_aed": 90.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -16.0,
+    "per_100km_at_8l_aed": 14.4,
+    "per_1500km_at_8l_aed": 216.0
+  },
+  {
+    "month": "2021-02",
+    "fuel": "super98",
+    "aed_litre": 1.91,
+    "fill_50l_aed": 95.5,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -16.5,
+    "per_100km_at_8l_aed": 15.28,
+    "per_1500km_at_8l_aed": 229.2
+  },
+  {
+    "month": "2021-02",
+    "fuel": "eplus91",
+    "aed_litre": 1.72,
+    "fill_50l_aed": 86.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -16.5,
+    "per_100km_at_8l_aed": 13.76,
+    "per_1500km_at_8l_aed": 206.4
+  },
+  {
+    "month": "2021-02",
+    "fuel": "diesel",
+    "aed_litre": 2.01,
+    "fill_50l_aed": 100.5,
+    "monthly_change_aed": -2.5,
+    "annual_change_aed": -19.5,
+    "per_100km_at_8l_aed": 16.08,
+    "per_1500km_at_8l_aed": 241.2
+  },
+  {
+    "month": "2021-03",
+    "fuel": "special95",
+    "aed_litre": 2.01,
+    "fill_50l_aed": 100.5,
+    "monthly_change_aed": 10.5,
+    "annual_change_aed": -1.5,
+    "per_100km_at_8l_aed": 16.08,
+    "per_1500km_at_8l_aed": 241.2
+  },
+  {
+    "month": "2021-03",
+    "fuel": "super98",
+    "aed_litre": 2.12,
+    "fill_50l_aed": 106.0,
+    "monthly_change_aed": 10.5,
+    "annual_change_aed": -2.0,
+    "per_100km_at_8l_aed": 16.96,
+    "per_1500km_at_8l_aed": 254.4
+  },
+  {
+    "month": "2021-03",
+    "fuel": "eplus91",
+    "aed_litre": 1.93,
+    "fill_50l_aed": 96.5,
+    "monthly_change_aed": 10.5,
+    "annual_change_aed": -2.0,
+    "per_100km_at_8l_aed": 15.44,
+    "per_1500km_at_8l_aed": 231.6
+  },
+  {
+    "month": "2021-03",
+    "fuel": "diesel",
+    "aed_litre": 2.15,
+    "fill_50l_aed": 107.5,
+    "monthly_change_aed": 7.0,
+    "annual_change_aed": -5.0,
+    "per_100km_at_8l_aed": 17.2,
+    "per_1500km_at_8l_aed": 258.0
+  },
+  {
+    "month": "2021-04",
+    "fuel": "special95",
+    "aed_litre": 2.17,
+    "fill_50l_aed": 108.5,
+    "monthly_change_aed": 8.0,
+    "annual_change_aed": 18.5,
+    "per_100km_at_8l_aed": 17.36,
+    "per_1500km_at_8l_aed": 260.4
+  },
+  {
+    "month": "2021-04",
+    "fuel": "super98",
+    "aed_litre": 2.29,
+    "fill_50l_aed": 114.5,
+    "monthly_change_aed": 8.5,
+    "annual_change_aed": 19.0,
+    "per_100km_at_8l_aed": 18.32,
+    "per_1500km_at_8l_aed": 274.8
+  },
+  {
+    "month": "2021-04",
+    "fuel": "eplus91",
+    "aed_litre": 2.1,
+    "fill_50l_aed": 105.0,
+    "monthly_change_aed": 8.5,
+    "annual_change_aed": 19.0,
+    "per_100km_at_8l_aed": 16.8,
+    "per_1500km_at_8l_aed": 252.0
+  },
+  {
+    "month": "2021-04",
+    "fuel": "diesel",
+    "aed_litre": 2.22,
+    "fill_50l_aed": 111.0,
+    "monthly_change_aed": 3.5,
+    "annual_change_aed": 8.0,
+    "per_100km_at_8l_aed": 17.76,
+    "per_1500km_at_8l_aed": 266.4
+  },
+  {
+    "month": "2021-05",
+    "fuel": "special95",
+    "aed_litre": 2.18,
+    "fill_50l_aed": 109.0,
+    "monthly_change_aed": 0.5,
+    "annual_change_aed": 19.0,
+    "per_100km_at_8l_aed": 17.44,
+    "per_1500km_at_8l_aed": 261.6
+  },
+  {
+    "month": "2021-05",
+    "fuel": "super98",
+    "aed_litre": 2.3,
+    "fill_50l_aed": 115.0,
+    "monthly_change_aed": 0.5,
+    "annual_change_aed": 19.5,
+    "per_100km_at_8l_aed": 18.4,
+    "per_1500km_at_8l_aed": 276.0
+  },
+  {
+    "month": "2021-05",
+    "fuel": "eplus91",
+    "aed_litre": 2.11,
+    "fill_50l_aed": 105.5,
+    "monthly_change_aed": 0.5,
+    "annual_change_aed": 19.5,
+    "per_100km_at_8l_aed": 16.88,
+    "per_1500km_at_8l_aed": 253.2
+  },
+  {
+    "month": "2021-05",
+    "fuel": "diesel",
+    "aed_litre": 2.17,
+    "fill_50l_aed": 108.5,
+    "monthly_change_aed": -2.5,
+    "annual_change_aed": 5.5,
+    "per_100km_at_8l_aed": 17.36,
+    "per_1500km_at_8l_aed": 260.4
+  },
+  {
+    "month": "2021-06",
+    "fuel": "special95",
+    "aed_litre": 2.27,
+    "fill_50l_aed": 113.5,
+    "monthly_change_aed": 4.5,
+    "annual_change_aed": 23.5,
+    "per_100km_at_8l_aed": 18.16,
+    "per_1500km_at_8l_aed": 272.4
+  },
+  {
+    "month": "2021-06",
+    "fuel": "super98",
+    "aed_litre": 2.38,
+    "fill_50l_aed": 119.0,
+    "monthly_change_aed": 4.0,
+    "annual_change_aed": 23.5,
+    "per_100km_at_8l_aed": 19.04,
+    "per_1500km_at_8l_aed": 285.6
+  },
+  {
+    "month": "2021-06",
+    "fuel": "eplus91",
+    "aed_litre": 2.19,
+    "fill_50l_aed": 109.5,
+    "monthly_change_aed": 4.0,
+    "annual_change_aed": 23.5,
+    "per_100km_at_8l_aed": 17.52,
+    "per_1500km_at_8l_aed": 262.8
+  },
+  {
+    "month": "2021-06",
+    "fuel": "diesel",
+    "aed_litre": 2.3,
+    "fill_50l_aed": 115.0,
+    "monthly_change_aed": 6.5,
+    "annual_change_aed": 12.0,
+    "per_100km_at_8l_aed": 18.4,
+    "per_1500km_at_8l_aed": 276.0
+  },
+  {
+    "month": "2021-07",
+    "fuel": "special95",
+    "aed_litre": 2.35,
+    "fill_50l_aed": 117.5,
+    "monthly_change_aed": 4.0,
+    "annual_change_aed": 27.5,
+    "per_100km_at_8l_aed": 18.8,
+    "per_1500km_at_8l_aed": 282.0
+  },
+  {
+    "month": "2021-07",
+    "fuel": "super98",
+    "aed_litre": 2.47,
+    "fill_50l_aed": 123.5,
+    "monthly_change_aed": 4.5,
+    "annual_change_aed": 28.0,
+    "per_100km_at_8l_aed": 19.76,
+    "per_1500km_at_8l_aed": 296.4
+  },
+  {
+    "month": "2021-07",
+    "fuel": "eplus91",
+    "aed_litre": 2.28,
+    "fill_50l_aed": 114.0,
+    "monthly_change_aed": 4.5,
+    "annual_change_aed": 28.0,
+    "per_100km_at_8l_aed": 18.24,
+    "per_1500km_at_8l_aed": 273.6
+  },
+  {
+    "month": "2021-07",
+    "fuel": "diesel",
+    "aed_litre": 2.42,
+    "fill_50l_aed": 121.0,
+    "monthly_change_aed": 6.0,
+    "annual_change_aed": 18.0,
+    "per_100km_at_8l_aed": 19.36,
+    "per_1500km_at_8l_aed": 290.4
+  },
+  {
+    "month": "2021-08",
+    "fuel": "special95",
+    "aed_litre": 2.47,
+    "fill_50l_aed": 123.5,
+    "monthly_change_aed": 6.0,
+    "annual_change_aed": 33.5,
+    "per_100km_at_8l_aed": 19.76,
+    "per_1500km_at_8l_aed": 296.4
+  },
+  {
+    "month": "2021-08",
+    "fuel": "super98",
+    "aed_litre": 2.58,
+    "fill_50l_aed": 129.0,
+    "monthly_change_aed": 5.5,
+    "annual_change_aed": 33.5,
+    "per_100km_at_8l_aed": 20.64,
+    "per_1500km_at_8l_aed": 309.6
+  },
+  {
+    "month": "2021-08",
+    "fuel": "eplus91",
+    "aed_litre": 2.39,
+    "fill_50l_aed": 119.5,
+    "monthly_change_aed": 5.5,
+    "annual_change_aed": 33.5,
+    "per_100km_at_8l_aed": 19.12,
+    "per_1500km_at_8l_aed": 286.8
+  },
+  {
+    "month": "2021-08",
+    "fuel": "diesel",
+    "aed_litre": 2.45,
+    "fill_50l_aed": 122.5,
+    "monthly_change_aed": 1.5,
+    "annual_change_aed": 19.5,
+    "per_100km_at_8l_aed": 19.6,
+    "per_1500km_at_8l_aed": 294.0
+  },
+  {
+    "month": "2021-09",
+    "fuel": "special95",
+    "aed_litre": 2.44,
+    "fill_50l_aed": 122.0,
+    "monthly_change_aed": -1.5,
+    "annual_change_aed": 32.0,
+    "per_100km_at_8l_aed": 19.52,
+    "per_1500km_at_8l_aed": 292.8
+  },
+  {
+    "month": "2021-09",
+    "fuel": "super98",
+    "aed_litre": 2.55,
+    "fill_50l_aed": 127.5,
+    "monthly_change_aed": -1.5,
+    "annual_change_aed": 32.0,
+    "per_100km_at_8l_aed": 20.4,
+    "per_1500km_at_8l_aed": 306.0
+  },
+  {
+    "month": "2021-09",
+    "fuel": "eplus91",
+    "aed_litre": 2.36,
+    "fill_50l_aed": 118.0,
+    "monthly_change_aed": -1.5,
+    "annual_change_aed": 32.0,
+    "per_100km_at_8l_aed": 18.88,
+    "per_1500km_at_8l_aed": 283.2
+  },
+  {
+    "month": "2021-09",
+    "fuel": "diesel",
+    "aed_litre": 2.38,
+    "fill_50l_aed": 119.0,
+    "monthly_change_aed": -3.5,
+    "annual_change_aed": 16.0,
+    "per_100km_at_8l_aed": 19.04,
+    "per_1500km_at_8l_aed": 285.6
+  },
+  {
+    "month": "2021-10",
+    "fuel": "special95",
+    "aed_litre": 2.49,
+    "fill_50l_aed": 124.5,
+    "monthly_change_aed": 2.5,
+    "annual_change_aed": 34.5,
+    "per_100km_at_8l_aed": 19.92,
+    "per_1500km_at_8l_aed": 298.8
+  },
+  {
+    "month": "2021-10",
+    "fuel": "super98",
+    "aed_litre": 2.6,
+    "fill_50l_aed": 130.0,
+    "monthly_change_aed": 2.5,
+    "annual_change_aed": 34.5,
+    "per_100km_at_8l_aed": 20.8,
+    "per_1500km_at_8l_aed": 312.0
+  },
+  {
+    "month": "2021-10",
+    "fuel": "eplus91",
+    "aed_litre": 2.42,
+    "fill_50l_aed": 121.0,
+    "monthly_change_aed": 3.0,
+    "annual_change_aed": 35.0,
+    "per_100km_at_8l_aed": 19.36,
+    "per_1500km_at_8l_aed": 290.4
+  },
+  {
+    "month": "2021-10",
+    "fuel": "diesel",
+    "aed_litre": 2.51,
+    "fill_50l_aed": 125.5,
+    "monthly_change_aed": 6.5,
+    "annual_change_aed": 22.5,
+    "per_100km_at_8l_aed": 20.08,
+    "per_1500km_at_8l_aed": 301.2
+  },
+  {
+    "month": "2021-11",
+    "fuel": "special95",
+    "aed_litre": 2.69,
+    "fill_50l_aed": 134.5,
+    "monthly_change_aed": 10.0,
+    "annual_change_aed": 44.5,
+    "per_100km_at_8l_aed": 21.52,
+    "per_1500km_at_8l_aed": 322.8
+  },
+  {
+    "month": "2021-11",
+    "fuel": "super98",
+    "aed_litre": 2.8,
+    "fill_50l_aed": 140.0,
+    "monthly_change_aed": 10.0,
+    "annual_change_aed": 44.5,
+    "per_100km_at_8l_aed": 22.4,
+    "per_1500km_at_8l_aed": 336.0
+  },
+  {
+    "month": "2021-11",
+    "fuel": "eplus91",
+    "aed_litre": 2.61,
+    "fill_50l_aed": 130.5,
+    "monthly_change_aed": 9.5,
+    "annual_change_aed": 44.5,
+    "per_100km_at_8l_aed": 20.88,
+    "per_1500km_at_8l_aed": 313.2
+  },
+  {
+    "month": "2021-11",
+    "fuel": "diesel",
+    "aed_litre": 2.81,
+    "fill_50l_aed": 140.5,
+    "monthly_change_aed": 15.0,
+    "annual_change_aed": 37.5,
+    "per_100km_at_8l_aed": 22.48,
+    "per_1500km_at_8l_aed": 337.2
+  },
+  {
+    "month": "2021-12",
+    "fuel": "special95",
+    "aed_litre": 2.66,
+    "fill_50l_aed": 133.0,
+    "monthly_change_aed": -1.5,
+    "annual_change_aed": 43.0,
+    "per_100km_at_8l_aed": 21.28,
+    "per_1500km_at_8l_aed": 319.2
+  },
+  {
+    "month": "2021-12",
+    "fuel": "super98",
+    "aed_litre": 2.77,
+    "fill_50l_aed": 138.5,
+    "monthly_change_aed": -1.5,
+    "annual_change_aed": 43.0,
+    "per_100km_at_8l_aed": 22.16,
+    "per_1500km_at_8l_aed": 332.4
+  },
+  {
+    "month": "2021-12",
+    "fuel": "eplus91",
+    "aed_litre": 2.58,
+    "fill_50l_aed": 129.0,
+    "monthly_change_aed": -1.5,
+    "annual_change_aed": 43.0,
+    "per_100km_at_8l_aed": 20.64,
+    "per_1500km_at_8l_aed": 309.6
+  },
+  {
+    "month": "2021-12",
+    "fuel": "diesel",
+    "aed_litre": 2.77,
+    "fill_50l_aed": 138.5,
+    "monthly_change_aed": -2.0,
+    "annual_change_aed": 35.5,
+    "per_100km_at_8l_aed": 22.16,
+    "per_1500km_at_8l_aed": 332.4
+  },
+  {
+    "month": "2022-01",
+    "fuel": "special95",
+    "aed_litre": 2.53,
+    "fill_50l_aed": 126.5,
+    "monthly_change_aed": -6.5,
+    "annual_change_aed": 36.5,
+    "per_100km_at_8l_aed": 20.24,
+    "per_1500km_at_8l_aed": 303.6
+  },
+  {
+    "month": "2022-01",
+    "fuel": "super98",
+    "aed_litre": 2.65,
+    "fill_50l_aed": 132.5,
+    "monthly_change_aed": -6.0,
+    "annual_change_aed": 37.0,
+    "per_100km_at_8l_aed": 21.2,
+    "per_1500km_at_8l_aed": 318.0
+  },
+  {
+    "month": "2022-01",
+    "fuel": "eplus91",
+    "aed_litre": 2.46,
+    "fill_50l_aed": 123.0,
+    "monthly_change_aed": -6.0,
+    "annual_change_aed": 37.0,
+    "per_100km_at_8l_aed": 19.68,
+    "per_1500km_at_8l_aed": 295.2
+  },
+  {
+    "month": "2022-01",
+    "fuel": "diesel",
+    "aed_litre": 2.56,
+    "fill_50l_aed": 128.0,
+    "monthly_change_aed": -10.5,
+    "annual_change_aed": 25.0,
+    "per_100km_at_8l_aed": 20.48,
+    "per_1500km_at_8l_aed": 307.2
+  },
+  {
+    "month": "2022-02",
+    "fuel": "special95",
+    "aed_litre": 2.82,
+    "fill_50l_aed": 141.0,
+    "monthly_change_aed": 14.5,
+    "annual_change_aed": 51.0,
+    "per_100km_at_8l_aed": 22.56,
+    "per_1500km_at_8l_aed": 338.4
+  },
+  {
+    "month": "2022-02",
+    "fuel": "super98",
+    "aed_litre": 2.94,
+    "fill_50l_aed": 147.0,
+    "monthly_change_aed": 14.5,
+    "annual_change_aed": 51.5,
+    "per_100km_at_8l_aed": 23.52,
+    "per_1500km_at_8l_aed": 352.8
+  },
+  {
+    "month": "2022-02",
+    "fuel": "eplus91",
+    "aed_litre": 2.75,
+    "fill_50l_aed": 137.5,
+    "monthly_change_aed": 14.5,
+    "annual_change_aed": 51.5,
+    "per_100km_at_8l_aed": 22.0,
+    "per_1500km_at_8l_aed": 330.0
+  },
+  {
+    "month": "2022-02",
+    "fuel": "diesel",
+    "aed_litre": 2.88,
+    "fill_50l_aed": 144.0,
+    "monthly_change_aed": 16.0,
+    "annual_change_aed": 43.5,
+    "per_100km_at_8l_aed": 23.04,
+    "per_1500km_at_8l_aed": 345.6
+  },
+  {
+    "month": "2022-03",
+    "fuel": "special95",
+    "aed_litre": 3.12,
+    "fill_50l_aed": 156.0,
+    "monthly_change_aed": 15.0,
+    "annual_change_aed": 55.5,
+    "per_100km_at_8l_aed": 24.96,
+    "per_1500km_at_8l_aed": 374.4
+  },
+  {
+    "month": "2022-03",
+    "fuel": "super98",
+    "aed_litre": 3.23,
+    "fill_50l_aed": 161.5,
+    "monthly_change_aed": 14.5,
+    "annual_change_aed": 55.5,
+    "per_100km_at_8l_aed": 25.84,
+    "per_1500km_at_8l_aed": 387.6
+  },
+  {
+    "month": "2022-03",
+    "fuel": "eplus91",
+    "aed_litre": 3.05,
+    "fill_50l_aed": 152.5,
+    "monthly_change_aed": 15.0,
+    "annual_change_aed": 56.0,
+    "per_100km_at_8l_aed": 24.4,
+    "per_1500km_at_8l_aed": 366.0
+  },
+  {
+    "month": "2022-03",
+    "fuel": "diesel",
+    "aed_litre": 3.19,
+    "fill_50l_aed": 159.5,
+    "monthly_change_aed": 15.5,
+    "annual_change_aed": 52.0,
+    "per_100km_at_8l_aed": 25.52,
+    "per_1500km_at_8l_aed": 382.8
+  },
+  {
+    "month": "2022-04",
+    "fuel": "special95",
+    "aed_litre": 3.62,
+    "fill_50l_aed": 181.0,
+    "monthly_change_aed": 25.0,
+    "annual_change_aed": 72.5,
+    "per_100km_at_8l_aed": 28.96,
+    "per_1500km_at_8l_aed": 434.4
+  },
+  {
+    "month": "2022-04",
+    "fuel": "super98",
+    "aed_litre": 3.74,
+    "fill_50l_aed": 187.0,
+    "monthly_change_aed": 25.5,
+    "annual_change_aed": 72.5,
+    "per_100km_at_8l_aed": 29.92,
+    "per_1500km_at_8l_aed": 448.8
+  },
+  {
+    "month": "2022-04",
+    "fuel": "eplus91",
+    "aed_litre": 3.55,
+    "fill_50l_aed": 177.5,
+    "monthly_change_aed": 25.0,
+    "annual_change_aed": 72.5,
+    "per_100km_at_8l_aed": 28.4,
+    "per_1500km_at_8l_aed": 426.0
+  },
+  {
+    "month": "2022-04",
+    "fuel": "diesel",
+    "aed_litre": 4.02,
+    "fill_50l_aed": 201.0,
+    "monthly_change_aed": 41.5,
+    "annual_change_aed": 90.0,
+    "per_100km_at_8l_aed": 32.16,
+    "per_1500km_at_8l_aed": 482.4
+  },
+  {
+    "month": "2022-05",
+    "fuel": "special95",
+    "aed_litre": 3.55,
+    "fill_50l_aed": 177.5,
+    "monthly_change_aed": -3.5,
+    "annual_change_aed": 68.5,
+    "per_100km_at_8l_aed": 28.4,
+    "per_1500km_at_8l_aed": 426.0
+  },
+  {
+    "month": "2022-05",
+    "fuel": "super98",
+    "aed_litre": 3.66,
+    "fill_50l_aed": 183.0,
+    "monthly_change_aed": -4.0,
+    "annual_change_aed": 68.0,
+    "per_100km_at_8l_aed": 29.28,
+    "per_1500km_at_8l_aed": 439.2
+  },
+  {
+    "month": "2022-05",
+    "fuel": "eplus91",
+    "aed_litre": 3.48,
+    "fill_50l_aed": 174.0,
+    "monthly_change_aed": -3.5,
+    "annual_change_aed": 68.5,
+    "per_100km_at_8l_aed": 27.84,
+    "per_1500km_at_8l_aed": 417.6
+  },
+  {
+    "month": "2022-05",
+    "fuel": "diesel",
+    "aed_litre": 4.08,
+    "fill_50l_aed": 204.0,
+    "monthly_change_aed": 3.0,
+    "annual_change_aed": 95.5,
+    "per_100km_at_8l_aed": 32.64,
+    "per_1500km_at_8l_aed": 489.6
+  },
+  {
+    "month": "2022-06",
+    "fuel": "special95",
+    "aed_litre": 4.03,
+    "fill_50l_aed": 201.5,
+    "monthly_change_aed": 24.0,
+    "annual_change_aed": 88.0,
+    "per_100km_at_8l_aed": 32.24,
+    "per_1500km_at_8l_aed": 483.6
+  },
+  {
+    "month": "2022-06",
+    "fuel": "super98",
+    "aed_litre": 4.15,
+    "fill_50l_aed": 207.5,
+    "monthly_change_aed": 24.5,
+    "annual_change_aed": 88.5,
+    "per_100km_at_8l_aed": 33.2,
+    "per_1500km_at_8l_aed": 498.0
+  },
+  {
+    "month": "2022-06",
+    "fuel": "eplus91",
+    "aed_litre": 3.96,
+    "fill_50l_aed": 198.0,
+    "monthly_change_aed": 24.0,
+    "annual_change_aed": 88.5,
+    "per_100km_at_8l_aed": 31.68,
+    "per_1500km_at_8l_aed": 475.2
+  },
+  {
+    "month": "2022-06",
+    "fuel": "diesel",
+    "aed_litre": 4.14,
+    "fill_50l_aed": 207.0,
+    "monthly_change_aed": 3.0,
+    "annual_change_aed": 92.0,
+    "per_100km_at_8l_aed": 33.12,
+    "per_1500km_at_8l_aed": 496.8
+  },
+  {
+    "month": "2022-07",
+    "fuel": "special95",
+    "aed_litre": 4.52,
+    "fill_50l_aed": 226.0,
+    "monthly_change_aed": 24.5,
+    "annual_change_aed": 108.5,
+    "per_100km_at_8l_aed": 36.16,
+    "per_1500km_at_8l_aed": 542.4
+  },
+  {
+    "month": "2022-07",
+    "fuel": "super98",
+    "aed_litre": 4.63,
+    "fill_50l_aed": 231.5,
+    "monthly_change_aed": 24.0,
+    "annual_change_aed": 108.0,
+    "per_100km_at_8l_aed": 37.04,
+    "per_1500km_at_8l_aed": 555.6
+  },
+  {
+    "month": "2022-07",
+    "fuel": "eplus91",
+    "aed_litre": 4.44,
+    "fill_50l_aed": 222.0,
+    "monthly_change_aed": 24.0,
+    "annual_change_aed": 108.0,
+    "per_100km_at_8l_aed": 35.52,
+    "per_1500km_at_8l_aed": 532.8
+  },
+  {
+    "month": "2022-07",
+    "fuel": "diesel",
+    "aed_litre": 4.76,
+    "fill_50l_aed": 238.0,
+    "monthly_change_aed": 31.0,
+    "annual_change_aed": 117.0,
+    "per_100km_at_8l_aed": 38.08,
+    "per_1500km_at_8l_aed": 571.2
+  },
+  {
+    "month": "2022-08",
+    "fuel": "special95",
+    "aed_litre": 3.92,
+    "fill_50l_aed": 196.0,
+    "monthly_change_aed": -30.0,
+    "annual_change_aed": 72.5,
+    "per_100km_at_8l_aed": 31.36,
+    "per_1500km_at_8l_aed": 470.4
+  },
+  {
+    "month": "2022-08",
+    "fuel": "super98",
+    "aed_litre": 4.03,
+    "fill_50l_aed": 201.5,
+    "monthly_change_aed": -30.0,
+    "annual_change_aed": 72.5,
+    "per_100km_at_8l_aed": 32.24,
+    "per_1500km_at_8l_aed": 483.6
+  },
+  {
+    "month": "2022-08",
+    "fuel": "eplus91",
+    "aed_litre": 3.84,
+    "fill_50l_aed": 192.0,
+    "monthly_change_aed": -30.0,
+    "annual_change_aed": 72.5,
+    "per_100km_at_8l_aed": 30.72,
+    "per_1500km_at_8l_aed": 460.8
+  },
+  {
+    "month": "2022-08",
+    "fuel": "diesel",
+    "aed_litre": 4.14,
+    "fill_50l_aed": 207.0,
+    "monthly_change_aed": -31.0,
+    "annual_change_aed": 84.5,
+    "per_100km_at_8l_aed": 33.12,
+    "per_1500km_at_8l_aed": 496.8
+  },
+  {
+    "month": "2022-09",
+    "fuel": "special95",
+    "aed_litre": 3.3,
+    "fill_50l_aed": 165.0,
+    "monthly_change_aed": -31.0,
+    "annual_change_aed": 43.0,
+    "per_100km_at_8l_aed": 26.4,
+    "per_1500km_at_8l_aed": 396.0
+  },
+  {
+    "month": "2022-09",
+    "fuel": "super98",
+    "aed_litre": 3.41,
+    "fill_50l_aed": 170.5,
+    "monthly_change_aed": -31.0,
+    "annual_change_aed": 43.0,
+    "per_100km_at_8l_aed": 27.28,
+    "per_1500km_at_8l_aed": 409.2
+  },
+  {
+    "month": "2022-09",
+    "fuel": "eplus91",
+    "aed_litre": 3.22,
+    "fill_50l_aed": 161.0,
+    "monthly_change_aed": -31.0,
+    "annual_change_aed": 43.0,
+    "per_100km_at_8l_aed": 25.76,
+    "per_1500km_at_8l_aed": 386.4
+  },
+  {
+    "month": "2022-09",
+    "fuel": "diesel",
+    "aed_litre": 3.87,
+    "fill_50l_aed": 193.5,
+    "monthly_change_aed": -13.5,
+    "annual_change_aed": 74.5,
+    "per_100km_at_8l_aed": 30.96,
+    "per_1500km_at_8l_aed": 464.4
+  },
+  {
+    "month": "2022-10",
+    "fuel": "special95",
+    "aed_litre": 2.92,
+    "fill_50l_aed": 146.0,
+    "monthly_change_aed": -19.0,
+    "annual_change_aed": 21.5,
+    "per_100km_at_8l_aed": 23.36,
+    "per_1500km_at_8l_aed": 350.4
+  },
+  {
+    "month": "2022-10",
+    "fuel": "super98",
+    "aed_litre": 3.03,
+    "fill_50l_aed": 151.5,
+    "monthly_change_aed": -19.0,
+    "annual_change_aed": 21.5,
+    "per_100km_at_8l_aed": 24.24,
+    "per_1500km_at_8l_aed": 363.6
+  },
+  {
+    "month": "2022-10",
+    "fuel": "eplus91",
+    "aed_litre": 2.85,
+    "fill_50l_aed": 142.5,
+    "monthly_change_aed": -18.5,
+    "annual_change_aed": 21.5,
+    "per_100km_at_8l_aed": 22.8,
+    "per_1500km_at_8l_aed": 342.0
+  },
+  {
+    "month": "2022-10",
+    "fuel": "diesel",
+    "aed_litre": 3.76,
+    "fill_50l_aed": 188.0,
+    "monthly_change_aed": -5.5,
+    "annual_change_aed": 62.5,
+    "per_100km_at_8l_aed": 30.08,
+    "per_1500km_at_8l_aed": 451.2
+  },
+  {
+    "month": "2022-11",
+    "fuel": "special95",
+    "aed_litre": 3.2,
+    "fill_50l_aed": 160.0,
+    "monthly_change_aed": 14.0,
+    "annual_change_aed": 25.5,
+    "per_100km_at_8l_aed": 25.6,
+    "per_1500km_at_8l_aed": 384.0
+  },
+  {
+    "month": "2022-11",
+    "fuel": "super98",
+    "aed_litre": 3.32,
+    "fill_50l_aed": 166.0,
+    "monthly_change_aed": 14.5,
+    "annual_change_aed": 26.0,
+    "per_100km_at_8l_aed": 26.56,
+    "per_1500km_at_8l_aed": 398.4
+  },
+  {
+    "month": "2022-11",
+    "fuel": "eplus91",
+    "aed_litre": 3.13,
+    "fill_50l_aed": 156.5,
+    "monthly_change_aed": 14.0,
+    "annual_change_aed": 26.0,
+    "per_100km_at_8l_aed": 25.04,
+    "per_1500km_at_8l_aed": 375.6
+  },
+  {
+    "month": "2022-11",
+    "fuel": "diesel",
+    "aed_litre": 4.01,
+    "fill_50l_aed": 200.5,
+    "monthly_change_aed": 12.5,
+    "annual_change_aed": 60.0,
+    "per_100km_at_8l_aed": 32.08,
+    "per_1500km_at_8l_aed": 481.2
+  },
+  {
+    "month": "2022-12",
+    "fuel": "special95",
+    "aed_litre": 3.18,
+    "fill_50l_aed": 159.0,
+    "monthly_change_aed": -1.0,
+    "annual_change_aed": 26.0,
+    "per_100km_at_8l_aed": 25.44,
+    "per_1500km_at_8l_aed": 381.6
+  },
+  {
+    "month": "2022-12",
+    "fuel": "super98",
+    "aed_litre": 3.3,
+    "fill_50l_aed": 165.0,
+    "monthly_change_aed": -1.0,
+    "annual_change_aed": 26.5,
+    "per_100km_at_8l_aed": 26.4,
+    "per_1500km_at_8l_aed": 396.0
+  },
+  {
+    "month": "2022-12",
+    "fuel": "eplus91",
+    "aed_litre": 3.11,
+    "fill_50l_aed": 155.5,
+    "monthly_change_aed": -1.0,
+    "annual_change_aed": 26.5,
+    "per_100km_at_8l_aed": 24.88,
+    "per_1500km_at_8l_aed": 373.2
+  },
+  {
+    "month": "2022-12",
+    "fuel": "diesel",
+    "aed_litre": 3.74,
+    "fill_50l_aed": 187.0,
+    "monthly_change_aed": -13.5,
+    "annual_change_aed": 48.5,
+    "per_100km_at_8l_aed": 29.92,
+    "per_1500km_at_8l_aed": 448.8
+  },
+  {
+    "month": "2023-01",
+    "fuel": "special95",
+    "aed_litre": 2.67,
+    "fill_50l_aed": 133.5,
+    "monthly_change_aed": -25.5,
+    "annual_change_aed": 7.0,
+    "per_100km_at_8l_aed": 21.36,
+    "per_1500km_at_8l_aed": 320.4
+  },
+  {
+    "month": "2023-01",
+    "fuel": "super98",
+    "aed_litre": 2.78,
+    "fill_50l_aed": 139.0,
+    "monthly_change_aed": -26.0,
+    "annual_change_aed": 6.5,
+    "per_100km_at_8l_aed": 22.24,
+    "per_1500km_at_8l_aed": 333.6
+  },
+  {
+    "month": "2023-01",
+    "fuel": "eplus91",
+    "aed_litre": 2.59,
+    "fill_50l_aed": 129.5,
+    "monthly_change_aed": -26.0,
+    "annual_change_aed": 6.5,
+    "per_100km_at_8l_aed": 20.72,
+    "per_1500km_at_8l_aed": 310.8
+  },
+  {
+    "month": "2023-01",
+    "fuel": "diesel",
+    "aed_litre": 3.29,
+    "fill_50l_aed": 164.5,
+    "monthly_change_aed": -22.5,
+    "annual_change_aed": 36.5,
+    "per_100km_at_8l_aed": 26.32,
+    "per_1500km_at_8l_aed": 394.8
+  },
+  {
+    "month": "2023-02",
+    "fuel": "special95",
+    "aed_litre": 2.93,
+    "fill_50l_aed": 146.5,
+    "monthly_change_aed": 13.0,
+    "annual_change_aed": 5.5,
+    "per_100km_at_8l_aed": 23.44,
+    "per_1500km_at_8l_aed": 351.6
+  },
+  {
+    "month": "2023-02",
+    "fuel": "super98",
+    "aed_litre": 3.05,
+    "fill_50l_aed": 152.5,
+    "monthly_change_aed": 13.5,
+    "annual_change_aed": 5.5,
+    "per_100km_at_8l_aed": 24.4,
+    "per_1500km_at_8l_aed": 366.0
+  },
+  {
+    "month": "2023-02",
+    "fuel": "eplus91",
+    "aed_litre": 2.86,
+    "fill_50l_aed": 143.0,
+    "monthly_change_aed": 13.5,
+    "annual_change_aed": 5.5,
+    "per_100km_at_8l_aed": 22.88,
+    "per_1500km_at_8l_aed": 343.2
+  },
+  {
+    "month": "2023-02",
+    "fuel": "diesel",
+    "aed_litre": 3.38,
+    "fill_50l_aed": 169.0,
+    "monthly_change_aed": 4.5,
+    "annual_change_aed": 25.0,
+    "per_100km_at_8l_aed": 27.04,
+    "per_1500km_at_8l_aed": 405.6
+  },
+  {
+    "month": "2023-03",
+    "fuel": "special95",
+    "aed_litre": 2.97,
+    "fill_50l_aed": 148.5,
+    "monthly_change_aed": 2.0,
+    "annual_change_aed": -7.5,
+    "per_100km_at_8l_aed": 23.76,
+    "per_1500km_at_8l_aed": 356.4
+  },
+  {
+    "month": "2023-03",
+    "fuel": "super98",
+    "aed_litre": 3.09,
+    "fill_50l_aed": 154.5,
+    "monthly_change_aed": 2.0,
+    "annual_change_aed": -7.0,
+    "per_100km_at_8l_aed": 24.72,
+    "per_1500km_at_8l_aed": 370.8
+  },
+  {
+    "month": "2023-03",
+    "fuel": "eplus91",
+    "aed_litre": 2.9,
+    "fill_50l_aed": 145.0,
+    "monthly_change_aed": 2.0,
+    "annual_change_aed": -7.5,
+    "per_100km_at_8l_aed": 23.2,
+    "per_1500km_at_8l_aed": 348.0
+  },
+  {
+    "month": "2023-03",
+    "fuel": "diesel",
+    "aed_litre": 3.14,
+    "fill_50l_aed": 157.0,
+    "monthly_change_aed": -12.0,
+    "annual_change_aed": -2.5,
+    "per_100km_at_8l_aed": 25.12,
+    "per_1500km_at_8l_aed": 376.8
+  },
+  {
+    "month": "2023-04",
+    "fuel": "special95",
+    "aed_litre": 2.9,
+    "fill_50l_aed": 145.0,
+    "monthly_change_aed": -3.5,
+    "annual_change_aed": -36.0,
+    "per_100km_at_8l_aed": 23.2,
+    "per_1500km_at_8l_aed": 348.0
+  },
+  {
+    "month": "2023-04",
+    "fuel": "super98",
+    "aed_litre": 3.01,
+    "fill_50l_aed": 150.5,
+    "monthly_change_aed": -4.0,
+    "annual_change_aed": -36.5,
+    "per_100km_at_8l_aed": 24.08,
+    "per_1500km_at_8l_aed": 361.2
+  },
+  {
+    "month": "2023-04",
+    "fuel": "eplus91",
+    "aed_litre": 2.82,
+    "fill_50l_aed": 141.0,
+    "monthly_change_aed": -4.0,
+    "annual_change_aed": -36.5,
+    "per_100km_at_8l_aed": 22.56,
+    "per_1500km_at_8l_aed": 338.4
+  },
+  {
+    "month": "2023-04",
+    "fuel": "diesel",
+    "aed_litre": 3.03,
+    "fill_50l_aed": 151.5,
+    "monthly_change_aed": -5.5,
+    "annual_change_aed": -49.5,
+    "per_100km_at_8l_aed": 24.24,
+    "per_1500km_at_8l_aed": 363.6
+  },
+  {
+    "month": "2023-05",
+    "fuel": "special95",
+    "aed_litre": 3.05,
+    "fill_50l_aed": 152.5,
+    "monthly_change_aed": 7.5,
+    "annual_change_aed": -25.0,
+    "per_100km_at_8l_aed": 24.4,
+    "per_1500km_at_8l_aed": 366.0
+  },
+  {
+    "month": "2023-05",
+    "fuel": "super98",
+    "aed_litre": 3.16,
+    "fill_50l_aed": 158.0,
+    "monthly_change_aed": 7.5,
+    "annual_change_aed": -25.0,
+    "per_100km_at_8l_aed": 25.28,
+    "per_1500km_at_8l_aed": 379.2
+  },
+  {
+    "month": "2023-05",
+    "fuel": "eplus91",
+    "aed_litre": 2.97,
+    "fill_50l_aed": 148.5,
+    "monthly_change_aed": 7.5,
+    "annual_change_aed": -25.5,
+    "per_100km_at_8l_aed": 23.76,
+    "per_1500km_at_8l_aed": 356.4
+  },
+  {
+    "month": "2023-05",
+    "fuel": "diesel",
+    "aed_litre": 2.91,
+    "fill_50l_aed": 145.5,
+    "monthly_change_aed": -6.0,
+    "annual_change_aed": -58.5,
+    "per_100km_at_8l_aed": 23.28,
+    "per_1500km_at_8l_aed": 349.2
+  },
+  {
+    "month": "2023-06",
+    "fuel": "special95",
+    "aed_litre": 2.84,
+    "fill_50l_aed": 142.0,
+    "monthly_change_aed": -10.5,
+    "annual_change_aed": -59.5,
+    "per_100km_at_8l_aed": 22.72,
+    "per_1500km_at_8l_aed": 340.8
+  },
+  {
+    "month": "2023-06",
+    "fuel": "super98",
+    "aed_litre": 2.95,
+    "fill_50l_aed": 147.5,
+    "monthly_change_aed": -10.5,
+    "annual_change_aed": -60.0,
+    "per_100km_at_8l_aed": 23.6,
+    "per_1500km_at_8l_aed": 354.0
+  },
+  {
+    "month": "2023-06",
+    "fuel": "eplus91",
+    "aed_litre": 2.76,
+    "fill_50l_aed": 138.0,
+    "monthly_change_aed": -10.5,
+    "annual_change_aed": -60.0,
+    "per_100km_at_8l_aed": 22.08,
+    "per_1500km_at_8l_aed": 331.2
+  },
+  {
+    "month": "2023-06",
+    "fuel": "diesel",
+    "aed_litre": 2.68,
+    "fill_50l_aed": 134.0,
+    "monthly_change_aed": -11.5,
+    "annual_change_aed": -73.0,
+    "per_100km_at_8l_aed": 21.44,
+    "per_1500km_at_8l_aed": 321.6
+  },
+  {
+    "month": "2023-07",
+    "fuel": "special95",
+    "aed_litre": 2.89,
+    "fill_50l_aed": 144.5,
+    "monthly_change_aed": 2.5,
+    "annual_change_aed": -81.5,
+    "per_100km_at_8l_aed": 23.12,
+    "per_1500km_at_8l_aed": 346.8
+  },
+  {
+    "month": "2023-07",
+    "fuel": "super98",
+    "aed_litre": 3.0,
+    "fill_50l_aed": 150.0,
+    "monthly_change_aed": 2.5,
+    "annual_change_aed": -81.5,
+    "per_100km_at_8l_aed": 24.0,
+    "per_1500km_at_8l_aed": 360.0
+  },
+  {
+    "month": "2023-07",
+    "fuel": "eplus91",
+    "aed_litre": 2.81,
+    "fill_50l_aed": 140.5,
+    "monthly_change_aed": 2.5,
+    "annual_change_aed": -81.5,
+    "per_100km_at_8l_aed": 22.48,
+    "per_1500km_at_8l_aed": 337.2
+  },
+  {
+    "month": "2023-07",
+    "fuel": "diesel",
+    "aed_litre": 2.76,
+    "fill_50l_aed": 138.0,
+    "monthly_change_aed": 4.0,
+    "annual_change_aed": -100.0,
+    "per_100km_at_8l_aed": 22.08,
+    "per_1500km_at_8l_aed": 331.2
+  },
+  {
+    "month": "2023-08",
+    "fuel": "special95",
+    "aed_litre": 3.02,
+    "fill_50l_aed": 151.0,
+    "monthly_change_aed": 6.5,
+    "annual_change_aed": -45.0,
+    "per_100km_at_8l_aed": 24.16,
+    "per_1500km_at_8l_aed": 362.4
+  },
+  {
+    "month": "2023-08",
+    "fuel": "super98",
+    "aed_litre": 3.14,
+    "fill_50l_aed": 157.0,
+    "monthly_change_aed": 7.0,
+    "annual_change_aed": -44.5,
+    "per_100km_at_8l_aed": 25.12,
+    "per_1500km_at_8l_aed": 376.8
+  },
+  {
+    "month": "2023-08",
+    "fuel": "eplus91",
+    "aed_litre": 2.95,
+    "fill_50l_aed": 147.5,
+    "monthly_change_aed": 7.0,
+    "annual_change_aed": -44.5,
+    "per_100km_at_8l_aed": 23.6,
+    "per_1500km_at_8l_aed": 354.0
+  },
+  {
+    "month": "2023-08",
+    "fuel": "diesel",
+    "aed_litre": 2.95,
+    "fill_50l_aed": 147.5,
+    "monthly_change_aed": 9.5,
+    "annual_change_aed": -59.5,
+    "per_100km_at_8l_aed": 23.6,
+    "per_1500km_at_8l_aed": 354.0
+  },
+  {
+    "month": "2023-09",
+    "fuel": "special95",
+    "aed_litre": 3.31,
+    "fill_50l_aed": 165.5,
+    "monthly_change_aed": 14.5,
+    "annual_change_aed": 0.5,
+    "per_100km_at_8l_aed": 26.48,
+    "per_1500km_at_8l_aed": 397.2
+  },
+  {
+    "month": "2023-09",
+    "fuel": "super98",
+    "aed_litre": 3.42,
+    "fill_50l_aed": 171.0,
+    "monthly_change_aed": 14.0,
+    "annual_change_aed": 0.5,
+    "per_100km_at_8l_aed": 27.36,
+    "per_1500km_at_8l_aed": 410.4
+  },
+  {
+    "month": "2023-09",
+    "fuel": "eplus91",
+    "aed_litre": 3.23,
+    "fill_50l_aed": 161.5,
+    "monthly_change_aed": 14.0,
+    "annual_change_aed": 0.5,
+    "per_100km_at_8l_aed": 25.84,
+    "per_1500km_at_8l_aed": 387.6
+  },
+  {
+    "month": "2023-09",
+    "fuel": "diesel",
+    "aed_litre": 3.4,
+    "fill_50l_aed": 170.0,
+    "monthly_change_aed": 22.5,
+    "annual_change_aed": -23.5,
+    "per_100km_at_8l_aed": 27.2,
+    "per_1500km_at_8l_aed": 408.0
+  },
+  {
+    "month": "2023-10",
+    "fuel": "special95",
+    "aed_litre": 3.33,
+    "fill_50l_aed": 166.5,
+    "monthly_change_aed": 1.0,
+    "annual_change_aed": 20.5,
+    "per_100km_at_8l_aed": 26.64,
+    "per_1500km_at_8l_aed": 399.6
+  },
+  {
+    "month": "2023-10",
+    "fuel": "super98",
+    "aed_litre": 3.44,
+    "fill_50l_aed": 172.0,
+    "monthly_change_aed": 1.0,
+    "annual_change_aed": 20.5,
+    "per_100km_at_8l_aed": 27.52,
+    "per_1500km_at_8l_aed": 412.8
+  },
+  {
+    "month": "2023-10",
+    "fuel": "eplus91",
+    "aed_litre": 3.26,
+    "fill_50l_aed": 163.0,
+    "monthly_change_aed": 1.5,
+    "annual_change_aed": 20.5,
+    "per_100km_at_8l_aed": 26.08,
+    "per_1500km_at_8l_aed": 391.2
+  },
+  {
+    "month": "2023-10",
+    "fuel": "diesel",
+    "aed_litre": 3.57,
+    "fill_50l_aed": 178.5,
+    "monthly_change_aed": 8.5,
+    "annual_change_aed": -9.5,
+    "per_100km_at_8l_aed": 28.56,
+    "per_1500km_at_8l_aed": 428.4
+  },
+  {
+    "month": "2023-11",
+    "fuel": "special95",
+    "aed_litre": 2.92,
+    "fill_50l_aed": 146.0,
+    "monthly_change_aed": -20.5,
+    "annual_change_aed": -14.0,
+    "per_100km_at_8l_aed": 23.36,
+    "per_1500km_at_8l_aed": 350.4
+  },
+  {
+    "month": "2023-11",
+    "fuel": "super98",
+    "aed_litre": 3.03,
+    "fill_50l_aed": 151.5,
+    "monthly_change_aed": -20.5,
+    "annual_change_aed": -14.5,
+    "per_100km_at_8l_aed": 24.24,
+    "per_1500km_at_8l_aed": 363.6
+  },
+  {
+    "month": "2023-11",
+    "fuel": "eplus91",
+    "aed_litre": 2.85,
+    "fill_50l_aed": 142.5,
+    "monthly_change_aed": -20.5,
+    "annual_change_aed": -14.0,
+    "per_100km_at_8l_aed": 22.8,
+    "per_1500km_at_8l_aed": 342.0
+  },
+  {
+    "month": "2023-11",
+    "fuel": "diesel",
+    "aed_litre": 3.42,
+    "fill_50l_aed": 171.0,
+    "monthly_change_aed": -7.5,
+    "annual_change_aed": -29.5,
+    "per_100km_at_8l_aed": 27.36,
+    "per_1500km_at_8l_aed": 410.4
+  },
+  {
+    "month": "2023-12",
+    "fuel": "special95",
+    "aed_litre": 2.85,
+    "fill_50l_aed": 142.5,
+    "monthly_change_aed": -3.5,
+    "annual_change_aed": -16.5,
+    "per_100km_at_8l_aed": 22.8,
+    "per_1500km_at_8l_aed": 342.0
+  },
+  {
+    "month": "2023-12",
+    "fuel": "super98",
+    "aed_litre": 2.96,
+    "fill_50l_aed": 148.0,
+    "monthly_change_aed": -3.5,
+    "annual_change_aed": -17.0,
+    "per_100km_at_8l_aed": 23.68,
+    "per_1500km_at_8l_aed": 355.2
+  },
+  {
+    "month": "2023-12",
+    "fuel": "eplus91",
+    "aed_litre": 2.77,
+    "fill_50l_aed": 138.5,
+    "monthly_change_aed": -4.0,
+    "annual_change_aed": -17.0,
+    "per_100km_at_8l_aed": 22.16,
+    "per_1500km_at_8l_aed": 332.4
+  },
+  {
+    "month": "2023-12",
+    "fuel": "diesel",
+    "aed_litre": 3.19,
+    "fill_50l_aed": 159.5,
+    "monthly_change_aed": -11.5,
+    "annual_change_aed": -27.5,
+    "per_100km_at_8l_aed": 25.52,
+    "per_1500km_at_8l_aed": 382.8
+  },
+  {
+    "month": "2024-01",
+    "fuel": "special95",
+    "aed_litre": 2.71,
+    "fill_50l_aed": 135.5,
+    "monthly_change_aed": -7.0,
+    "annual_change_aed": 2.0,
+    "per_100km_at_8l_aed": 21.68,
+    "per_1500km_at_8l_aed": 325.2
+  },
+  {
+    "month": "2024-01",
+    "fuel": "super98",
+    "aed_litre": 2.82,
+    "fill_50l_aed": 141.0,
+    "monthly_change_aed": -7.0,
+    "annual_change_aed": 2.0,
+    "per_100km_at_8l_aed": 22.56,
+    "per_1500km_at_8l_aed": 338.4
+  },
+  {
+    "month": "2024-01",
+    "fuel": "eplus91",
+    "aed_litre": 2.64,
+    "fill_50l_aed": 132.0,
+    "monthly_change_aed": -6.5,
+    "annual_change_aed": 2.5,
+    "per_100km_at_8l_aed": 21.12,
+    "per_1500km_at_8l_aed": 316.8
+  },
+  {
+    "month": "2024-01",
+    "fuel": "diesel",
+    "aed_litre": 3.0,
+    "fill_50l_aed": 150.0,
+    "monthly_change_aed": -9.5,
+    "annual_change_aed": -14.5,
+    "per_100km_at_8l_aed": 24.0,
+    "per_1500km_at_8l_aed": 360.0
+  },
+  {
+    "month": "2024-02",
+    "fuel": "special95",
+    "aed_litre": 2.76,
+    "fill_50l_aed": 138.0,
+    "monthly_change_aed": 2.5,
+    "annual_change_aed": -8.5,
+    "per_100km_at_8l_aed": 22.08,
+    "per_1500km_at_8l_aed": 331.2
+  },
+  {
+    "month": "2024-02",
+    "fuel": "super98",
+    "aed_litre": 2.88,
+    "fill_50l_aed": 144.0,
+    "monthly_change_aed": 3.0,
+    "annual_change_aed": -8.5,
+    "per_100km_at_8l_aed": 23.04,
+    "per_1500km_at_8l_aed": 345.6
+  },
+  {
+    "month": "2024-02",
+    "fuel": "eplus91",
+    "aed_litre": 2.69,
+    "fill_50l_aed": 134.5,
+    "monthly_change_aed": 2.5,
+    "annual_change_aed": -8.5,
+    "per_100km_at_8l_aed": 21.52,
+    "per_1500km_at_8l_aed": 322.8
+  },
+  {
+    "month": "2024-02",
+    "fuel": "diesel",
+    "aed_litre": 2.99,
+    "fill_50l_aed": 149.5,
+    "monthly_change_aed": -0.5,
+    "annual_change_aed": -19.5,
+    "per_100km_at_8l_aed": 23.92,
+    "per_1500km_at_8l_aed": 358.8
+  },
+  {
+    "month": "2024-03",
+    "fuel": "special95",
+    "aed_litre": 2.92,
+    "fill_50l_aed": 146.0,
+    "monthly_change_aed": 8.0,
+    "annual_change_aed": -2.5,
+    "per_100km_at_8l_aed": 23.36,
+    "per_1500km_at_8l_aed": 350.4
+  },
+  {
+    "month": "2024-03",
+    "fuel": "super98",
+    "aed_litre": 3.03,
+    "fill_50l_aed": 151.5,
+    "monthly_change_aed": 7.5,
+    "annual_change_aed": -3.0,
+    "per_100km_at_8l_aed": 24.24,
+    "per_1500km_at_8l_aed": 363.6
+  },
+  {
+    "month": "2024-03",
+    "fuel": "eplus91",
+    "aed_litre": 2.85,
+    "fill_50l_aed": 142.5,
+    "monthly_change_aed": 8.0,
+    "annual_change_aed": -2.5,
+    "per_100km_at_8l_aed": 22.8,
+    "per_1500km_at_8l_aed": 342.0
+  },
+  {
+    "month": "2024-03",
+    "fuel": "diesel",
+    "aed_litre": 3.16,
+    "fill_50l_aed": 158.0,
+    "monthly_change_aed": 8.5,
+    "annual_change_aed": 1.0,
+    "per_100km_at_8l_aed": 25.28,
+    "per_1500km_at_8l_aed": 379.2
+  },
+  {
+    "month": "2024-04",
+    "fuel": "special95",
+    "aed_litre": 3.03,
+    "fill_50l_aed": 151.5,
+    "monthly_change_aed": 5.5,
+    "annual_change_aed": 6.5,
+    "per_100km_at_8l_aed": 24.24,
+    "per_1500km_at_8l_aed": 363.6
+  },
+  {
+    "month": "2024-04",
+    "fuel": "super98",
+    "aed_litre": 3.15,
+    "fill_50l_aed": 157.5,
+    "monthly_change_aed": 6.0,
+    "annual_change_aed": 7.0,
+    "per_100km_at_8l_aed": 25.2,
+    "per_1500km_at_8l_aed": 378.0
+  },
+  {
+    "month": "2024-04",
+    "fuel": "eplus91",
+    "aed_litre": 2.96,
+    "fill_50l_aed": 148.0,
+    "monthly_change_aed": 5.5,
+    "annual_change_aed": 7.0,
+    "per_100km_at_8l_aed": 23.68,
+    "per_1500km_at_8l_aed": 355.2
+  },
+  {
+    "month": "2024-04",
+    "fuel": "diesel",
+    "aed_litre": 3.09,
+    "fill_50l_aed": 154.5,
+    "monthly_change_aed": -3.5,
+    "annual_change_aed": 3.0,
+    "per_100km_at_8l_aed": 24.72,
+    "per_1500km_at_8l_aed": 370.8
+  },
+  {
+    "month": "2024-05",
+    "fuel": "special95",
+    "aed_litre": 3.22,
+    "fill_50l_aed": 161.0,
+    "monthly_change_aed": 9.5,
+    "annual_change_aed": 8.5,
+    "per_100km_at_8l_aed": 25.76,
+    "per_1500km_at_8l_aed": 386.4
+  },
+  {
+    "month": "2024-05",
+    "fuel": "super98",
+    "aed_litre": 3.34,
+    "fill_50l_aed": 167.0,
+    "monthly_change_aed": 9.5,
+    "annual_change_aed": 9.0,
+    "per_100km_at_8l_aed": 26.72,
+    "per_1500km_at_8l_aed": 400.8
+  },
+  {
+    "month": "2024-05",
+    "fuel": "eplus91",
+    "aed_litre": 3.15,
+    "fill_50l_aed": 157.5,
+    "monthly_change_aed": 9.5,
+    "annual_change_aed": 9.0,
+    "per_100km_at_8l_aed": 25.2,
+    "per_1500km_at_8l_aed": 378.0
+  },
+  {
+    "month": "2024-05",
+    "fuel": "diesel",
+    "aed_litre": 3.07,
+    "fill_50l_aed": 153.5,
+    "monthly_change_aed": -1.0,
+    "annual_change_aed": 8.0,
+    "per_100km_at_8l_aed": 24.56,
+    "per_1500km_at_8l_aed": 368.4
+  },
+  {
+    "month": "2024-06",
+    "fuel": "special95",
+    "aed_litre": 3.02,
+    "fill_50l_aed": 151.0,
+    "monthly_change_aed": -10.0,
+    "annual_change_aed": 9.0,
+    "per_100km_at_8l_aed": 24.16,
+    "per_1500km_at_8l_aed": 362.4
+  },
+  {
+    "month": "2024-06",
+    "fuel": "super98",
+    "aed_litre": 3.14,
+    "fill_50l_aed": 157.0,
+    "monthly_change_aed": -10.0,
+    "annual_change_aed": 9.5,
+    "per_100km_at_8l_aed": 25.12,
+    "per_1500km_at_8l_aed": 376.8
+  },
+  {
+    "month": "2024-06",
+    "fuel": "eplus91",
+    "aed_litre": 2.95,
+    "fill_50l_aed": 147.5,
+    "monthly_change_aed": -10.0,
+    "annual_change_aed": 9.5,
+    "per_100km_at_8l_aed": 23.6,
+    "per_1500km_at_8l_aed": 354.0
+  },
+  {
+    "month": "2024-06",
+    "fuel": "diesel",
+    "aed_litre": 2.88,
+    "fill_50l_aed": 144.0,
+    "monthly_change_aed": -9.5,
+    "annual_change_aed": 10.0,
+    "per_100km_at_8l_aed": 23.04,
+    "per_1500km_at_8l_aed": 345.6
+  },
+  {
+    "month": "2024-07",
+    "fuel": "special95",
+    "aed_litre": 2.88,
+    "fill_50l_aed": 144.0,
+    "monthly_change_aed": -7.0,
+    "annual_change_aed": -0.5,
+    "per_100km_at_8l_aed": 23.04,
+    "per_1500km_at_8l_aed": 345.6
+  },
+  {
+    "month": "2024-07",
+    "fuel": "super98",
+    "aed_litre": 2.99,
+    "fill_50l_aed": 149.5,
+    "monthly_change_aed": -7.5,
+    "annual_change_aed": -0.5,
+    "per_100km_at_8l_aed": 23.92,
+    "per_1500km_at_8l_aed": 358.8
+  },
+  {
+    "month": "2024-07",
+    "fuel": "eplus91",
+    "aed_litre": 2.8,
+    "fill_50l_aed": 140.0,
+    "monthly_change_aed": -7.5,
+    "annual_change_aed": -0.5,
+    "per_100km_at_8l_aed": 22.4,
+    "per_1500km_at_8l_aed": 336.0
+  },
+  {
+    "month": "2024-07",
+    "fuel": "diesel",
+    "aed_litre": 2.89,
+    "fill_50l_aed": 144.5,
+    "monthly_change_aed": 0.5,
+    "annual_change_aed": 6.5,
+    "per_100km_at_8l_aed": 23.12,
+    "per_1500km_at_8l_aed": 346.8
+  },
+  {
+    "month": "2024-08",
+    "fuel": "special95",
+    "aed_litre": 2.93,
+    "fill_50l_aed": 146.5,
+    "monthly_change_aed": 2.5,
+    "annual_change_aed": -4.5,
+    "per_100km_at_8l_aed": 23.44,
+    "per_1500km_at_8l_aed": 351.6
+  },
+  {
+    "month": "2024-08",
+    "fuel": "super98",
+    "aed_litre": 3.05,
+    "fill_50l_aed": 152.5,
+    "monthly_change_aed": 3.0,
+    "annual_change_aed": -4.5,
+    "per_100km_at_8l_aed": 24.4,
+    "per_1500km_at_8l_aed": 366.0
+  },
+  {
+    "month": "2024-08",
+    "fuel": "eplus91",
+    "aed_litre": 2.86,
+    "fill_50l_aed": 143.0,
+    "monthly_change_aed": 3.0,
+    "annual_change_aed": -4.5,
+    "per_100km_at_8l_aed": 22.88,
+    "per_1500km_at_8l_aed": 343.2
+  },
+  {
+    "month": "2024-08",
+    "fuel": "diesel",
+    "aed_litre": 2.95,
+    "fill_50l_aed": 147.5,
+    "monthly_change_aed": 3.0,
+    "annual_change_aed": 0.0,
+    "per_100km_at_8l_aed": 23.6,
+    "per_1500km_at_8l_aed": 354.0
+  },
+  {
+    "month": "2024-09",
+    "fuel": "special95",
+    "aed_litre": 2.78,
+    "fill_50l_aed": 139.0,
+    "monthly_change_aed": -7.5,
+    "annual_change_aed": -26.5,
+    "per_100km_at_8l_aed": 22.24,
+    "per_1500km_at_8l_aed": 333.6
+  },
+  {
+    "month": "2024-09",
+    "fuel": "super98",
+    "aed_litre": 2.9,
+    "fill_50l_aed": 145.0,
+    "monthly_change_aed": -7.5,
+    "annual_change_aed": -26.0,
+    "per_100km_at_8l_aed": 23.2,
+    "per_1500km_at_8l_aed": 348.0
+  },
+  {
+    "month": "2024-09",
+    "fuel": "eplus91",
+    "aed_litre": 2.71,
+    "fill_50l_aed": 135.5,
+    "monthly_change_aed": -7.5,
+    "annual_change_aed": -26.0,
+    "per_100km_at_8l_aed": 21.68,
+    "per_1500km_at_8l_aed": 325.2
+  },
+  {
+    "month": "2024-09",
+    "fuel": "diesel",
+    "aed_litre": 2.78,
+    "fill_50l_aed": 139.0,
+    "monthly_change_aed": -8.5,
+    "annual_change_aed": -31.0,
+    "per_100km_at_8l_aed": 22.24,
+    "per_1500km_at_8l_aed": 333.6
+  },
+  {
+    "month": "2024-10",
+    "fuel": "special95",
+    "aed_litre": 2.54,
+    "fill_50l_aed": 127.0,
+    "monthly_change_aed": -12.0,
+    "annual_change_aed": -39.5,
+    "per_100km_at_8l_aed": 20.32,
+    "per_1500km_at_8l_aed": 304.8
+  },
+  {
+    "month": "2024-10",
+    "fuel": "super98",
+    "aed_litre": 2.66,
+    "fill_50l_aed": 133.0,
+    "monthly_change_aed": -12.0,
+    "annual_change_aed": -39.0,
+    "per_100km_at_8l_aed": 21.28,
+    "per_1500km_at_8l_aed": 319.2
+  },
+  {
+    "month": "2024-10",
+    "fuel": "eplus91",
+    "aed_litre": 2.47,
+    "fill_50l_aed": 123.5,
+    "monthly_change_aed": -12.0,
+    "annual_change_aed": -39.5,
+    "per_100km_at_8l_aed": 19.76,
+    "per_1500km_at_8l_aed": 296.4
+  },
+  {
+    "month": "2024-10",
+    "fuel": "diesel",
+    "aed_litre": 2.6,
+    "fill_50l_aed": 130.0,
+    "monthly_change_aed": -9.0,
+    "annual_change_aed": -48.5,
+    "per_100km_at_8l_aed": 20.8,
+    "per_1500km_at_8l_aed": 312.0
+  },
+  {
+    "month": "2024-11",
+    "fuel": "special95",
+    "aed_litre": 2.63,
+    "fill_50l_aed": 131.5,
+    "monthly_change_aed": 4.5,
+    "annual_change_aed": -14.5,
+    "per_100km_at_8l_aed": 21.04,
+    "per_1500km_at_8l_aed": 315.6
+  },
+  {
+    "month": "2024-11",
+    "fuel": "super98",
+    "aed_litre": 2.74,
+    "fill_50l_aed": 137.0,
+    "monthly_change_aed": 4.0,
+    "annual_change_aed": -14.5,
+    "per_100km_at_8l_aed": 21.92,
+    "per_1500km_at_8l_aed": 328.8
+  },
+  {
+    "month": "2024-11",
+    "fuel": "eplus91",
+    "aed_litre": 2.55,
+    "fill_50l_aed": 127.5,
+    "monthly_change_aed": 4.0,
+    "annual_change_aed": -15.0,
+    "per_100km_at_8l_aed": 20.4,
+    "per_1500km_at_8l_aed": 306.0
+  },
+  {
+    "month": "2024-11",
+    "fuel": "diesel",
+    "aed_litre": 2.67,
+    "fill_50l_aed": 133.5,
+    "monthly_change_aed": 3.5,
+    "annual_change_aed": -37.5,
+    "per_100km_at_8l_aed": 21.36,
+    "per_1500km_at_8l_aed": 320.4
+  },
+  {
+    "month": "2024-12",
+    "fuel": "special95",
+    "aed_litre": 2.5,
+    "fill_50l_aed": 125.0,
+    "monthly_change_aed": -6.5,
+    "annual_change_aed": -17.5,
+    "per_100km_at_8l_aed": 20.0,
+    "per_1500km_at_8l_aed": 300.0
+  },
+  {
+    "month": "2024-12",
+    "fuel": "super98",
+    "aed_litre": 2.61,
+    "fill_50l_aed": 130.5,
+    "monthly_change_aed": -6.5,
+    "annual_change_aed": -17.5,
+    "per_100km_at_8l_aed": 20.88,
+    "per_1500km_at_8l_aed": 313.2
+  },
+  {
+    "month": "2024-12",
+    "fuel": "eplus91",
+    "aed_litre": 2.43,
+    "fill_50l_aed": 121.5,
+    "monthly_change_aed": -6.0,
+    "annual_change_aed": -17.0,
+    "per_100km_at_8l_aed": 19.44,
+    "per_1500km_at_8l_aed": 291.6
+  },
+  {
+    "month": "2024-12",
+    "fuel": "diesel",
+    "aed_litre": 2.68,
+    "fill_50l_aed": 134.0,
+    "monthly_change_aed": 0.5,
+    "annual_change_aed": -25.5,
+    "per_100km_at_8l_aed": 21.44,
+    "per_1500km_at_8l_aed": 321.6
+  },
+  {
+    "month": "2025-01",
+    "fuel": "special95",
+    "aed_litre": 2.5,
+    "fill_50l_aed": 125.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -10.5,
+    "per_100km_at_8l_aed": 20.0,
+    "per_1500km_at_8l_aed": 300.0
+  },
+  {
+    "month": "2025-01",
+    "fuel": "super98",
+    "aed_litre": 2.61,
+    "fill_50l_aed": 130.5,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -10.5,
+    "per_100km_at_8l_aed": 20.88,
+    "per_1500km_at_8l_aed": 313.2
+  },
+  {
+    "month": "2025-01",
+    "fuel": "eplus91",
+    "aed_litre": 2.43,
+    "fill_50l_aed": 121.5,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -10.5,
+    "per_100km_at_8l_aed": 19.44,
+    "per_1500km_at_8l_aed": 291.6
+  },
+  {
+    "month": "2025-01",
+    "fuel": "diesel",
+    "aed_litre": 2.68,
+    "fill_50l_aed": 134.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -16.0,
+    "per_100km_at_8l_aed": 21.44,
+    "per_1500km_at_8l_aed": 321.6
+  },
+  {
+    "month": "2025-02",
+    "fuel": "special95",
+    "aed_litre": 2.63,
+    "fill_50l_aed": 131.5,
+    "monthly_change_aed": 6.5,
+    "annual_change_aed": -6.5,
+    "per_100km_at_8l_aed": 21.04,
+    "per_1500km_at_8l_aed": 315.6
+  },
+  {
+    "month": "2025-02",
+    "fuel": "super98",
+    "aed_litre": 2.74,
+    "fill_50l_aed": 137.0,
+    "monthly_change_aed": 6.5,
+    "annual_change_aed": -7.0,
+    "per_100km_at_8l_aed": 21.92,
+    "per_1500km_at_8l_aed": 328.8
+  },
+  {
+    "month": "2025-02",
+    "fuel": "eplus91",
+    "aed_litre": 2.55,
+    "fill_50l_aed": 127.5,
+    "monthly_change_aed": 6.0,
+    "annual_change_aed": -7.0,
+    "per_100km_at_8l_aed": 20.4,
+    "per_1500km_at_8l_aed": 306.0
+  },
+  {
+    "month": "2025-02",
+    "fuel": "diesel",
+    "aed_litre": 2.82,
+    "fill_50l_aed": 141.0,
+    "monthly_change_aed": 7.0,
+    "annual_change_aed": -8.5,
+    "per_100km_at_8l_aed": 22.56,
+    "per_1500km_at_8l_aed": 338.4
+  },
+  {
+    "month": "2025-03",
+    "fuel": "special95",
+    "aed_litre": 2.61,
+    "fill_50l_aed": 130.5,
+    "monthly_change_aed": -1.0,
+    "annual_change_aed": -15.5,
+    "per_100km_at_8l_aed": 20.88,
+    "per_1500km_at_8l_aed": 313.2
+  },
+  {
+    "month": "2025-03",
+    "fuel": "super98",
+    "aed_litre": 2.73,
+    "fill_50l_aed": 136.5,
+    "monthly_change_aed": -0.5,
+    "annual_change_aed": -15.0,
+    "per_100km_at_8l_aed": 21.84,
+    "per_1500km_at_8l_aed": 327.6
+  },
+  {
+    "month": "2025-03",
+    "fuel": "eplus91",
+    "aed_litre": 2.54,
+    "fill_50l_aed": 127.0,
+    "monthly_change_aed": -0.5,
+    "annual_change_aed": -15.5,
+    "per_100km_at_8l_aed": 20.32,
+    "per_1500km_at_8l_aed": 304.8
+  },
+  {
+    "month": "2025-03",
+    "fuel": "diesel",
+    "aed_litre": 2.77,
+    "fill_50l_aed": 138.5,
+    "monthly_change_aed": -2.5,
+    "annual_change_aed": -19.5,
+    "per_100km_at_8l_aed": 22.16,
+    "per_1500km_at_8l_aed": 332.4
+  },
+  {
+    "month": "2025-04",
+    "fuel": "special95",
+    "aed_litre": 2.46,
+    "fill_50l_aed": 123.0,
+    "monthly_change_aed": -7.5,
+    "annual_change_aed": -28.5,
+    "per_100km_at_8l_aed": 19.68,
+    "per_1500km_at_8l_aed": 295.2
+  },
+  {
+    "month": "2025-04",
+    "fuel": "super98",
+    "aed_litre": 2.57,
+    "fill_50l_aed": 128.5,
+    "monthly_change_aed": -8.0,
+    "annual_change_aed": -29.0,
+    "per_100km_at_8l_aed": 20.56,
+    "per_1500km_at_8l_aed": 308.4
+  },
+  {
+    "month": "2025-04",
+    "fuel": "eplus91",
+    "aed_litre": 2.38,
+    "fill_50l_aed": 119.0,
+    "monthly_change_aed": -8.0,
+    "annual_change_aed": -29.0,
+    "per_100km_at_8l_aed": 19.04,
+    "per_1500km_at_8l_aed": 285.6
+  },
+  {
+    "month": "2025-04",
+    "fuel": "diesel",
+    "aed_litre": 2.63,
+    "fill_50l_aed": 131.5,
+    "monthly_change_aed": -7.0,
+    "annual_change_aed": -23.0,
+    "per_100km_at_8l_aed": 21.04,
+    "per_1500km_at_8l_aed": 315.6
+  },
+  {
+    "month": "2025-05",
+    "fuel": "special95",
+    "aed_litre": 2.47,
+    "fill_50l_aed": 123.5,
+    "monthly_change_aed": 0.5,
+    "annual_change_aed": -37.5,
+    "per_100km_at_8l_aed": 19.76,
+    "per_1500km_at_8l_aed": 296.4
+  },
+  {
+    "month": "2025-05",
+    "fuel": "super98",
+    "aed_litre": 2.58,
+    "fill_50l_aed": 129.0,
+    "monthly_change_aed": 0.5,
+    "annual_change_aed": -38.0,
+    "per_100km_at_8l_aed": 20.64,
+    "per_1500km_at_8l_aed": 309.6
+  },
+  {
+    "month": "2025-05",
+    "fuel": "eplus91",
+    "aed_litre": 2.39,
+    "fill_50l_aed": 119.5,
+    "monthly_change_aed": 0.5,
+    "annual_change_aed": -38.0,
+    "per_100km_at_8l_aed": 19.12,
+    "per_1500km_at_8l_aed": 286.8
+  },
+  {
+    "month": "2025-05",
+    "fuel": "diesel",
+    "aed_litre": 2.52,
+    "fill_50l_aed": 126.0,
+    "monthly_change_aed": -5.5,
+    "annual_change_aed": -27.5,
+    "per_100km_at_8l_aed": 20.16,
+    "per_1500km_at_8l_aed": 302.4
+  },
+  {
+    "month": "2025-06",
+    "fuel": "special95",
+    "aed_litre": 2.47,
+    "fill_50l_aed": 123.5,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -27.5,
+    "per_100km_at_8l_aed": 19.76,
+    "per_1500km_at_8l_aed": 296.4
+  },
+  {
+    "month": "2025-06",
+    "fuel": "super98",
+    "aed_litre": 2.58,
+    "fill_50l_aed": 129.0,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -28.0,
+    "per_100km_at_8l_aed": 20.64,
+    "per_1500km_at_8l_aed": 309.6
+  },
+  {
+    "month": "2025-06",
+    "fuel": "eplus91",
+    "aed_litre": 2.39,
+    "fill_50l_aed": 119.5,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": -28.0,
+    "per_100km_at_8l_aed": 19.12,
+    "per_1500km_at_8l_aed": 286.8
+  },
+  {
+    "month": "2025-06",
+    "fuel": "diesel",
+    "aed_litre": 2.45,
+    "fill_50l_aed": 122.5,
+    "monthly_change_aed": -3.5,
+    "annual_change_aed": -21.5,
+    "per_100km_at_8l_aed": 19.6,
+    "per_1500km_at_8l_aed": 294.0
+  },
+  {
+    "month": "2025-07",
+    "fuel": "special95",
+    "aed_litre": 2.58,
+    "fill_50l_aed": 129.0,
+    "monthly_change_aed": 5.5,
+    "annual_change_aed": -15.0,
+    "per_100km_at_8l_aed": 20.64,
+    "per_1500km_at_8l_aed": 309.6
+  },
+  {
+    "month": "2025-07",
+    "fuel": "super98",
+    "aed_litre": 2.7,
+    "fill_50l_aed": 135.0,
+    "monthly_change_aed": 6.0,
+    "annual_change_aed": -14.5,
+    "per_100km_at_8l_aed": 21.6,
+    "per_1500km_at_8l_aed": 324.0
+  },
+  {
+    "month": "2025-07",
+    "fuel": "eplus91",
+    "aed_litre": 2.51,
+    "fill_50l_aed": 125.5,
+    "monthly_change_aed": 6.0,
+    "annual_change_aed": -14.5,
+    "per_100km_at_8l_aed": 20.08,
+    "per_1500km_at_8l_aed": 301.2
+  },
+  {
+    "month": "2025-07",
+    "fuel": "diesel",
+    "aed_litre": 2.63,
+    "fill_50l_aed": 131.5,
+    "monthly_change_aed": 9.0,
+    "annual_change_aed": -13.0,
+    "per_100km_at_8l_aed": 21.04,
+    "per_1500km_at_8l_aed": 315.6
+  },
+  {
+    "month": "2025-08",
+    "fuel": "special95",
+    "aed_litre": 2.57,
+    "fill_50l_aed": 128.5,
+    "monthly_change_aed": -0.5,
+    "annual_change_aed": -18.0,
+    "per_100km_at_8l_aed": 20.56,
+    "per_1500km_at_8l_aed": 308.4
+  },
+  {
+    "month": "2025-08",
+    "fuel": "super98",
+    "aed_litre": 2.69,
+    "fill_50l_aed": 134.5,
+    "monthly_change_aed": -0.5,
+    "annual_change_aed": -18.0,
+    "per_100km_at_8l_aed": 21.52,
+    "per_1500km_at_8l_aed": 322.8
+  },
+  {
+    "month": "2025-08",
+    "fuel": "eplus91",
+    "aed_litre": 2.5,
+    "fill_50l_aed": 125.0,
+    "monthly_change_aed": -0.5,
+    "annual_change_aed": -18.0,
+    "per_100km_at_8l_aed": 20.0,
+    "per_1500km_at_8l_aed": 300.0
+  },
+  {
+    "month": "2025-08",
+    "fuel": "diesel",
+    "aed_litre": 2.78,
+    "fill_50l_aed": 139.0,
+    "monthly_change_aed": 7.5,
+    "annual_change_aed": -8.5,
+    "per_100km_at_8l_aed": 22.24,
+    "per_1500km_at_8l_aed": 333.6
+  },
+  {
+    "month": "2025-09",
+    "fuel": "special95",
+    "aed_litre": 2.58,
+    "fill_50l_aed": 129.0,
+    "monthly_change_aed": 0.5,
+    "annual_change_aed": -10.0,
+    "per_100km_at_8l_aed": 20.64,
+    "per_1500km_at_8l_aed": 309.6
+  },
+  {
+    "month": "2025-09",
+    "fuel": "super98",
+    "aed_litre": 2.7,
+    "fill_50l_aed": 135.0,
+    "monthly_change_aed": 0.5,
+    "annual_change_aed": -10.0,
+    "per_100km_at_8l_aed": 21.6,
+    "per_1500km_at_8l_aed": 324.0
+  },
+  {
+    "month": "2025-09",
+    "fuel": "eplus91",
+    "aed_litre": 2.51,
+    "fill_50l_aed": 125.5,
+    "monthly_change_aed": 0.5,
+    "annual_change_aed": -10.0,
+    "per_100km_at_8l_aed": 20.08,
+    "per_1500km_at_8l_aed": 301.2
+  },
+  {
+    "month": "2025-09",
+    "fuel": "diesel",
+    "aed_litre": 2.66,
+    "fill_50l_aed": 133.0,
+    "monthly_change_aed": -6.0,
+    "annual_change_aed": -6.0,
+    "per_100km_at_8l_aed": 21.28,
+    "per_1500km_at_8l_aed": 319.2
+  },
+  {
+    "month": "2025-10",
+    "fuel": "special95",
+    "aed_litre": 2.66,
+    "fill_50l_aed": 133.0,
+    "monthly_change_aed": 4.0,
+    "annual_change_aed": 6.0,
+    "per_100km_at_8l_aed": 21.28,
+    "per_1500km_at_8l_aed": 319.2
+  },
+  {
+    "month": "2025-10",
+    "fuel": "super98",
+    "aed_litre": 2.77,
+    "fill_50l_aed": 138.5,
+    "monthly_change_aed": 3.5,
+    "annual_change_aed": 5.5,
+    "per_100km_at_8l_aed": 22.16,
+    "per_1500km_at_8l_aed": 332.4
+  },
+  {
+    "month": "2025-10",
+    "fuel": "eplus91",
+    "aed_litre": 2.58,
+    "fill_50l_aed": 129.0,
+    "monthly_change_aed": 3.5,
+    "annual_change_aed": 5.5,
+    "per_100km_at_8l_aed": 20.64,
+    "per_1500km_at_8l_aed": 309.6
+  },
+  {
+    "month": "2025-10",
+    "fuel": "diesel",
+    "aed_litre": 2.71,
+    "fill_50l_aed": 135.5,
+    "monthly_change_aed": 2.5,
+    "annual_change_aed": 5.5,
+    "per_100km_at_8l_aed": 21.68,
+    "per_1500km_at_8l_aed": 325.2
+  },
+  {
+    "month": "2025-11",
+    "fuel": "special95",
+    "aed_litre": 2.51,
+    "fill_50l_aed": 125.5,
+    "monthly_change_aed": -7.5,
+    "annual_change_aed": -6.0,
+    "per_100km_at_8l_aed": 20.08,
+    "per_1500km_at_8l_aed": 301.2
+  },
+  {
+    "month": "2025-11",
+    "fuel": "super98",
+    "aed_litre": 2.63,
+    "fill_50l_aed": 131.5,
+    "monthly_change_aed": -7.0,
+    "annual_change_aed": -5.5,
+    "per_100km_at_8l_aed": 21.04,
+    "per_1500km_at_8l_aed": 315.6
+  },
+  {
+    "month": "2025-11",
+    "fuel": "eplus91",
+    "aed_litre": 2.44,
+    "fill_50l_aed": 122.0,
+    "monthly_change_aed": -7.0,
+    "annual_change_aed": -5.5,
+    "per_100km_at_8l_aed": 19.52,
+    "per_1500km_at_8l_aed": 292.8
+  },
+  {
+    "month": "2025-11",
+    "fuel": "diesel",
+    "aed_litre": 2.67,
+    "fill_50l_aed": 133.5,
+    "monthly_change_aed": -2.0,
+    "annual_change_aed": 0.0,
+    "per_100km_at_8l_aed": 21.36,
+    "per_1500km_at_8l_aed": 320.4
+  },
+  {
+    "month": "2025-12",
+    "fuel": "special95",
+    "aed_litre": 2.58,
+    "fill_50l_aed": 129.0,
+    "monthly_change_aed": 3.5,
+    "annual_change_aed": 4.0,
+    "per_100km_at_8l_aed": 20.64,
+    "per_1500km_at_8l_aed": 309.6
+  },
+  {
+    "month": "2025-12",
+    "fuel": "super98",
+    "aed_litre": 2.7,
+    "fill_50l_aed": 135.0,
+    "monthly_change_aed": 3.5,
+    "annual_change_aed": 4.5,
+    "per_100km_at_8l_aed": 21.6,
+    "per_1500km_at_8l_aed": 324.0
+  },
+  {
+    "month": "2025-12",
+    "fuel": "eplus91",
+    "aed_litre": 2.51,
+    "fill_50l_aed": 125.5,
+    "monthly_change_aed": 3.5,
+    "annual_change_aed": 4.0,
+    "per_100km_at_8l_aed": 20.08,
+    "per_1500km_at_8l_aed": 301.2
+  },
+  {
+    "month": "2025-12",
+    "fuel": "diesel",
+    "aed_litre": 2.85,
+    "fill_50l_aed": 142.5,
+    "monthly_change_aed": 9.0,
+    "annual_change_aed": 8.5,
+    "per_100km_at_8l_aed": 22.8,
+    "per_1500km_at_8l_aed": 342.0
+  },
+  {
+    "month": "2026-01",
+    "fuel": "special95",
+    "aed_litre": 2.42,
+    "fill_50l_aed": 121.0,
+    "monthly_change_aed": -8.0,
+    "annual_change_aed": -4.0,
+    "per_100km_at_8l_aed": 19.36,
+    "per_1500km_at_8l_aed": 290.4
+  },
+  {
+    "month": "2026-01",
+    "fuel": "super98",
+    "aed_litre": 2.53,
+    "fill_50l_aed": 126.5,
+    "monthly_change_aed": -8.5,
+    "annual_change_aed": -4.0,
+    "per_100km_at_8l_aed": 20.24,
+    "per_1500km_at_8l_aed": 303.6
+  },
+  {
+    "month": "2026-01",
+    "fuel": "eplus91",
+    "aed_litre": 2.34,
+    "fill_50l_aed": 117.0,
+    "monthly_change_aed": -8.5,
+    "annual_change_aed": -4.5,
+    "per_100km_at_8l_aed": 18.72,
+    "per_1500km_at_8l_aed": 280.8
+  },
+  {
+    "month": "2026-01",
+    "fuel": "diesel",
+    "aed_litre": 2.55,
+    "fill_50l_aed": 127.5,
+    "monthly_change_aed": -15.0,
+    "annual_change_aed": -6.5,
+    "per_100km_at_8l_aed": 20.4,
+    "per_1500km_at_8l_aed": 306.0
+  },
+  {
+    "month": "2026-02",
+    "fuel": "special95",
+    "aed_litre": 2.33,
+    "fill_50l_aed": 116.5,
+    "monthly_change_aed": -4.5,
+    "annual_change_aed": -15.0,
+    "per_100km_at_8l_aed": 18.64,
+    "per_1500km_at_8l_aed": 279.6
+  },
+  {
+    "month": "2026-02",
+    "fuel": "super98",
+    "aed_litre": 2.45,
+    "fill_50l_aed": 122.5,
+    "monthly_change_aed": -4.0,
+    "annual_change_aed": -14.5,
+    "per_100km_at_8l_aed": 19.6,
+    "per_1500km_at_8l_aed": 294.0
+  },
+  {
+    "month": "2026-02",
+    "fuel": "eplus91",
+    "aed_litre": 2.26,
+    "fill_50l_aed": 113.0,
+    "monthly_change_aed": -4.0,
+    "annual_change_aed": -14.5,
+    "per_100km_at_8l_aed": 18.08,
+    "per_1500km_at_8l_aed": 271.2
+  },
+  {
+    "month": "2026-02",
+    "fuel": "diesel",
+    "aed_litre": 2.52,
+    "fill_50l_aed": 126.0,
+    "monthly_change_aed": -1.5,
+    "annual_change_aed": -15.0,
+    "per_100km_at_8l_aed": 20.16,
+    "per_1500km_at_8l_aed": 302.4
+  },
+  {
+    "month": "2026-03",
+    "fuel": "special95",
+    "aed_litre": 2.48,
+    "fill_50l_aed": 124.0,
+    "monthly_change_aed": 7.5,
+    "annual_change_aed": -6.5,
+    "per_100km_at_8l_aed": 19.84,
+    "per_1500km_at_8l_aed": 297.6
+  },
+  {
+    "month": "2026-03",
+    "fuel": "super98",
+    "aed_litre": 2.59,
+    "fill_50l_aed": 129.5,
+    "monthly_change_aed": 7.0,
+    "annual_change_aed": -7.0,
+    "per_100km_at_8l_aed": 20.72,
+    "per_1500km_at_8l_aed": 310.8
+  },
+  {
+    "month": "2026-03",
+    "fuel": "eplus91",
+    "aed_litre": 2.4,
+    "fill_50l_aed": 120.0,
+    "monthly_change_aed": 7.0,
+    "annual_change_aed": -7.0,
+    "per_100km_at_8l_aed": 19.2,
+    "per_1500km_at_8l_aed": 288.0
+  },
+  {
+    "month": "2026-03",
+    "fuel": "diesel",
+    "aed_litre": 2.72,
+    "fill_50l_aed": 136.0,
+    "monthly_change_aed": 10.0,
+    "annual_change_aed": -2.5,
+    "per_100km_at_8l_aed": 21.76,
+    "per_1500km_at_8l_aed": 326.4
+  },
+  {
+    "month": "2026-04",
+    "fuel": "special95",
+    "aed_litre": 3.28,
+    "fill_50l_aed": 164.0,
+    "monthly_change_aed": 40.0,
+    "annual_change_aed": 41.0,
+    "per_100km_at_8l_aed": 26.24,
+    "per_1500km_at_8l_aed": 393.6
+  },
+  {
+    "month": "2026-04",
+    "fuel": "super98",
+    "aed_litre": 3.39,
+    "fill_50l_aed": 169.5,
+    "monthly_change_aed": 40.0,
+    "annual_change_aed": 41.0,
+    "per_100km_at_8l_aed": 27.12,
+    "per_1500km_at_8l_aed": 406.8
+  },
+  {
+    "month": "2026-04",
+    "fuel": "eplus91",
+    "aed_litre": 3.2,
+    "fill_50l_aed": 160.0,
+    "monthly_change_aed": 40.0,
+    "annual_change_aed": 41.0,
+    "per_100km_at_8l_aed": 25.6,
+    "per_1500km_at_8l_aed": 384.0
+  },
+  {
+    "month": "2026-04",
+    "fuel": "diesel",
+    "aed_litre": 4.69,
+    "fill_50l_aed": 234.5,
+    "monthly_change_aed": 98.5,
+    "annual_change_aed": 103.0,
+    "per_100km_at_8l_aed": 37.52,
+    "per_1500km_at_8l_aed": 562.8
+  },
+  {
+    "month": "2026-05",
+    "fuel": "special95",
+    "aed_litre": 3.55,
+    "fill_50l_aed": 177.5,
+    "monthly_change_aed": 13.5,
+    "annual_change_aed": 54.0,
+    "per_100km_at_8l_aed": 28.4,
+    "per_1500km_at_8l_aed": 426.0
+  },
+  {
+    "month": "2026-05",
+    "fuel": "super98",
+    "aed_litre": 3.66,
+    "fill_50l_aed": 183.0,
+    "monthly_change_aed": 13.5,
+    "annual_change_aed": 54.0,
+    "per_100km_at_8l_aed": 29.28,
+    "per_1500km_at_8l_aed": 439.2
+  },
+  {
+    "month": "2026-05",
+    "fuel": "eplus91",
+    "aed_litre": 3.48,
+    "fill_50l_aed": 174.0,
+    "monthly_change_aed": 14.0,
+    "annual_change_aed": 54.5,
+    "per_100km_at_8l_aed": 27.84,
+    "per_1500km_at_8l_aed": 417.6
+  },
+  {
+    "month": "2026-05",
+    "fuel": "diesel",
+    "aed_litre": 4.69,
+    "fill_50l_aed": 234.5,
+    "monthly_change_aed": 0.0,
+    "annual_change_aed": 108.5,
+    "per_100km_at_8l_aed": 37.52,
+    "per_1500km_at_8l_aed": 562.8
+  },
+  {
+    "month": "2026-06",
+    "fuel": "special95",
+    "aed_litre": 3.83,
+    "fill_50l_aed": 191.5,
+    "monthly_change_aed": 14.0,
+    "annual_change_aed": 68.0,
+    "per_100km_at_8l_aed": 30.64,
+    "per_1500km_at_8l_aed": 459.6
+  },
+  {
+    "month": "2026-06",
+    "fuel": "super98",
+    "aed_litre": 3.95,
+    "fill_50l_aed": 197.5,
+    "monthly_change_aed": 14.5,
+    "annual_change_aed": 68.5,
+    "per_100km_at_8l_aed": 31.6,
+    "per_1500km_at_8l_aed": 474.0
+  },
+  {
+    "month": "2026-06",
+    "fuel": "eplus91",
+    "aed_litre": 3.76,
+    "fill_50l_aed": 188.0,
+    "monthly_change_aed": 14.0,
+    "annual_change_aed": 68.5,
+    "per_100km_at_8l_aed": 30.08,
+    "per_1500km_at_8l_aed": 451.2
+  },
+  {
+    "month": "2026-06",
+    "fuel": "diesel",
+    "aed_litre": 4.33,
+    "fill_50l_aed": 216.5,
+    "monthly_change_aed": -18.0,
+    "annual_change_aed": 94.0,
+    "per_100km_at_8l_aed": 34.64,
+    "per_1500km_at_8l_aed": 519.6
+  },
+  {
+    "month": "2026-07",
+    "fuel": "special95",
+    "aed_litre": 3.29,
+    "fill_50l_aed": 164.5,
+    "monthly_change_aed": -27.0,
+    "annual_change_aed": 35.5,
+    "per_100km_at_8l_aed": 26.32,
+    "per_1500km_at_8l_aed": 394.8
+  },
+  {
+    "month": "2026-07",
+    "fuel": "super98",
+    "aed_litre": 3.4,
+    "fill_50l_aed": 170.0,
+    "monthly_change_aed": -27.5,
+    "annual_change_aed": 35.0,
+    "per_100km_at_8l_aed": 27.2,
+    "per_1500km_at_8l_aed": 408.0
+  },
+  {
+    "month": "2026-07",
+    "fuel": "eplus91",
+    "aed_litre": 3.21,
+    "fill_50l_aed": 160.5,
+    "monthly_change_aed": -27.5,
+    "annual_change_aed": 35.0,
+    "per_100km_at_8l_aed": 25.68,
+    "per_1500km_at_8l_aed": 385.2
+  },
+  {
+    "month": "2026-07",
+    "fuel": "diesel",
+    "aed_litre": 3.6,
+    "fill_50l_aed": 180.0,
+    "monthly_change_aed": -36.5,
+    "annual_change_aed": 48.5,
+    "per_100km_at_8l_aed": 28.8,
+    "per_1500km_at_8l_aed": 432.0
+  },
+  {
+    "month": "2026-08",
+    "fuel": "special95",
+    "aed_litre": 3.49,
+    "fill_50l_aed": 174.5,
+    "monthly_change_aed": 10.0,
+    "annual_change_aed": 46.0,
+    "per_100km_at_8l_aed": 27.92,
+    "per_1500km_at_8l_aed": 418.8
+  },
+  {
+    "month": "2026-08",
+    "fuel": "super98",
+    "aed_litre": 3.6,
+    "fill_50l_aed": 180.0,
+    "monthly_change_aed": 10.0,
+    "annual_change_aed": 45.5,
+    "per_100km_at_8l_aed": 28.8,
+    "per_1500km_at_8l_aed": 432.0
+  },
+  {
+    "month": "2026-08",
+    "fuel": "eplus91",
+    "aed_litre": 3.41,
+    "fill_50l_aed": 170.5,
+    "monthly_change_aed": 10.0,
+    "annual_change_aed": 45.5,
+    "per_100km_at_8l_aed": 27.28,
+    "per_1500km_at_8l_aed": 409.2
+  },
+  {
+    "month": "2026-08",
+    "fuel": "diesel",
+    "aed_litre": 3.8,
+    "fill_50l_aed": 190.0,
+    "monthly_change_aed": 10.0,
+    "annual_change_aed": 51.0,
+    "per_100km_at_8l_aed": 30.4,
+    "per_1500km_at_8l_aed": 456.0
+  },
+  {
+    "month": "2026-09",
+    "fuel": "special95",
+    "aed_litre": 3.69,
+    "fill_50l_aed": 184.5,
+    "monthly_change_aed": 10.0,
+    "annual_change_aed": 55.5,
+    "per_100km_at_8l_aed": 29.52,
+    "per_1500km_at_8l_aed": 442.8
+  },
+  {
+    "month": "2026-09",
+    "fuel": "super98",
+    "aed_litre": 3.8,
+    "fill_50l_aed": 190.0,
+    "monthly_change_aed": 10.0,
+    "annual_change_aed": 55.0,
+    "per_100km_at_8l_aed": 30.4,
+    "per_1500km_at_8l_aed": 456.0
+  },
+  {
+    "month": "2026-09",
+    "fuel": "eplus91",
+    "aed_litre": 3.61,
+    "fill_50l_aed": 180.5,
+    "monthly_change_aed": 10.0,
+    "annual_change_aed": 55.0,
+    "per_100km_at_8l_aed": 28.88,
+    "per_1500km_at_8l_aed": 433.2
+  },
+  {
+    "month": "2026-09",
+    "fuel": "diesel",
+    "aed_litre": 4.3,
+    "fill_50l_aed": 215.0,
+    "monthly_change_aed": 25.0,
+    "annual_change_aed": 82.0,
+    "per_100km_at_8l_aed": 34.4,
+    "per_1500km_at_8l_aed": 516.0
+  },
+  {
+    "month": "2026-10",
+    "fuel": "special95",
+    "aed_litre": 4.28,
+    "fill_50l_aed": 214.0,
+    "monthly_change_aed": 29.5,
+    "annual_change_aed": 81.0,
+    "per_100km_at_8l_aed": 34.24,
+    "per_1500km_at_8l_aed": 513.6
+  },
+  {
+    "month": "2026-10",
+    "fuel": "super98",
+    "aed_litre": 4.4,
+    "fill_50l_aed": 220.0,
+    "monthly_change_aed": 30.0,
+    "annual_change_aed": 81.5,
+    "per_100km_at_8l_aed": 35.2,
+    "per_1500km_at_8l_aed": 528.0
+  },
+  {
+    "month": "2026-10",
+    "fuel": "eplus91",
+    "aed_litre": 4.21,
+    "fill_50l_aed": 210.5,
+    "monthly_change_aed": 30.0,
+    "annual_change_aed": 81.5,
+    "per_100km_at_8l_aed": 33.68,
+    "per_1500km_at_8l_aed": 505.2
+  },
+  {
+    "month": "2026-10",
+    "fuel": "diesel",
+    "aed_litre": 4.8,
+    "fill_50l_aed": 240.0,
+    "monthly_change_aed": 25.0,
+    "annual_change_aed": 104.5,
+    "per_100km_at_8l_aed": 38.4,
+    "per_1500km_at_8l_aed": 576.0
+  },
+  {
+    "month": "2026-11",
+    "fuel": "special95",
+    "aed_litre": 4.04,
+    "fill_50l_aed": 202.0,
+    "monthly_change_aed": -12.0,
+    "annual_change_aed": 76.5,
+    "per_100km_at_8l_aed": 32.32,
+    "per_1500km_at_8l_aed": 484.8
+  },
+  {
+    "month": "2026-11",
+    "fuel": "super98",
+    "aed_litre": 4.16,
+    "fill_50l_aed": 208.0,
+    "monthly_change_aed": -12.0,
+    "annual_change_aed": 76.5,
+    "per_100km_at_8l_aed": 33.28,
+    "per_1500km_at_8l_aed": 499.2
+  },
+  {
+    "month": "2026-11",
+    "fuel": "eplus91",
+    "aed_litre": 3.97,
+    "fill_50l_aed": 198.5,
+    "monthly_change_aed": -12.0,
+    "annual_change_aed": 76.5,
+    "per_100km_at_8l_aed": 31.76,
+    "per_1500km_at_8l_aed": 476.4
+  },
+  {
+    "month": "2026-11",
+    "fuel": "diesel",
+    "aed_litre": 4.75,
+    "fill_50l_aed": 237.5,
+    "monthly_change_aed": -2.5,
+    "annual_change_aed": 104.0,
+    "per_100km_at_8l_aed": 38.0,
+    "per_1500km_at_8l_aed": 570.0
+  },
+  {
+    "month": "2026-12",
+    "fuel": "special95",
+    "aed_litre": 3.16,
+    "fill_50l_aed": 158.0,
+    "monthly_change_aed": -44.0,
+    "annual_change_aed": 29.0,
+    "per_100km_at_8l_aed": 25.28,
+    "per_1500km_at_8l_aed": 379.2
+  },
+  {
+    "month": "2026-12",
+    "fuel": "super98",
+    "aed_litre": 3.28,
+    "fill_50l_aed": 164.0,
+    "monthly_change_aed": -44.0,
+    "annual_change_aed": 29.0,
+    "per_100km_at_8l_aed": 26.24,
+    "per_1500km_at_8l_aed": 393.6
+  },
+  {
+    "month": "2026-12",
+    "fuel": "eplus91",
+    "aed_litre": 3.09,
+    "fill_50l_aed": 154.5,
+    "monthly_change_aed": -44.0,
+    "annual_change_aed": 29.0,
+    "per_100km_at_8l_aed": 24.72,
+    "per_1500km_at_8l_aed": 370.8
+  },
+  {
+    "month": "2026-12",
+    "fuel": "diesel",
+    "aed_litre": 4.24,
+    "fill_50l_aed": 212.0,
+    "monthly_change_aed": -25.5,
+    "annual_change_aed": 69.5,
+    "per_100km_at_8l_aed": 33.92,
+    "per_1500km_at_8l_aed": 508.8
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "id": "uae-fuel-tank-cost",
+  "title": "The price of a 50-litre refill in the UAE",
+  "edition": "1.0.0",
+  "coverage": "Aug 2015 – Dec 2026",
+  "author": "Taza",
+  "author_url": "https://taza.ae/",
+  "source_url": "https://github.com/taza-ae/uae-fuel-tank-cost",
+  "credit": "Taza (https://taza.ae), The price of a 50-litre refill in the UAE, v1.0.0. Source data: UAE Fuel Price Committee · monthly price announcements.",
+  "provider": "UAE Fuel Price Committee · monthly price announcements",
+  "license": "CC BY 4.0",
+  "terms": "https://github.com/taza-ae/uae-fuel-tank-cost/blob/v1.0.0/NOTICE.md",
+  "summary": "A 50-litre Special 95 refill cost AED 158 in December 2026. It was AED 44 cheaper than in November, yet AED 29 more than a year earlier.",
+  "context": "Across 137 monthly prices, the same volume of Special 95 ranged from AED 68 in March 2016 to AED 226 in July 2022. At 8 litres per 100 km, December 2026 fuel for 1,500 km came to AED 379.20.",
+  "limitations": "All values use nominal advertised pump prices in the given month. The distance examples assume constant consumption. Vehicle choice, traffic, parking and tolls change a driver’s actual budget.",
+  "method": "Multiply each published price by 50 for a standard refill, by 8 for 100 km and by 120 for 1,500 km. Calculate the refill difference for the same fuel against the preceding month and the same calendar month a year earlier, using decimal arithmetic. The first month and first year have blank comparisons where no earlier value exists. Each grade is a separate scenario.",
+  "summary_ar": "بلغت تكلفة تعبئة ٥٠ لتراً من بنزين خصوصي ٩٥ في ديسمبر ٢٠٢٦ نحو ١٥٨ درهماً، بانخفاض ٤٤ درهماً عن نوفمبر.",
+  "rows": 548,
+  "csv": "https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/v1.0.0/data.csv",
+  "json": "https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/v1.0.0/records.json",
+  "schema": "https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/v1.0.0/datapackage.json",
+  "chart": "https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/v1.0.0/chart.png",
+  "svg": "https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/v1.0.0/chart.svg",
+  "embed": "https://taza-ae-dubai-data-desk.static.hf.space/uae-fuel-tank-cost/embed.html",
+  "html": "<iframe src=\"https://taza-ae-dubai-data-desk.static.hf.space/uae-fuel-tank-cost/embed.html\" title=\"The price of a 50-litre refill in the UAE\" width=\"100%\" height=\"680\" style=\"border:0\" loading=\"lazy\"></iframe>",
+  "inputs": [
+    {
+      "repository": "https://github.com/taza-ae/uae-fuel-prices",
+      "revision": "af8f19fbb9633ca66266c7383105ecb3e48f6ec8",
+      "path": "data/prices.csv",
+      "url": "https://raw.githubusercontent.com/taza-ae/uae-fuel-prices/af8f19fbb9633ca66266c7383105ecb3e48f6ec8/data/prices.csv",
+      "sha256": "4f8c3f380ec9e2bd184ef5d7d43f6cd8828716099eef832223ae5f741a8b4b9f"
+    }
+  ]
+}

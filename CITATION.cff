@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this release and credit the original data providers listed in NOTICE.md."
+type: software
+title: "The price of a 50-litre refill in the UAE"
+abstract: "A 50-litre Special 95 refill cost AED 158 in December 2026. It was AED 44 cheaper than in November, yet AED 29 more than a year earlier. All values use nominal advertised pump prices in the given month. The distance examples assume constant consumption. Vehicle choice, traffic, parking and tolls change a driver’s actual budget. Reproducible tables and a standalone chart by Taza. The MIT licence covers code. See NOTICE.md for the separate terms for data and artwork."
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+version: "1.0.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/taza-ae/uae-fuel-tank-cost"
+url: "https://github.com/taza-ae/uae-fuel-tank-cost"
+license: MIT
+keywords: ["UAE", "fuel", "petrol", "diesel", "transport"]

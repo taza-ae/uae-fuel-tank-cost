@@ -1,0 +1,9 @@
+[
+  {
+    "repository": "https://github.com/taza-ae/uae-fuel-prices",
+    "revision": "af8f19fbb9633ca66266c7383105ecb3e48f6ec8",
+    "path": "data/prices.csv",
+    "url": "https://raw.githubusercontent.com/taza-ae/uae-fuel-prices/af8f19fbb9633ca66266c7383105ecb3e48f6ec8/data/prices.csv",
+    "sha256": "4f8c3f380ec9e2bd184ef5d7d43f6cd8828716099eef832223ae5f741a8b4b9f"
+  }
+]
