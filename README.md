@@ -1,8 +1,8 @@
-<p align="center"><a href="https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=uae-fuel-tank-cost&utm_content=cover"><img src="cover.jpg" alt="At a steady 1,500 km per month, 2022 cost AED 104.40 more than 2026 on Special 95. Moving 600 km from July to October in both years reversed the result." width="100%"></a></p>
+<p align="center"><a href="https://taza.ae/research/studies/uae-fuel-tank-cost/?utm_source=github&utm_medium=referral&utm_campaign=uae-fuel-tank-cost&utm_content=cover"><img src="cover.jpg" alt="At a steady 1,500 km per month, 2022 cost AED 104.40 more than 2026 on Special 95. Moving 600 km from July to October in both years reversed the result." width="100%"></a></p>
 
 # The UAE petrol bill that depends on when you drive
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669078.svg)](https://doi.org/10.5281/zenodo.25669078) &nbsp; **Aug 2015 – Dec 2026** · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669078.svg)](https://doi.org/10.5281/zenodo.25669078) &nbsp; **Aug 2015 – Dec 2026** · [Read the study on Taza](https://taza.ae/research/studies/uae-fuel-tank-cost/) · [Research library](https://taza.ae/research/studies/)
 
 **[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/uae-fuel-tank-cost/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/uae-fuel-tank-cost) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
