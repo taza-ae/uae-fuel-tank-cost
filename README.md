@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669078.svg)](https://doi.org/10.5281/zenodo.25669078) &nbsp; **Aug 2015 – Dec 2026** · [Read the study on Taza](https://taza.ae/research/studies/uae-fuel-tank-cost/) · [Research library](https://taza.ae/research/studies/)
 
-**[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/uae-fuel-tank-cost/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/uae-fuel-tank-cost) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
+**[Try the interactive comparison](https://taza.ae/research/desk/uae-fuel-tank-cost/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/uae-fuel-tank-cost) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
 A 50-litre refill of Special 95 in the UAE fell **AED 44 in December 2026**, the biggest monthly drop in 137 months of prices. The same refill still cost AED 29 more than a year earlier. At AED 158, it had come almost exactly back to the December 2022 price of AED 159.
 
@@ -175,12 +175,13 @@ Taza’s published analysis and artwork use [CC BY 4.0](https://creativecommons.
 
 Suggested source line
 
-> [Taza](https://taza.ae/), [The UAE petrol bill that depends on when you drive](https://doi.org/10.5281/zenodo.25669078), Aug 2015 – Dec 2026. Data from UAE Fuel Price Committee · monthly price announcements.
+> [Taza Research (taza.ae)](https://taza.ae/research/studies/uae-fuel-tank-cost/), [The UAE petrol bill that depends on when you drive](https://doi.org/10.5281/zenodo.25669078), Aug 2015 – Dec 2026. Data from UAE Fuel Price Committee · monthly price announcements.
 
 To embed the graphic with a source link, paste this into your page or host [the HTML file](embed.html).
 
 ```html
-<iframe src="https://taza-ae-dubai-data-desk.static.hf.space/uae-fuel-tank-cost/embed.html" title="The price of a 50-litre refill in the UAE" width="100%" height="680" style="border:0" loading="lazy"></iframe>
+<iframe src="https://taza.ae/research/desk/uae-fuel-tank-cost/embed.html" title="The price of a 50-litre refill in the UAE" width="100%" height="680" style="border:0" loading="lazy" referrerpolicy="no-referrer"></iframe>
+<p>Source · <a href="https://taza.ae/research/studies/uae-fuel-tank-cost/">Taza Research (taza.ae)</a> · The UAE petrol bill that depends on when you drive<br>Data from UAE Fuel Price Committee · monthly price announcements.</p>
 ```
 
 ## For data users
@@ -194,7 +195,8 @@ from urllib.request import urlopen
 study = json.load(urlopen("https://raw.githubusercontent.com/taza-ae/uae-fuel-tank-cost/main/story.json"))
 rows = json.load(urlopen(study["json"]))
 assert len(rows) == study["rows"]
-print(study["credit"], study["limitations"], rows[0])
+print(study["credit"], "https://taza.ae/research/studies/uae-fuel-tank-cost/")
+print(study["limitations"], rows[0])
 ```
 
 ## About Taza
